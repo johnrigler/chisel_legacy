@@ -1,0 +1,86 @@
+{
+  "txid": "e09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b",
+  "hash": "0xe09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.664Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "41760020",
+    "blockHash": "0xe954b98b7416ad65c0fa300af7fc4008065113c0bacc29d2d574fb020f2ce97c",
+    "timeStamp": "1682023039",
+    "hash": "0xe09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b",
+    "nonce": "248",
+    "transactionIndex": "45",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "188425",
+    "gasPrice": "247030489096",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000063656e736f72736869700000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007375727665696c6c616e63650000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000077686973746c65426c6f7765720000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004a6f686e204b697269616b6f75000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000058b3c7072653e0a4120434941206167656e7420776974682073656c662d70726f636c61696d656420736f63696f7061746869630a74656e64656e636965732074616c6b2061626f7574207768792068652077656e7420746f206a61696c2d2d0a57686973746c65626c6f77696e672e2054686973206973206a7573742074686520736f7274206f66200a706572736f6e20746861742063616e206d616b65206120646966666572656e63652e0a3c62723e0a54686973206d657373616765206f7220706f73742063616e206e6f742062652072656d6f7665642c20657665722e205468650a5765627369746520776869636820796f7520617265207573696e6720746f207669657720697420697320697272656c6576616e742e0a4275742070656f706c652077696c6c206c6f6f6b20617420746869732c20616e64206865617220746861742c20616e64207374696c6c0a6661696c20746f2076697375616c697a6520746865207369676e69666963616e63652e0a3c62723e0a492063616e2774206d616b652070656f706c6520756e6465727374616e6420746869732e20496620492074727920616e640a64657363726962652069742c20746865792077696c6c206265636f6d65206e6572766f757320616e6420646973656e676167652e0a5765207468652070656f706c65206861766520696e6372656469626c6520746869636b20636f676e697469766520646973736f6e616e63650a61726d6f75722e20536f6d656f6e65206c696b6520746869732c207769746820736f6d657468696e6720746f207361792c20746f206c65616b2c0a746f2072657665616c2c206d75737420636f6d706c65746520746865207461736b2e2054686579206d7573742070726f76696465200a736f6d657468696e672074686174206973206e657264466f6c6b2063616e27742e205468657265206973206e6f7468696e6720746861740a492063616e20736179207468617420776f756c642064656d616e642072657472616374696f6e2e20576974686f757420746869730a64656d616e642074686520776f726c642077696c6c206e6f7420736565207468617420636f6d706c69616e636520697320696d706f737369626c652e0a4f6e6365207468617420697320756e64657273746f6f642c207468656e20747261646974696f6e616c206d656469612077696c6c0a4578706c61696e20746f2070656f706c6520776879207468697320736f7274206f66207468696e6720697320646966666572656e742e0a4974206973206c696b65204920616d2073686f77696e672070656f706c65207468652072656d6f746520636f6e74726f6c20746f2061207370616365200a4c6173657220616e642061736b696e67207468656d20746f20656e766973696f6e20737563682061207468696e672e20546869732069730a466f6c6c792e20536f20746865207069656365732061726520616c6c20696e20706c6163652e20546865206b6579732c20676976656e0a667265656c792e20427574204920616d206f6e6c79204a6f484e4e59784d434445577947554c4c7a7a7a2c206f6e65206f6620746865200a4176756e63756c6172732e204920616d206e6f7420746865206865726f2e204920616d206a75737420612063686172616374657220696e207468650a204d6f6e6f6d7974682e20546865206865726f206861732079657420746f2057616b6520616e642062652046696e6e20416761696e2e0a3c6120687265663d2268747470733a2f2f796f7574752e62652f342d3579784871594a2d6b223e0a4a6f686e204b697269616b6f753a20446f696e672054696d65204c696b65204120537079203c62723e0a204f6e20507269736f6e20537572766976616c20416e642054686520434941277320576172204f6e20546572726f722e2023444e4c313120c2b73c2f613e0a0a000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6139801",
+    "txreceipt_status": "1",
+    "gasUsed": "186188",
+    "confirmations": "46703477",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\nA CIA agent with self-proclaimed sociopathic\ntendencies talk about why he went to jail--\nWhistleblowing. This is just the sort of \nperson that can make a difference.\n<br>\nThis message or post can not be removed, ever. The\nWebsite which you are using to view it is irrelevant.\nBut people will look at this, and hear that, and still\nfail to visualize the significance.\n<br>\nI can't make people understand this. If I try and\ndescribe it, they will become nervous and disengage.\nWe the people have incredible thick cognitive dissonance\narmour. Someone like this, with something to say, to leak,\nto reveal, must complete the task. They must provide \nsomething that is nerdFolk can't. There is nothing that\nI can say that would demand retraction. Without this\ndemand the world will not see that compliance is impossible.\nOnce that is understood, then traditional media will\nExplain to people why this sort of thing is different.\nIt is like I am showing people the remote control to a space \nLaser and asking them to envision such a thing. This is\nFolly. So the pieces are all in place. The keys, given\nfreely. But I am only JoHNNYxMCDEWyGULLzzz, one of the \nAvunculars. I am not the hero. I am just a character in the\n Monomyth. The hero has yet to Wake and be Finn Again.\n<a href=\"https://youtu.be/4-5yxHqYJ-k\">\nJohn Kiriakou: Doing Time Like A Spy <br>\n On Prison Survival And The CIA's War On Terror. #DNL11 ·</a>\n\n",
+    "receivers": [
+      "0x63656E736F727368697000000000000000000000",
+      "0x7375727665696c6C616E63650000000000000000",
+      "0x77686973746C65426c6F77657200000000000000",
+      "0x4a6f686E204b697269616b6F7500000000000000"
+    ],
+    "words": [
+      "censorship",
+      "surveillance",
+      "whistleBlower",
+      "John Kiriakou"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\nA CIA agent with self-proclaimed sociopathic\ntendencies talk about why he went to jail--\nWhistleblowing. This is just the sort of \nperson that can make a difference.\n<br>\nThis message or post can not be removed, ever. The\nWebsite which you are using to view it is irrelevant.\nBut people will look at this, and hear that, and still\nfail to visualize the significance.\n<br>\nI can't make people understand this. If I try and\ndescribe it, they will become nervous and disengage.\nWe the people have incredible thick cognitive dissonance\narmour. Someone like this, with something to say, to leak,\nto reveal, must complete the task. They must provide \nsomething that is nerdFolk can't. There is nothing that\nI can say that would demand retraction. Without this\ndemand the world will not see that compliance is impossible.\nOnce that is understood, then traditional media will\nExplain to people why this sort of thing is different.\nIt is like I am showing people the remote control to a space \nLaser and asking them to envision such a thing. This is\nFolly. So the pieces are all in place. The keys, given\nfreely. But I am only JoHNNYxMCDEWyGULLzzz, one of the \nAvunculars. I am not the hero. I am just a character in the\n Monomyth. The hero has yet to Wake and be Finn Again.\n<a href=\"https://youtu.be/4-5yxHqYJ-k\">\nJohn Kiriakou: Doing Time Like A Spy <br>\n On Prison Survival And The CIA's War On Terror. #DNL11 ·</a>\n\n"
+  },
+  "summary": {
+    "txid": "e09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b",
+    "hash": "0xe09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b",
+    "title": "<pre> A CIA agent with self-proclaimed sociopathic tendencies talk about why he went to jail-- Whistleblowing. This is j",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 41760020,
+    "blockHeight": 41760020,
+    "blockTime": 1682023039,
+    "date": "2023-04-20T20:37:19.000Z",
+    "value": "0",
+    "gasUsed": "186188",
+    "inputBytes": 1764,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xe09a4f386b8f85203fb67a329ab784362c71048820f0f33f9299ccfe5d5a614b"
+  }
+}

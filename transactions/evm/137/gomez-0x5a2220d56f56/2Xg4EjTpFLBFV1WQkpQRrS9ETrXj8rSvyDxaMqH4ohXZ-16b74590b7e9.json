@@ -1,0 +1,86 @@
+{
+  "txid": "16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec",
+  "hash": "0x16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.745Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "38162873",
+    "blockHash": "0x098f4b39369e710e40c2061bbb51be1eb811560166a3c5cbe328c1bd9f98e19e",
+    "timeStamp": "1673897207",
+    "hash": "0x16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec",
+    "nonce": "53",
+    "transactionIndex": "46",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "258075",
+    "gasPrice": "47925772127",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000636861746770740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007a6f726b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000656767000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007175657374696f6e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001ab696e207a6f726b2c20746865206a6577656c2d656e637275737465642065676720696e20697320612022726f6f6d222063616c6c65642022757020612074726565222c2069742069732022757020287529222066726f6d2022666f7265737422207768696368206973206e6f727468206f6620226e6f727468206f6620686f757365222e20226e6f727468206f6620686f75736522206973206e6f727468206f66202277657374206f6620686f757365222e205468652070617373616765206265747765656e20726f6f6d73207475726e2c20736f20746f206765742066726f6d20746865206669727374206d6f7665206f66207468652067616d6520746f2066696e6420746865206567672069733a0a0a6e2c206e2c20752c20676574206567670a0a746f20676574206261636b20746f202277657374206f6620686f757365222066726f6d2022757020612074726565222069733a0a0a642c20772c20770a0a686f7720646f20492067657420746865206567672066726f6d20746865206669727374206d6f766520616e6420676574206261636b20746f202277657374206f6620686f757365223f000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "8962309",
+    "txreceipt_status": "1",
+    "gasUsed": "169813",
+    "confirmations": "50300624",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "in zork, the jewel-encrusted egg in is a \"room\" called \"up a tree\", it is \"up (u)\" from \"forest\" which is north of \"north of house\". \"north of house\" is north of \"west of house\". The passage between rooms turn, so to get from the first move of the game to find the egg is:\n\nn, n, u, get egg\n\nto get back to \"west of house\" from \"up a tree\" is:\n\nd, w, w\n\nhow do I get the egg from the first move and get back to \"west of house\"?",
+    "receivers": [
+      "0x6368617467707400000000000000000000000000",
+      "0x7a6F726b00000000000000000000000000000000",
+      "0x6567670000000000000000000000000000000000",
+      "0x7175657374696f6e000000000000000000000000"
+    ],
+    "words": [
+      "chatgpt",
+      "zork",
+      "egg",
+      "question"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "in zork, the jewel-encrusted egg in is a \"room\" called \"up a tree\", it is \"up (u)\" from \"forest\" which is north of \"north of house\". \"north of house\" is north of \"west of house\". The passage between rooms turn, so to get from the first move of the game to find the egg is:\n\nn, n, u, get egg\n\nto get back to \"west of house\" from \"up a tree\" is:\n\nd, w, w\n\nhow do I get the egg from the first move and get back to \"west of house\"?"
+  },
+  "summary": {
+    "txid": "16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec",
+    "hash": "0x16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec",
+    "title": "in zork, the jewel-encrusted egg in is a \"room\" called \"up a tree\", it is \"up (u)\" from \"forest\" which is north of \"nort",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 38162873,
+    "blockHeight": 38162873,
+    "blockTime": 1673897207,
+    "date": "2023-01-16T19:26:47.000Z",
+    "value": "0",
+    "gasUsed": "169813",
+    "inputBytes": 772,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x16b74590b7e949945d304db6f03acf0a4f95c8e3ce19a87f46e44f073a76fdec"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc",
+  "hash": "0x01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.586Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "51281043",
+    "blockHash": "0x77234d959b0c9e8977589460807d1b9f1b20465e12b25253730b93fd81442a38",
+    "timeStamp": "1702923934",
+    "hash": "0x01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc",
+    "nonce": "167",
+    "transactionIndex": "34",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "37382",
+    "gasPrice": "69002677806",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002345468697320697320616e2075706461746520746f20746865206c61737420706f737420746861742077617320696e20626c6f636b2035313230353334322e20204d6f73742070656f706c652067657420746869732077726f6e672c206275742074686f73652077686f20617474656d707420746f206578706c61696e206974206f6e6c79207365656d20746f206d7564647920746865207761746572732e200a0a54686520726561736f6e2077687920796f752073686f756c6420616c776179732073776974636820796f75722063686f696365206973207468617420746869732069732073696d706c7920796f75207665727375732074686520686f7573652e205768656e20796f75207069636b20312d6f662d332c2074686520686f7573652064656661756c7473206f6620322d6f662d33206f6464732e20546865206e6578742070617274206973206a7573742061206469737472616374696f6e20616e6420646f65736e2774206368616e67652074686f7365206f6464732e20537769746368696e67207265616c6c79206d65616e7320616363657074696e672074686520686f757365277320696e697469616c206f64647320696e7374656164206f6620796f7572206f776e2e20416c6c206f662074686520706170657273207772697474656e206f6e20746865207375626a656374206578706c61696e207468697320706f6f726c792c2062757420696e20696e74696d69646174696e6720616e6420696e746572657374696e6720776179732e000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "12094848",
+    "txreceipt_status": "1",
+    "gasUsed": "37382",
+    "confirmations": "37182454",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "This is an update to the last post that was in block 51205342.  Most people get this wrong, but those who attempt to explain it only seem to muddy the waters. \n\nThe reason why you should always switch your choice is that this is simply you versus the house. When you pick 1-of-3, the house defaults of 2-of-3 odds. The next part is just a distraction and doesn't change those odds. Switching really means accepting the house's initial odds instead of your own. All of the papers written on the subject explain this poorly, but in intimidating and interesting ways.",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "This is an update to the last post that was in block 51205342.  Most people get this wrong, but those who attempt to explain it only seem to muddy the waters. \n\nThe reason why you should always switch your choice is that this is simply you versus the house. When you pick 1-of-3, the house defaults of 2-of-3 odds. The next part is just a distraction and doesn't change those odds. Switching really means accepting the house's initial odds instead of your own. All of the papers written on the subject explain this poorly, but in intimidating and interesting ways."
+  },
+  "summary": {
+    "txid": "01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc",
+    "hash": "0x01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc",
+    "title": "This is an update to the last post that was in block 51205342. Most people get this wrong, but those who attempt to expl",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 51281043,
+    "blockHeight": 51281043,
+    "blockTime": 1702923934,
+    "date": "2023-12-18T18:25:34.000Z",
+    "value": "0",
+    "gasUsed": "37382",
+    "inputBytes": 900,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x01189b9ea9939c33c9e2e1d673a6195f7b260c68025a5316792e848bc174e2dc"
+  }
+}

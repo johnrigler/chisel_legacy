@@ -1,0 +1,86 @@
+{
+  "txid": "1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d",
+  "hash": "0x1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:30.010Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "29604079",
+    "blockHash": "0x08d367f5fb46bee4d0c51ab4ee689c91f1211625c6cd407d3a4d647f5f8a920a",
+    "timeStamp": "1655309867",
+    "hash": "0x1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d",
+    "nonce": "192",
+    "transactionIndex": "34",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "249528",
+    "gasPrice": "30010310222",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000676f6c64656e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000077696b69706564696100000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000656e6379636c6f7065646961000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007765622033000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000423c6120687265663d68747470733a2f2f676f6c64656e2e78797a2f3e20476f6c64656e205765623320456e6379636c6f70656469612050726f6a656374203c2f613e000000000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "5763782",
+    "txreceipt_status": "1",
+    "gasUsed": "164115",
+    "confirmations": "58859418",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://golden.xyz/> Golden Web3 Encyclopedia Project </a>",
+    "receivers": [
+      "0x676f6C64656e0000000000000000000000000000",
+      "0x77696B6970656469610000000000000000000000",
+      "0x656e6379636C6F70656469610000000000000000",
+      "0x7765622033000000000000000000000000000000"
+    ],
+    "words": [
+      "golden",
+      "wikipedia",
+      "encyclopedia",
+      "web 3"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://golden.xyz/> Golden Web3 Encyclopedia Project </a>"
+  },
+  "summary": {
+    "txid": "1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d",
+    "hash": "0x1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d",
+    "title": "<a href=https://golden.xyz/> Golden Web3 Encyclopedia Project </a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 29604079,
+    "blockHeight": 29604079,
+    "blockTime": 1655309867,
+    "date": "2022-06-15T16:17:47.000Z",
+    "value": "0",
+    "gasUsed": "164115",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x1afe3ecaf850dc93da732c3ab6f1ddac1c1f13e7d1ebdf318d6db9dcdc141a9d"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc",
+  "hash": "0x05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.702Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "40603895",
+    "blockHash": "0x9db0997ad4fd75694371175d534106c103fdd6d8cda462e05ff8717859a92442",
+    "timeStamp": "1679410848",
+    "hash": "0x05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc",
+    "nonce": "77",
+    "transactionIndex": "76",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "116344",
+    "gasPrice": "203210731766",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000ad4954f40dfaa0857095ec503f1fd9c0dbe0b2ab00000000000000000000000000000000000000000000000000000000000000020000000000000000000000007265706c7900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015b546869732069732061207265706c792c204920616464656420796f7572206164647265737320746f206f6e65206f6620746865202273656172636820776f726473222e205468652073656172636820776f72647320617265207265616c6c792061646472657373657320616674657220616c6c2c20736f20796f75722061646472657373206973206f6e6520746861742069732073696d706c79207370656e6461626c65202862757420646f65736e2774206861766520736f6d65206f74686572206d65616e696e67292e204920616c736f20696e636c7564652074686520776f726420227265706c79222077686963682077696c6c20626520636f6e76657274656420696e746f20612066616b652f73656172636861626c6520616464726573732e2054686520636f6e76657273696f6e206973207072657474792073747261696768742d666f727761726420617363696920746f206865782e0000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "13229891",
+    "txreceipt_status": "1",
+    "gasUsed": "77563",
+    "confirmations": "47859602",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "This is a reply, I added your address to one of the \"search words\". The search words are really addresses after all, so your address is one that is simply spendable (but doesn't have some other meaning). I also include the word \"reply\" which will be converted into a fake/searchable address. The conversion is pretty straight-forward ascii to hex.",
+    "receivers": [
+      "0xad4954F40Dfaa0857095ec503f1Fd9C0DbE0B2aB",
+      "0x7265706C79000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "­ITô\rú pìP?\u001fÙÀÛà²«",
+      "reply",
+      "",
+      ""
+    ],
+    "amounts": [
+      "2",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "This is a reply, I added your address to one of the \"search words\". The search words are really addresses after all, so your address is one that is simply spendable (but doesn't have some other meaning). I also include the word \"reply\" which will be converted into a fake/searchable address. The conversion is pretty straight-forward ascii to hex."
+  },
+  "summary": {
+    "txid": "05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc",
+    "hash": "0x05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc",
+    "title": "This is a reply, I added your address to one of the \"search words\". The search words are really addresses after all, so ",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 40603895,
+    "blockHeight": 40603895,
+    "blockTime": 1679410848,
+    "date": "2023-03-21T15:00:48.000Z",
+    "value": "0",
+    "gasUsed": "77563",
+    "inputBytes": 676,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x05adc51bd57e8f7e3ad004b53a115c1c5f8bd6e06316efccb36a1d2277b37cbc"
+  }
+}

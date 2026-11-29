@@ -1,0 +1,86 @@
+{
+  "txid": "aebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e",
+  "hash": "0xaebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.475Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "60309249",
+    "blockHash": "0x6272c4a77eb36d5f471e026d52f3453fe6f73983221e94525a1e98480c68e8cd",
+    "timeStamp": "1723054333",
+    "hash": "0xaebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e",
+    "nonce": "96",
+    "transactionIndex": "120",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "30141",
+    "gasPrice": "30001202555",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000763c6120687265663d68747470733a2f2f796f7574752e62652f55676d49614249645845513f73693d507861556d356d4856564c637944746f3e57696c6c69616d20436f6f7065722026204a6f7264616e204d617877656c6c202d204d79737465727920426162796c6f6e20506f64636173743c2f613e00000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "15390446",
+    "txreceipt_status": "1",
+    "gasUsed": "30141",
+    "confirmations": "28154248",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/UgmIaBIdXEQ?si=PxaUm5mHVVLcyDto>William Cooper & Jordan Maxwell - Mystery Babylon Podcast</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/UgmIaBIdXEQ?si=PxaUm5mHVVLcyDto>William Cooper & Jordan Maxwell - Mystery Babylon Podcast</a>"
+  },
+  "summary": {
+    "txid": "aebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e",
+    "hash": "0xaebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e",
+    "title": "<a href=https://youtu.be/UgmIaBIdXEQ?si=PxaUm5mHVVLcyDto>William Cooper & Jordan Maxwell - Mystery Babylon Podcast</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 60309249,
+    "blockHeight": 60309249,
+    "blockTime": 1723054333,
+    "date": "2024-08-07T18:12:13.000Z",
+    "value": "0",
+    "gasUsed": "30141",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xaebf6ea86a6ce287189c812366cec16480a7fbb39341c44d57b6b0e007d1126e"
+  }
+}

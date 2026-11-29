@@ -1,0 +1,86 @@
+{
+  "txid": "34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec",
+  "hash": "0x34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.595Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "48867217",
+    "blockHash": "0x46a33217f16b9945fc31c1ac189b1e7f15b20e11aedfd4eb075c80ca05cd2bb6",
+    "timeStamp": "1697639165",
+    "hash": "0x34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec",
+    "nonce": "1",
+    "transactionIndex": "85",
+    "from": "0xd4143cf62546d1f6cbcebe0f63406b0068ac2ac2",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "250161",
+    "gasPrice": "66799246046",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000004d6174746865770000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004d61726b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004c756b650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004a6f686e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000673c6120687265663d687474703a2f2f70657465726368726973702e626c6f6773706f742e636f6d2f323031342f30322f6d616d616c756a6f2d313932342e68746d6c3e5472616e7361746c616e74696320526576696577202d204d616d616c756a6f203c2f613e00000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "11665709",
+    "txreceipt_status": "1",
+    "gasUsed": "164537",
+    "confirmations": "39596280",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=http://peterchrisp.blogspot.com/2014/02/mamalujo-1924.html>Transatlantic Review - Mamalujo </a>",
+    "receivers": [
+      "0x4D61747468657700000000000000000000000000",
+      "0x4D61726B00000000000000000000000000000000",
+      "0x4C756B6500000000000000000000000000000000",
+      "0x4A6F686E00000000000000000000000000000000"
+    ],
+    "words": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=http://peterchrisp.blogspot.com/2014/02/mamalujo-1924.html>Transatlantic Review - Mamalujo </a>"
+  },
+  "summary": {
+    "txid": "34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec",
+    "hash": "0x34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec",
+    "title": "<a href=http://peterchrisp.blogspot.com/2014/02/mamalujo-1924.html>Transatlantic Review - Mamalujo </a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xd4143cf62546d1f6cbcebe0f63406b0068ac2ac2",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 48867217,
+    "blockHeight": 48867217,
+    "blockTime": 1697639165,
+    "date": "2023-10-18T14:26:05.000Z",
+    "value": "0",
+    "gasUsed": "164537",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x34fb0e18f691d87746efc87841b1bd2b48d98eedb1ba87640d1a4c4b221ef7ec"
+  }
+}

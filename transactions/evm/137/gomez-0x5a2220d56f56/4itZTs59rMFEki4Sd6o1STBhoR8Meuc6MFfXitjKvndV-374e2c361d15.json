@@ -1,0 +1,86 @@
+{
+  "txid": "374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880",
+  "hash": "0x374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.434Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "68645298",
+    "blockHash": "0x2d7050d55d66d1901561d9c3d4123ed80e8403c84e352660d6ff1e2d1e536ad6",
+    "timeStamp": "1741111461",
+    "hash": "0x374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880",
+    "nonce": "2",
+    "transactionIndex": "43",
+    "from": "0xfde7dc7bcc1ddc099810076e5b43d8f3f5cee801",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "167216",
+    "gasPrice": "111741541916",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000063796d617469637300000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006672657175656e637900000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000766962726174696f6e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000073616e64000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000006d3c6120687265663d68747470733a2f2f656e2e77696b6970656469612e6f72672f77696b692f46696c653a43796d61746963732d46726f6d5468652d46696c6d5f496e6e65725f576f726c64735f4f757465725f576f726c64735f312e6f67763e43796d61746963733c2f613e00000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "4785437",
+    "txreceipt_status": "1",
+    "gasUsed": "164741",
+    "confirmations": "19818199",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://en.wikipedia.org/wiki/File:Cymatics-FromThe-Film_Inner_Worlds_Outer_Worlds_1.ogv>Cymatics</a>",
+    "receivers": [
+      "0x63796D6174696373000000000000000000000000",
+      "0x6672657175656E63790000000000000000000000",
+      "0x766962726174696F6E0000000000000000000000",
+      "0x73616E6400000000000000000000000000000000"
+    ],
+    "words": [
+      "cymatics",
+      "frequency",
+      "vibration",
+      "sand"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://en.wikipedia.org/wiki/File:Cymatics-FromThe-Film_Inner_Worlds_Outer_Worlds_1.ogv>Cymatics</a>"
+  },
+  "summary": {
+    "txid": "374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880",
+    "hash": "0x374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880",
+    "title": "<a href=https://en.wikipedia.org/wiki/File:Cymatics-FromThe-Film_Inner_Worlds_Outer_Worlds_1.ogv>Cymatics</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xfde7dc7bcc1ddc099810076e5b43d8f3f5cee801",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 68645298,
+    "blockHeight": 68645298,
+    "blockTime": 1741111461,
+    "date": "2025-03-04T18:04:21.000Z",
+    "value": "0",
+    "gasUsed": "164741",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x374e2c361d15d569c75715c08f71e1207350eab9b674e263fc086780f72ac880"
+  }
+}

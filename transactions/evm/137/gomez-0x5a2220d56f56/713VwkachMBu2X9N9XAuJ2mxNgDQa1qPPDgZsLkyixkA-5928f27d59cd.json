@@ -1,0 +1,86 @@
+{
+  "txid": "5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b",
+  "hash": "0x5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.449Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "61312277",
+    "blockHash": "0xb855ade3fe558b3740939c6088d264c87e99c12de5fb77fb45e5737edea05046",
+    "timeStamp": "1725223325",
+    "hash": "0x5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b",
+    "nonce": "278",
+    "transactionIndex": "9",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "112651",
+    "gasPrice": "55000000000",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000746578617300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007472616666696300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000392546578616e73206861766520756e6971756520726967687473207768656e20697420636f6d657320746f2074726166666963207469636b6574732e204765742061207469636b657420696e2043616c6572612c204f6b6c61686f6d612c20616e6420796f7520646f6ee28099742068617665207468652073616d65207269676874732e20496e2054657861732c2074726166666963207469636b6574732061726520636f6e7369646572656420636c6173732043206372696d696e616c206f6666656e736573206f6666656e7365732e2054686973207472696767657273207468652066756e64616d656e74616c2072696768747320666f756e6420696e2041727469636c6520312c2053656374696f6e203130206f662074686520546578617320436f6e737469747574696f6e3a0a3c7072653e0a496e20616c6c206372696d696e616c2070726f7365637574696f6e73207468652061636375736564200a7368616c6c2068617665206120737065656479207075626c696320747269616c20627920616e200a696d7061727469616c206a7572792e204865207368616c6c206861766520746865207269676874200a746f2064656d616e6420746865206e617475726520616e64206361757365206f6620746865200a61636375736174696f6e20616761696e73742068696d2c20616e6420746f20686176652061200a636f70792074686572656f662e204865207368616c6c206e6f7420626520636f6d70656c6c6564200a746f20676976652065766964656e636520616761696e73742068696d73656c662c20616e64200a7368616c6c206861766520746865207269676874206f66206265696e67206865617264206279200a68696d73656c66206f7220636f756e73656c2c206f7220626f74682c207368616c6c206265200a636f6e66726f6e74656420627920746865207769746e657373657320616761696e73742068696d200a616e64207368616c6c206861766520636f6d70756c736f72792070726f6365737320666f72200a6f627461696e696e67207769746e657373657320696e20686973206661766f72e280a60a3c2f7072653e0a0a0a3c6120687265663d68747470733a2f2f7777772e736865726d616e74657861736372696d696e616c6174746f726e65792e636f6d2f63616e2d692d0a66696768742d612d747261666669632d7469636b65742d6d7973656c662e68746d6c3e54657861732054726166666963205469636b65743c2f613e0000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "840817",
+    "txreceipt_status": "1",
+    "gasUsed": "111625",
+    "confirmations": "27151220",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "Texans have unique rights when it comes to traffic tickets. Get a ticket in Calera, Oklahoma, and you don’t have the same rights. In Texas, traffic tickets are considered class C criminal offenses offenses. This triggers the fundamental rights found in Article 1, Section 10 of the Texas Constitution:\n<pre>\nIn all criminal prosecutions the accused \nshall have a speedy public trial by an \nimpartial jury. He shall have the right \nto demand the nature and cause of the \naccusation against him, and to have a \ncopy thereof. He shall not be compelled \nto give evidence against himself, and \nshall have the right of being heard by \nhimself or counsel, or both, shall be \nconfronted by the witnesses against him \nand shall have compulsory process for \nobtaining witnesses in his favor…\n</pre>\n\n\n<a href=https://www.shermantexascriminalattorney.com/can-i-\nfight-a-traffic-ticket-myself.html>Texas Traffic Ticket</a>",
+    "receivers": [
+      "0x7465786173000000000000000000000000000000",
+      "0x7472616666696300000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "texas",
+      "traffic",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "Texans have unique rights when it comes to traffic tickets. Get a ticket in Calera, Oklahoma, and you don’t have the same rights. In Texas, traffic tickets are considered class C criminal offenses offenses. This triggers the fundamental rights found in Article 1, Section 10 of the Texas Constitution:\n<pre>\nIn all criminal prosecutions the accused \nshall have a speedy public trial by an \nimpartial jury. He shall have the right \nto demand the nature and cause of the \naccusation against him, and to have a \ncopy thereof. He shall not be compelled \nto give evidence against himself, and \nshall have the right of being heard by \nhimself or counsel, or both, shall be \nconfronted by the witnesses against him \nand shall have compulsory process for \nobtaining witnesses in his favor…\n</pre>\n\n\n<a href=https://www.shermantexascriminalattorney.com/can-i-\nfight-a-traffic-ticket-myself.html>Texas Traffic Ticket</a>"
+  },
+  "summary": {
+    "txid": "5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b",
+    "hash": "0x5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b",
+    "title": "Texans have unique rights when it comes to traffic tickets. Get a ticket in Calera, Oklahoma, and you don’t have the sam",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 61312277,
+    "blockHeight": 61312277,
+    "blockTime": 1725223325,
+    "date": "2024-09-01T20:42:05.000Z",
+    "value": "0",
+    "gasUsed": "111625",
+    "inputBytes": 1252,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x5928f27d59cd20e4ecc04948e02db0a5a0addd2e5c02e6e8040b76a46c51a40b"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3",
+  "hash": "0x50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.830Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "35127693",
+    "blockHash": "0x01ab724b2ccfd9e7bbadd3e6a9637bc1e16dda81c4d0279488bf272bcc51f66f",
+    "timeStamp": "1667433238",
+    "hash": "0x50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3",
+    "nonce": "26",
+    "transactionIndex": "130",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "45103",
+    "gasPrice": "43983784089",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000703c6120687265663d68747470733a2f2f706f6c79676f6e7363616e2e636f6d2f616464726573732f3078326232343163626536623435356530386164653738613763636334326465323430336437623536363e4a504d6f7267616e20457468657265756d20416464726573733c2f613e00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "19543419",
+    "txreceipt_status": "1",
+    "gasUsed": "30069",
+    "confirmations": "53335804",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://polygonscan.com/address/0x2b241cbe6b455e08ade78a7ccc42de2403d7b566>JPMorgan Ethereum Address</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://polygonscan.com/address/0x2b241cbe6b455e08ade78a7ccc42de2403d7b566>JPMorgan Ethereum Address</a>"
+  },
+  "summary": {
+    "txid": "50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3",
+    "hash": "0x50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3",
+    "title": "<a href=https://polygonscan.com/address/0x2b241cbe6b455e08ade78a7ccc42de2403d7b566>JPMorgan Ethereum Address</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 35127693,
+    "blockHeight": 35127693,
+    "blockTime": 1667433238,
+    "date": "2022-11-02T23:53:58.000Z",
+    "value": "0",
+    "gasUsed": "30069",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x50bba8717ccbbe84df2780dd1c75472392306d0457bbd0632bf74ce547ced6f3"
+  }
+}

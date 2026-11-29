@@ -1,0 +1,86 @@
+{
+  "txid": "3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd",
+  "hash": "0x3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.711Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "39417608",
+    "blockHash": "0x2358ec7558230b428e2e4e3ea7015f059b6d68c9f454496085770fc753f4d9cf",
+    "timeStamp": "1676691261",
+    "hash": "0x3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd",
+    "nonce": "68",
+    "transactionIndex": "34",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "52711",
+    "gasPrice": "162479397072",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001a666756e6374696f6e2062746e54657374315f2829207b2054657374312e7374796c652e66696c6c3d2223666630303030223b207d3b0a66756e6374696f6e2062746e54657374325f2829207b2054657374322e7374796c652e66696c6c3d2223303066663030223b207d3b0a66756e6374696f6e2062746e54657374335f2829207b2054657374332e7374796c652e66696c6c3d2223303030306666223b207d3b0a66756e6374696f6e2062746e52657365745f2829207b2054657374312e7374796c652e66696c6c3d2223666666666666223b0a202020202020202020202020202020202020202020202054657374322e7374796c652e66696c6c3d2223666666666666223b0a202020202020202020202020202020202020202020202054657374332e7374796c652e66696c6c3d2223666666666666223b207d3b0a0a646f63756d656e742e6164644576656e744c697374656e65722827636c69636b272c2066756e6374696f6e20286576656e74290a20202020202020207b206576616c286576656e742e7461726765742e6964202b20225f282922293b207d2c2066616c7365293b0000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "4739259",
+    "txreceipt_status": "1",
+    "gasUsed": "35141",
+    "confirmations": "49045889",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "function btnTest1_() { Test1.style.fill=\"#ff0000\"; };\nfunction btnTest2_() { Test2.style.fill=\"#00ff00\"; };\nfunction btnTest3_() { Test3.style.fill=\"#0000ff\"; };\nfunction btnReset_() { Test1.style.fill=\"#ffffff\";\n                       Test2.style.fill=\"#ffffff\";\n                       Test3.style.fill=\"#ffffff\"; };\n\ndocument.addEventListener('click', function (event)\n        { eval(event.target.id + \"_()\"); }, false);",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "function btnTest1_() { Test1.style.fill=\"#ff0000\"; };\nfunction btnTest2_() { Test2.style.fill=\"#00ff00\"; };\nfunction btnTest3_() { Test3.style.fill=\"#0000ff\"; };\nfunction btnReset_() { Test1.style.fill=\"#ffffff\";\n                       Test2.style.fill=\"#ffffff\";\n                       Test3.style.fill=\"#ffffff\"; };\n\ndocument.addEventListener('click', function (event)\n        { eval(event.target.id + \"_()\"); }, false);"
+  },
+  "summary": {
+    "txid": "3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd",
+    "hash": "0x3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd",
+    "title": "function btnTest1_() { Test1.style.fill=\"#ff0000\"; }; function btnTest2_() { Test2.style.fill=\"#00ff00\"; }; function btn",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 39417608,
+    "blockHeight": 39417608,
+    "blockTime": 1676691261,
+    "date": "2023-02-18T03:34:21.000Z",
+    "value": "0",
+    "gasUsed": "35141",
+    "inputBytes": 772,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x3e35c103ed67c30998efa84059dd0b81d073139c230505e1a3b1b5988c15f3dd"
+  }
+}

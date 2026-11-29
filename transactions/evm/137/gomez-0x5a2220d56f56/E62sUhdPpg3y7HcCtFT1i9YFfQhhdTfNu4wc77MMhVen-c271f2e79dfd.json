@@ -1,0 +1,86 @@
+{
+  "txid": "c271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff",
+  "hash": "0xc271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.522Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "54024222",
+    "blockHash": "0x1ce72691c5f0b3642cbcd7bf625e21d01b6b63acd1cb63e342ac1dbc29768010",
+    "timeStamp": "1709047586",
+    "hash": "0xc271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff",
+    "nonce": "253",
+    "transactionIndex": "88",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99793",
+    "gasPrice": "60179521612",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000707572706c6520737175697272656c0000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000076656e6d6f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b23c6120687265663d68747470733a2f2f7777772e70617970616c2e636f6d2f7172636f6465732f76656e6d6f63732f30623332643530372d333463342d346332622d393733352d3663376236316564323962313f75746d5f736f757263653d636c61696d69745f76312675746d5f63616d706169676e3d373037323032312675746d5f6d656469756d3d56454e4d4f5f535449434b4552433e507572706c6520537175697272656c2056656e6d6f3c2f613e0000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "9134359",
+    "txreceipt_status": "1",
+    "gasUsed": "99793",
+    "confirmations": "34439275",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://www.paypal.com/qrcodes/venmocs/0b32d507-34c4-4c2b-9735-6c7b61ed29b1?utm_source=claimit_v1&utm_campaign=7072021&utm_medium=VENMO_STICKERC>Purple Squirrel Venmo</a>",
+    "receivers": [
+      "0x707572706C6520737175697272656c0000000000",
+      "0x76656E6d6F000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "purple squirrel",
+      "venmo",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://www.paypal.com/qrcodes/venmocs/0b32d507-34c4-4c2b-9735-6c7b61ed29b1?utm_source=claimit_v1&utm_campaign=7072021&utm_medium=VENMO_STICKERC>Purple Squirrel Venmo</a>"
+  },
+  "summary": {
+    "txid": "c271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff",
+    "hash": "0xc271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff",
+    "title": "<a href=https://www.paypal.com/qrcodes/venmocs/0b32d507-34c4-4c2b-9735-6c7b61ed29b1?utm_source=claimit_v1&utm_campaign=7",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 54024222,
+    "blockHeight": 54024222,
+    "blockTime": 1709047586,
+    "date": "2024-02-27T15:26:26.000Z",
+    "value": "0",
+    "gasUsed": "99793",
+    "inputBytes": 516,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xc271f2e79dfdfd1c4ae08d85d0422c6946853bd10dedc49e987f6b25be8283ff"
+  }
+}

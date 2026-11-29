@@ -1,0 +1,86 @@
+{
+  "txid": "1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c",
+  "hash": "0x1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.872Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "32657097",
+    "blockHash": "0x33c06191f3864baf924135ae19f1703763382aa81a3e92851210e2df730aa3fa",
+    "timeStamp": "1662247181",
+    "hash": "0x1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c",
+    "nonce": "228",
+    "transactionIndex": "47",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "116292",
+    "gasPrice": "32099999998",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006c6567616c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000066756e64696e67000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000636c61737320616374696f6e000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000453c6120687265663d68747470733a2f2f796f7574752e62652f326768637661563149424d3e444c41205069706572204c697469676174696f6e2046756e64696e673c2f613e000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "5802888",
+    "txreceipt_status": "1",
+    "gasUsed": "114055",
+    "confirmations": "55806400",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/2ghcvaV1IBM>DLA Piper Litigation Funding</a>",
+    "receivers": [
+      "0x6c6567616C000000000000000000000000000000",
+      "0x66756e64696E6700000000000000000000000000",
+      "0x636C61737320616374696f6E0000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "legal",
+      "funding",
+      "class action",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/2ghcvaV1IBM>DLA Piper Litigation Funding</a>"
+  },
+  "summary": {
+    "txid": "1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c",
+    "hash": "0x1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c",
+    "title": "<a href=https://youtu.be/2ghcvaV1IBM>DLA Piper Litigation Funding</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 32657097,
+    "blockHeight": 32657097,
+    "blockTime": 1662247181,
+    "date": "2022-09-03T23:19:41.000Z",
+    "value": "0",
+    "gasUsed": "114055",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x1c1cfbb4020071221f01042ff4c52765377e221756857bdf866685e9e840e53c"
+  }
+}

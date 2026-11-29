@@ -1,0 +1,86 @@
+{
+  "txid": "548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22",
+  "hash": "0x548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:30.044Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "28435643",
+    "blockHash": "0xddc636690a01931c293c2860d679fa7a4aca58de33a9b4683d2b07974e394d19",
+    "timeStamp": "1652805254",
+    "hash": "0x548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22",
+    "nonce": "104",
+    "transactionIndex": "72",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "50053",
+    "gasPrice": "107967198205",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000086000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000013b4920676f742074686520696d6167652066656174757265206f66207468697320776f726b696e672c20627574206e6f7720492072756e20696e746f20746865206973737565207468617420746865206d696e65727320617265206e6f742077696c6c696e6720746f20616c7761797320616464206d79206875676520696d6167652066696c652c20736f204920776f756c64206861766520746f206d617962652074696d65207768656e20492074727920746f2061646420696d616765732e20497420697320616e20696e746572657374696e6720746573742c2062757420616c736f206265696e672061626c6520746f206d6f7665206261636b20616e6420666f727468206265747765656e20646966666572656e74207761797320746f20636f6d6d756e69636174652069732070726574747920657069632e0000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "11099215",
+    "txreceipt_status": "1",
+    "gasUsed": "33369",
+    "confirmations": "60027854",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "I got the image feature of this working, but now I run into the issue that the miners are not willing to always add my huge image file, so I would have to maybe time when I try to add images. It is an interesting test, but also being able to move back and forth between different ways to communicate is pretty epic.",
+    "receivers": [
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "I got the image feature of this working, but now I run into the issue that the miners are not willing to always add my huge image file, so I would have to maybe time when I try to add images. It is an interesting test, but also being able to move back and forth between different ways to communicate is pretty epic."
+  },
+  "summary": {
+    "txid": "548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22",
+    "hash": "0x548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22",
+    "title": "I got the image feature of this working, but now I run into the issue that the miners are not willing to always add my h",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 28435643,
+    "blockHeight": 28435643,
+    "blockTime": 1652805254,
+    "date": "2022-05-17T16:34:14.000Z",
+    "value": "0",
+    "gasUsed": "33369",
+    "inputBytes": 644,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x548a259439585133800370b9f8fed1c2b1c83e2163cd5f7d6e2130426ddecf22"
+  }
+}

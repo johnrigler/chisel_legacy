@@ -1,0 +1,86 @@
+{
+  "txid": "f597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00",
+  "hash": "0xf597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.440Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "68293568",
+    "blockHash": "0xe1ada2b44800138f346f853f42a42574617d333b7ddf5418cb2f58372db3ddee",
+    "timeStamp": "1740355224",
+    "hash": "0xf597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00",
+    "nonce": "342",
+    "transactionIndex": "4",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99091",
+    "gasPrice": "55000000000",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006963700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000063756265746f70696100000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000503c6120687265663d68747470733a2f2f6d716b646d2d7a716161612d61616161682d61626c73612d6361692e7261772e6963302e6170702f3e4943502047616d653a2043756265746f7069613c2f613e00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "879898",
+    "txreceipt_status": "1",
+    "gasUsed": "98119",
+    "confirmations": "20169929",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://mqkdm-zqaaa-aaaah-ablsa-cai.raw.ic0.app/>ICP Game: Cubetopia</a>",
+    "receivers": [
+      "0x6963700000000000000000000000000000000000",
+      "0x63756265746f7069610000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "icp",
+      "cubetopia",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://mqkdm-zqaaa-aaaah-ablsa-cai.raw.ic0.app/>ICP Game: Cubetopia</a>"
+  },
+  "summary": {
+    "txid": "f597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00",
+    "hash": "0xf597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00",
+    "title": "<a href=https://mqkdm-zqaaa-aaaah-ablsa-cai.raw.ic0.app/>ICP Game: Cubetopia</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 68293568,
+    "blockHeight": 68293568,
+    "blockTime": 1740355224,
+    "date": "2025-02-24T00:00:24.000Z",
+    "value": "0",
+    "gasUsed": "98119",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xf597aaa2bf0b59afe9c99034dd943421de25a65ce518ea3f420c8386a5d48b00"
+  }
+}

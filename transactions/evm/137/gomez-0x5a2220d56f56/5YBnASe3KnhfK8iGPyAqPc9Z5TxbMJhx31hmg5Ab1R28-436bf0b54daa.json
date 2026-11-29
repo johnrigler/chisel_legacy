@@ -1,0 +1,86 @@
+{
+  "txid": "436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1",
+  "hash": "0x436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.566Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "52825352",
+    "blockHash": "0x1675c3db180256a2ba7e3e1164ccc25750d3f9c07c8b105f9ecf1ea3a4f3daa8",
+    "timeStamp": "1706395000",
+    "hash": "0x436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1",
+    "nonce": "195",
+    "transactionIndex": "40",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "133836",
+    "gasPrice": "30000000070",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000746f6d20676f6f6477696e000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000023574542337a7a7a0000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008e53c7072653e0a41206c6f74206f66207665727920736d61727420696e666c75656e7469616c2070656f706c6520706564646c656420576562332c20426c6f636b636861696e2c204e465427732c2044414f277320666f722061206c6f6e672074696d652c20616e64206d6f73742070656f706c6520776f756c64206167726565207468657920776572652075747465726c792077726f6e672e0a0a4d616e792077657265206e616976652c206d616e79206d6f72652077657265206772656564792c206d616e79206b6e657720746f6f206d7563682061626f7574207465636820616e64206e6f7420656e6f7567682061626f75742070656f706c6520616e64206f7267616e697a6174696f6e7320616e642c2077656c6c2c207265616c6974792e204275742049207468696e6b207468652067656e6572616c2068797065207761732064726976656e206279207468652069646561207468617420697420776f726b65642077656c6c20666f722065766572796f6e652e204974277320736d617274206173206120436f6e73756c74616e7420746f20736179202245766572797468696e67206973206368616e67696e672c20706179206d6520746f2061647669736522200a0a4170706172656e746c792061626f757420243934626e20776173207370656e74206f6e20576562332070726f6a656374732c20776869636820697320756e666169726c792061636375726174652062656361757365206e6f626f647920636f756c6420657665722064657363726962652077686174206120576562332070726f6a656374207761732c20626563617573652057656233206469646e27742068617665206120776f726b61626c6520646566696e6974696f6e2c207768696368206e6f626f6479207365656d656420746f2066696e642070726f626c656d617469632e204966205765623120776173207468652077656220617320666978656420706167657320616e64206669786564206c696e6b732c20576562322077617320612064796e616d69632077656220636f6e7374727563746564206279206c696e6b7320616e642063616c6c206f7574732c206d616465206f662061737365747320696e206f7468657220706c616365732e205765623320776173206e6576657220746865206e657874206c6f676963616c20737465702c20576562332077617320746865204672616e6b656e737465696e206368696c64206f662061626f757420332d35207072696f72206d6f76656d656e747320616c6c2061626f757420746f206661696c2c205765623320776173206120766167756520636f6e7461696e657220666f7220616e796f6e657320686f70657320746f2066696e616c6c792066696e6420737563636573732e200a0a4f6620636f7572736520492077726f74652061626f757420616c6c206f662074686973206174207468652074696d652c20686f772043727970746f207761732064756d622c20686f77204e46542773206d616465206e6f2073656e73652c20686f7720746865204d65746176657273652077617320656d62617272617373696e676c79206d697367756964656420616e6420686f70656c65737320616e64204920776173206a75737420746f6c642022686176652066756e206265696e6720706f6f722220616e642022492062657420796f75207468726f756768742074686520696e7465726e65742077617320676f696e6720746f20626520612066616420746f6f220a0a416e797761792c207468697320706f73742069736e27742061626f7574206d652c206f722074686520706f6f7220696e63656e7469766573206f6620746865206d6f6465726e20776f726c642c20697427732061626f757420686f7720616d617a696e67206974206973207468617420796f752063616e20626520736f2077726f6e672c20666f7220736f206c6f6e672c2061626f757420736f206d616e7920746563686e6f6c6f676965732c20616e6420697420646f65736e2774207365656d20746f206d61747465722e0a0a54686f7365207769746820352c303030207374726f6e67206e6577736c6574746572732061626f757420566f69636520696e74657266616365732c207069766f74656420746f206265696e672065787065727473206f6e20746865204d6574617665727365202820746f2061206c61726765722061756469656e636529202c20746f2065787065727473206f6e2057656233202820746f206163636c61696d2920616e64206e6f7720636c61696d20746f2062652065787065727473206f6e2041492e200a0a57652764206265207769736520746f2072656d656d6265722077686f206b65657073206265696e6720746f74616c6c792077726f6e6720616e642070657268617073206e6f742067697665207468656d20736f206d75636820737061636520666f72206576657279207574746572616e63652e2046726f6d204368726973204469786f6e20746f20436174687920576f6f6420746f204368616d6174682050616c6968617069746979612c207765276420626520736d61727420746f2072656d656d626572207468617420796f752063616e206265207269676874206f6e636520616e642077726f6e672031302074696d65732c20616e642070656f706c65206d6179207374696c6c2061747472696275746520697420746f20676f6f64206a7564676d656e74206e6f74206c75636b2e0a0a4974277320677265617420746f20756e6465727374616e6420746563682c20627574206974277320766974616c20746f20756e6465727374616e642070656f706c6520616e642074686520776f726c642e20416e6420746865206272696c6c69616e74206972726174696f6e616c69747920616e64206c617a696e65737320776520656d627261636520696e206f7572207472696265732e200a3c2f7072653e0a3c6120687265663d2268747470733a2f2f7777772e6c696e6b6564696e2e636f6d2f666565642f7570646174652f75726e3a6c693a61637469766974793a373135373130363236363839353531393734342f223e4c696e6b6564496e2041727469636c65206f6e205765623320627920546f6d20476f6f6477696e3c2f613e000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6416795",
+    "txreceipt_status": "1",
+    "gasUsed": "133836",
+    "confirmations": "35638145",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\nA lot of very smart influential people peddled Web3, Blockchain, NFT's, DAO's for a long time, and most people would agree they were utterly wrong.\n\nMany were naive, many more were greedy, many knew too much about tech and not enough about people and organizations and, well, reality. But I think the general hype was driven by the idea that it worked well for everyone. It's smart as a Consultant to say \"Everything is changing, pay me to advise\" \n\nApparently about $94bn was spent on Web3 projects, which is unfairly accurate because nobody could ever describe what a Web3 project was, because Web3 didn't have a workable definition, which nobody seemed to find problematic. If Web1 was the web as fixed pages and fixed links, Web2 was a dynamic web constructed by links and call outs, made of assets in other places. Web3 was never the next logical step, Web3 was the Frankenstein child of about 3-5 prior movements all about to fail, Web3 was a vague container for anyones hopes to finally find success. \n\nOf course I wrote about all of this at the time, how Crypto was dumb, how NFT's made no sense, how the Metaverse was embarrassingly misguided and hopeless and I was just told \"have fun being poor\" and \"I bet you throught the internet was going to be a fad too\"\n\nAnyway, this post isn't about me, or the poor incentives of the modern world, it's about how amazing it is that you can be so wrong, for so long, about so many technologies, and it doesn't seem to matter.\n\nThose with 5,000 strong newsletters about Voice interfaces, pivoted to being experts on the Metaverse ( to a larger audience) , to experts on Web3 ( to acclaim) and now claim to be experts on AI. \n\nWe'd be wise to remember who keeps being totally wrong and perhaps not give them so much space for every utterance. From Chris Dixon to Cathy Wood to Chamath Palihapitiya, we'd be smart to remember that you can be right once and wrong 10 times, and people may still attribute it to good judgment not luck.\n\nIt's great to understand tech, but it's vital to understand people and the world. And the brilliant irrationality and laziness we embrace in our tribes. \n</pre>\n<a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7157106266895519744/\">LinkedIn Article on Web3 by Tom Goodwin</a>",
+    "receivers": [
+      "0x746F6D20676F6f6477696e000000000000000000",
+      "0x23574542337a7A7A000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "tom goodwin",
+      "#WEB3zzz",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\nA lot of very smart influential people peddled Web3, Blockchain, NFT's, DAO's for a long time, and most people would agree they were utterly wrong.\n\nMany were naive, many more were greedy, many knew too much about tech and not enough about people and organizations and, well, reality. But I think the general hype was driven by the idea that it worked well for everyone. It's smart as a Consultant to say \"Everything is changing, pay me to advise\" \n\nApparently about $94bn was spent on Web3 projects, which is unfairly accurate because nobody could ever describe what a Web3 project was, because Web3 didn't have a workable definition, which nobody seemed to find problematic. If Web1 was the web as fixed pages and fixed links, Web2 was a dynamic web constructed by links and call outs, made of assets in other places. Web3 was never the next logical step, Web3 was the Frankenstein child of about 3-5 prior movements all about to fail, Web3 was a vague container for anyones hopes to finally find success. \n\nOf course I wrote about all of this at the time, how Crypto was dumb, how NFT's made no sense, how the Metaverse was embarrassingly misguided and hopeless and I was just told \"have fun being poor\" and \"I bet you throught the internet was going to be a fad too\"\n\nAnyway, this post isn't about me, or the poor incentives of the modern world, it's about how amazing it is that you can be so wrong, for so long, about so many technologies, and it doesn't seem to matter.\n\nThose with 5,000 strong newsletters about Voice interfaces, pivoted to being experts on the Metaverse ( to a larger audience) , to experts on Web3 ( to acclaim) and now claim to be experts on AI. \n\nWe'd be wise to remember who keeps being totally wrong and perhaps not give them so much space for every utterance. From Chris Dixon to Cathy Wood to Chamath Palihapitiya, we'd be smart to remember that you can be right once and wrong 10 times, and people may still attribute it to good judgment not luck.\n\nIt's great to understand tech, but it's vital to understand people and the world. And the brilliant irrationality and laziness we embrace in our tribes. \n</pre>\n<a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7157106266895519744/\">LinkedIn Article on Web3 by Tom Goodwin</a>"
+  },
+  "summary": {
+    "txid": "436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1",
+    "hash": "0x436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1",
+    "title": "<pre> A lot of very smart influential people peddled Web3, Blockchain, NFT's, DAO's for a long time, and most people wou",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 52825352,
+    "blockHeight": 52825352,
+    "blockTime": 1706395000,
+    "date": "2024-01-27T22:36:40.000Z",
+    "value": "0",
+    "gasUsed": "133836",
+    "inputBytes": 2628,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x436bf0b54daad43847c2bfaa095a99ee25e3bbc4632f5d7579f56a307e0668e1"
+  }
+}

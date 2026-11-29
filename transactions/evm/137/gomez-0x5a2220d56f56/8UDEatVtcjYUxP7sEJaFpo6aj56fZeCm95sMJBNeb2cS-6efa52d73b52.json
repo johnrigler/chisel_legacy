@@ -1,0 +1,86 @@
+{
+  "txid": "6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb",
+  "hash": "0x6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.608Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "46758904",
+    "blockHash": "0x5a112903472acf14b21bcf9825f9605e386bfcc796cc7ea141953d8e1ff413eb",
+    "timeStamp": "1693014721",
+    "hash": "0x6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb",
+    "nonce": "62",
+    "transactionIndex": "39",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "255525",
+    "gasPrice": "121732896466",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000c1c7d4c7c4100f4e2493c421d44421db53512e400000000000000000000000000000000000000000000000000000000000000020000000000000000000000003974682042617074697374000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000043687572636800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000236576616c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001373c7072653e0a54686520666972737420696e64657820697320696e206261736536343a0a626173653634546f486578282244427839544878424150546953547843485552434862553145755222290a0a5468697320696e64657820697320612073686f7274656e656420646f6765636f696e2f64696769627974652061646472657373206f663a0a4442783954487842415054695354784348555243487a7a7a7a7a7a7a6255314575520a0a416e20696e7465726e616c20616464726573732f6163636f756e7420736561726368207468726f75676820706f6c79676f6e7363616e0a73686f756c642066696e6420746869732e0a3c2f7072653e0a3c7363726970743e616c6572742822436869636b205472616374732061726520696e73616e652122293c2f7363726970743e0a0a0a3c2f7072653e000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "9729332",
+    "txreceipt_status": "1",
+    "gasUsed": "168113",
+    "confirmations": "41704593",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\nThe first index is in base64:\nbase64ToHex(\"DBx9THxBAPTiSTxCHURCHbU1EuR\")\n\nThis index is a shortened dogecoin/digibyte address of:\nDBx9THxBAPTiSTxCHURCHzzzzzzzbU1EuR\n\nAn internal address/account search through polygonscan\nshould find this.\n</pre>\n<script>alert(\"Chick Tracts are insane!\")</script>\n\n\n</pre>",
+    "receivers": [
+      "0x0c1c7d4C7C4100f4e2493C421d44421db53512e4",
+      "0x3974682042617074697374000000000000000000",
+      "0x4368757263680000000000000000000000000000",
+      "0x236576616C000000000000000000000000000000"
+    ],
+    "words": [
+      "\f\u001c}L|A",
+      "9th Baptist",
+      "Church",
+      "#eval"
+    ],
+    "amounts": [
+      "2",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\nThe first index is in base64:\nbase64ToHex(\"DBx9THxBAPTiSTxCHURCHbU1EuR\")\n\nThis index is a shortened dogecoin/digibyte address of:\nDBx9THxBAPTiSTxCHURCHzzzzzzzbU1EuR\n\nAn internal address/account search through polygonscan\nshould find this.\n</pre>\n<script>alert(\"Chick Tracts are insane!\")</script>\n\n\n</pre>"
+  },
+  "summary": {
+    "txid": "6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb",
+    "hash": "0x6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb",
+    "title": "<pre> The first index is in base64: base64ToHex(\"DBx9THxBAPTiSTxCHURCHbU1EuR\") This index is a shortened dogecoin/digiby",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 46758904,
+    "blockHeight": 46758904,
+    "blockTime": 1693014721,
+    "date": "2023-08-26T01:52:01.000Z",
+    "value": "0",
+    "gasUsed": "168113",
+    "inputBytes": 644,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x6efa52d73b5296a1b0c1b380af52825eaf7334a89c56628b2325caeba112a0eb"
+  }
+}

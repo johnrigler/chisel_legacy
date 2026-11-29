@@ -1,0 +1,86 @@
+{
+  "txid": "af3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851",
+  "hash": "0xaf3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.679Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "40992460",
+    "blockHash": "0xa4ad7332f5bedabc18d7630345057b8f7160358dad4a68b3ccc8bd77b322ccc3",
+    "timeStamp": "1680296632",
+    "hash": "0xaf3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851",
+    "nonce": "85",
+    "transactionIndex": "44",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "248262",
+    "gasPrice": "87279499072",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000076616e696c6c6100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000063686f636f6c61746500000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000737472617762657272790000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006f746865720000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000001349636520437265616d204368616c6c656e676500000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "10140574",
+    "txreceipt_status": "1",
+    "gasUsed": "163271",
+    "confirmations": "47471037",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "Ice Cream Challenge",
+    "receivers": [
+      "0x76616E696C6C6100000000000000000000000000",
+      "0x63686F636F6C6174650000000000000000000000",
+      "0x7374726177626572727900000000000000000000",
+      "0x6f74686572000000000000000000000000000000"
+    ],
+    "words": [
+      "vanilla",
+      "chocolate",
+      "strawberry",
+      "other"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "Ice Cream Challenge"
+  },
+  "summary": {
+    "txid": "af3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851",
+    "hash": "0xaf3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851",
+    "title": "Ice Cream Challenge",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 40992460,
+    "blockHeight": 40992460,
+    "blockTime": 1680296632,
+    "date": "2023-03-31T21:03:52.000Z",
+    "value": "0",
+    "gasUsed": "163271",
+    "inputBytes": 356,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xaf3df809d9db07b2a52a761b2b3b1394f5953b3c260e030fcfdce7fea65f1851"
+  }
+}

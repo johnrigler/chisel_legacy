@@ -1,0 +1,86 @@
+{
+  "txid": "cd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9",
+  "hash": "0xcd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.617Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "45949473",
+    "blockHash": "0xcb7b673981bb127f137627303341dffd56c89ffb65fb2323fcfb2d7bc42c114f",
+    "timeStamp": "1691261230",
+    "hash": "0xcd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9",
+    "nonce": "55",
+    "transactionIndex": "82",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99721",
+    "gasPrice": "96100627035",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000736565206c6967687400000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000626f62206d6f756c6400000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ae3c6120687265663d68747470733a2f2f6f70656e2e73706f746966792e636f6d2f747261636b2f374c644b4d424b74686364426e41716c4149477143423f73693d567751476c715639536d326d344e344a6a784b4f715126636f6e746578743d73706f74696679253341706c61796c6973742533413337693964515a4631445a303665764f3035377044313e5365652061204c6974746c65204c69676874202d20426f62204d6f756c643c2f613e000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "28131771",
+    "txreceipt_status": "1",
+    "gasUsed": "99721",
+    "confirmations": "42514024",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://open.spotify.com/track/7LdKMBKthcdBnAqlAIGqCB?si=VwQGlqV9Sm2m4N4JjxKOqQ&context=spotify%3Aplaylist%3A37i9dQZF1DZ06evO057pD1>See a Little Light - Bob Mould</a>",
+    "receivers": [
+      "0x736565206c696768740000000000000000000000",
+      "0x626F62206D6f756C640000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "see light",
+      "bob mould",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://open.spotify.com/track/7LdKMBKthcdBnAqlAIGqCB?si=VwQGlqV9Sm2m4N4JjxKOqQ&context=spotify%3Aplaylist%3A37i9dQZF1DZ06evO057pD1>See a Little Light - Bob Mould</a>"
+  },
+  "summary": {
+    "txid": "cd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9",
+    "hash": "0xcd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9",
+    "title": "<a href=https://open.spotify.com/track/7LdKMBKthcdBnAqlAIGqCB?si=VwQGlqV9Sm2m4N4JjxKOqQ&context=spotify%3Aplaylist%3A37i",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 45949473,
+    "blockHeight": 45949473,
+    "blockTime": 1691261230,
+    "date": "2023-08-05T18:47:10.000Z",
+    "value": "0",
+    "gasUsed": "99721",
+    "inputBytes": 516,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xcd044c2cf7da4fa297d36484657705c14527e91653a6053807b18b162073cdf9"
+  }
+}

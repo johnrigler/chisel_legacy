@@ -1,0 +1,86 @@
+{
+  "txid": "0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6",
+  "hash": "0x0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.830Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "35251988",
+    "blockHash": "0xc853d14513f3a9af36da1ccb71fe91270a8ed2e68ab63119445ac53a4b105841",
+    "timeStamp": "1667695087",
+    "hash": "0x0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6",
+    "nonce": "27",
+    "transactionIndex": "87",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "45103",
+    "gasPrice": "57152803942",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000703c6120687265663d68747470733a2f2f7777772e796f75747562652e636f6d2f77617463683f763d6b417a6467596c302d6c513e5368616d7320616c2d4d612761726966202d20546865204d6f73742044616e6765726f757320426f6f6b20696e2074686520576f726c643f3c2f613e00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "12956585",
+    "txreceipt_status": "1",
+    "gasUsed": "30069",
+    "confirmations": "53211509",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://www.youtube.com/watch?v=kAzdgYl0-lQ>Shams al-Ma'arif - The Most Dangerous Book in the World?</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://www.youtube.com/watch?v=kAzdgYl0-lQ>Shams al-Ma'arif - The Most Dangerous Book in the World?</a>"
+  },
+  "summary": {
+    "txid": "0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6",
+    "hash": "0x0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6",
+    "title": "<a href=https://www.youtube.com/watch?v=kAzdgYl0-lQ>Shams al-Ma'arif - The Most Dangerous Book in the World?</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 35251988,
+    "blockHeight": 35251988,
+    "blockTime": 1667695087,
+    "date": "2022-11-06T00:38:07.000Z",
+    "value": "0",
+    "gasUsed": "30069",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x0150b3b9086e64a0b1d1ec2a13ad122b915d6661c999165f959862f09e3ffaa6"
+  }
+}

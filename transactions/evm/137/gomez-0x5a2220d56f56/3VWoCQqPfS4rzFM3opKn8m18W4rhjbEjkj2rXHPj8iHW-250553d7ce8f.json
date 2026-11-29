@@ -1,0 +1,86 @@
+{
+  "txid": "250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9",
+  "hash": "0x250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.430Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "68819878",
+    "blockHash": "0x7fb69493205562c59fa51da82b078f540b464c04c8961d6c0fa0e46164be759e",
+    "timeStamp": "1741487069",
+    "hash": "0x250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9",
+    "nonce": "192",
+    "transactionIndex": "61",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "30576",
+    "gasPrice": "26345101660",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007d3c6120687265663d68747470733a2f2f7a747269766961706c75732e636f6d2f7472697669612f302e312e34392f696e6465782e68746d6c3f6c6f6262795f7569643d78385339625853654651414242347153743870575866524f797434386e5a6e6d3e42756262612773203333205461626c652047616d653c2f613e000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6556895",
+    "txreceipt_status": "1",
+    "gasUsed": "30225",
+    "confirmations": "19643619",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://ztriviaplus.com/trivia/0.1.49/index.html?lobby_uid=x8S9bXSeFQABB4qSt8pWXfROyt48nZnm>Bubba's 33 Table Game</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://ztriviaplus.com/trivia/0.1.49/index.html?lobby_uid=x8S9bXSeFQABB4qSt8pWXfROyt48nZnm>Bubba's 33 Table Game</a>"
+  },
+  "summary": {
+    "txid": "250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9",
+    "hash": "0x250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9",
+    "title": "<a href=https://ztriviaplus.com/trivia/0.1.49/index.html?lobby_uid=x8S9bXSeFQABB4qSt8pWXfROyt48nZnm>Bubba's 33 Table Gam",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 68819878,
+    "blockHeight": 68819878,
+    "blockTime": 1741487069,
+    "date": "2025-03-09T02:24:29.000Z",
+    "value": "0",
+    "gasUsed": "30225",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x250553d7ce8f0675b0e6597e0bd1ad054bafd66bf26736870aa397358aaf7ff9"
+  }
+}

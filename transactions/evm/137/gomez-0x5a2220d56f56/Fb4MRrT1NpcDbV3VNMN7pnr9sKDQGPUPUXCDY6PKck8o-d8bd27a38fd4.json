@@ -1,0 +1,86 @@
+{
+  "txid": "d8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8",
+  "hash": "0xd8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.607Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "46823586",
+    "blockHash": "0x47443b45e629e8b846665e509f5281b78949107128bd8a151c92ffdf4c97fc0a",
+    "timeStamp": "1693154839",
+    "hash": "0xd8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8",
+    "nonce": "63",
+    "transactionIndex": "52",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "63859",
+    "gasPrice": "100411063644",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000005465642054616c6b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000503c6120687265663d68747470733a2f2f796f7574752e62652f4a463248736f58486f49493f73693d4d623575307344716932583658675a643e3135204d696e75746573206f662047726163653c2f613e00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6386904",
+    "txreceipt_status": "1",
+    "gasUsed": "63859",
+    "confirmations": "41639911",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/JF2HsoXHoII?si=Mb5u0sDqi2X6XgZd>15 Minutes of Grace</a>",
+    "receivers": [
+      "0x5465642054616c6b000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "Ted Talk",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/JF2HsoXHoII?si=Mb5u0sDqi2X6XgZd>15 Minutes of Grace</a>"
+  },
+  "summary": {
+    "txid": "d8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8",
+    "hash": "0xd8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8",
+    "title": "<a href=https://youtu.be/JF2HsoXHoII?si=Mb5u0sDqi2X6XgZd>15 Minutes of Grace</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 46823586,
+    "blockHeight": 46823586,
+    "blockTime": 1693154839,
+    "date": "2023-08-27T16:47:19.000Z",
+    "value": "0",
+    "gasUsed": "63859",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xd8bd27a38fd404df6834b1eb12620e44c7970ac7279b626f55f49b312c650fe8"
+  }
+}

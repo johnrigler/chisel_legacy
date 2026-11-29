@@ -1,0 +1,86 @@
+{
+  "txid": "8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69",
+  "hash": "0x8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.485Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "59674313",
+    "blockHash": "0xbad87bac91041ce6b89e1fceed261c3c106a2040e014e13e3899db5602911112",
+    "timeStamp": "1721659537",
+    "hash": "0x8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69",
+    "nonce": "90",
+    "transactionIndex": "75",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "100392",
+    "gasPrice": "30000067205",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002358404a475f4e756b6500000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000040496e7465726e65744f6642756773000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000573c6120687265663d68747470733a2f2f796f7574752e62652f58754e5f4746467a4a69513f73693d5775307038737450574e596d513037733e41492048617320612042696720446174612050726f626c656d213c2f613e000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "16729140",
+    "txreceipt_status": "1",
+    "gasUsed": "98359",
+    "confirmations": "28789184",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/XuN_GFFzJiQ?si=Wu0p8stPWNYmQ07s>AI Has a Big Data Problem!</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x2358404a475f4e756B6500000000000000000000",
+      "0x40496E7465726e65744f66427567730000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "#X@JG_Nuke",
+      "@InternetOfBugs",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/XuN_GFFzJiQ?si=Wu0p8stPWNYmQ07s>AI Has a Big Data Problem!</a>"
+  },
+  "summary": {
+    "txid": "8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69",
+    "hash": "0x8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69",
+    "title": "<a href=https://youtu.be/XuN_GFFzJiQ?si=Wu0p8stPWNYmQ07s>AI Has a Big Data Problem!</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 59674313,
+    "blockHeight": 59674313,
+    "blockTime": 1721659537,
+    "date": "2024-07-22T14:45:37.000Z",
+    "value": "0",
+    "gasUsed": "98359",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x8578ca86d97b7bc732ab213552322fe8e368e7dda04e594435707b48b33dcd69"
+  }
+}

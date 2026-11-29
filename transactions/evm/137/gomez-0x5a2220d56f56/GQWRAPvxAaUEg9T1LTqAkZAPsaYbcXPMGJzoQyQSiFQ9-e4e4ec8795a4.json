@@ -1,0 +1,86 @@
+{
+  "txid": "e4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e",
+  "hash": "0xe4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.698Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "40830576",
+    "blockHash": "0xb2e8bb556262613b1ef343a5c0317849f228a8f23e8eece0791f3655ebeb1649",
+    "timeStamp": "1679933335",
+    "hash": "0xe4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e",
+    "nonce": "82",
+    "transactionIndex": "121",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "96493",
+    "gasPrice": "257400777986",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006672656554616c6b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006c3c6120687265663d68747470733a2f2f706f6c79676f6e7363616e2e636f6d2f616464726573732f3078303037363431366338346337313531636165666137346333653039643665626632663239366261303e4e6577206672656554616c6b20636f6e74726163743c2f613e0000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "19809436",
+    "txreceipt_status": "1",
+    "gasUsed": "64329",
+    "confirmations": "47632921",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://polygonscan.com/address/0x0076416c84c7151caefa74c3e09d6ebf2f296ba0>New freeTalk contract</a>",
+    "receivers": [
+      "0x6672656554616C6B000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "freeTalk",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://polygonscan.com/address/0x0076416c84c7151caefa74c3e09d6ebf2f296ba0>New freeTalk contract</a>"
+  },
+  "summary": {
+    "txid": "e4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e",
+    "hash": "0xe4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e",
+    "title": "<a href=https://polygonscan.com/address/0x0076416c84c7151caefa74c3e09d6ebf2f296ba0>New freeTalk contract</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 40830576,
+    "blockHeight": 40830576,
+    "blockTime": 1679933335,
+    "date": "2023-03-27T16:08:55.000Z",
+    "value": "0",
+    "gasUsed": "64329",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xe4e4ec8795a4177363bf76712b4a54fbd3d11b5e571c3f5942c8c10ae22a890e"
+  }
+}

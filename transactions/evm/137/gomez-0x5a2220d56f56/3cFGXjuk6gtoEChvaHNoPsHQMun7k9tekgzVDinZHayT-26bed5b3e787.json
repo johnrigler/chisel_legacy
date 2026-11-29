@@ -1,0 +1,86 @@
+{
+  "txid": "26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e",
+  "hash": "0x26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.564Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "52826929",
+    "blockHash": "0x29d5ee9ad067af19aebfec54b305682eff41e90851d2fbcb467a17d71f3ae9cc",
+    "timeStamp": "1706398779",
+    "hash": "0x26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e",
+    "nonce": "196",
+    "transactionIndex": "77",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "49757",
+    "gasPrice": "30000015180",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000746f6d20676f6f6477696e000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000023574542337a7a7a0000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b03c6120687265663d68747470733a2f2f766f6361726f6f2e636f6d2f316b434b4947664e7334424b3e4d79205765623320566f6361726f6f20766f63616c20726573706f6e736520746f20546f70203458204c696e6b6564496e20566f69636520546f6d20476f6f6477696e20726567617264696e67207468652064656d697365206f662e2e2e77656c6c2074686973207468696e672074686174206973207374696c6c20616c6976652e203c2f613e00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "12974235",
+    "txreceipt_status": "1",
+    "gasUsed": "49757",
+    "confirmations": "35636568",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://vocaroo.com/1kCKIGfNs4BK>My Web3 Vocaroo vocal response to Top 4X LinkedIn Voice Tom Goodwin regarding the demise of...well this thing that is still alive. </a>",
+    "receivers": [
+      "0x746F6D20676F6f6477696e000000000000000000",
+      "0x23574542337a7A7A000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "tom goodwin",
+      "#WEB3zzz",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://vocaroo.com/1kCKIGfNs4BK>My Web3 Vocaroo vocal response to Top 4X LinkedIn Voice Tom Goodwin regarding the demise of...well this thing that is still alive. </a>"
+  },
+  "summary": {
+    "txid": "26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e",
+    "hash": "0x26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e",
+    "title": "<a href=https://vocaroo.com/1kCKIGfNs4BK>My Web3 Vocaroo vocal response to Top 4X LinkedIn Voice Tom Goodwin regarding t",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 52826929,
+    "blockHeight": 52826929,
+    "blockTime": 1706398779,
+    "date": "2024-01-27T23:39:39.000Z",
+    "value": "0",
+    "gasUsed": "49757",
+    "inputBytes": 516,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x26bed5b3e787dcac80d9ae772cec4c99f182700ecdf57a3deb312b23da13b84e"
+  }
+}

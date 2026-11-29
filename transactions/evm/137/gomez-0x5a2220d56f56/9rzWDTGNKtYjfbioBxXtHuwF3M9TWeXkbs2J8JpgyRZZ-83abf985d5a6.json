@@ -1,0 +1,86 @@
+{
+  "txid": "83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810",
+  "hash": "0x83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.833Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "33967249",
+    "blockHash": "0x21fb4dc6a2c7e18729f3d20f9cdf0c0a44f54f2200f6eecc8b53529fb78d5386",
+    "timeStamp": "1664984778",
+    "hash": "0x83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810",
+    "nonce": "233",
+    "transactionIndex": "64",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "107463",
+    "gasPrice": "30860686327",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000636672746300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006c6567616c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000064616f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005a3c6120687265663d68747470733a2f2f6d6f62696c652e747769747465722e636f6d2f692f7370616365732f316e414a4572506a6e6a6e784c3e434654432076732e20625a65726f5820616e64204f6f6b692044414f3c2f613e000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "10982920",
+    "txreceipt_status": "1",
+    "gasUsed": "107463",
+    "confirmations": "54496248",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://mobile.twitter.com/i/spaces/1nAJErPjnjnxL>CFTC vs. bZeroX and Ooki DAO</a>",
+    "receivers": [
+      "0x6366727463000000000000000000000000000000",
+      "0x6c6567616C000000000000000000000000000000",
+      "0x64616f0000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "cfrtc",
+      "legal",
+      "dao",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://mobile.twitter.com/i/spaces/1nAJErPjnjnxL>CFTC vs. bZeroX and Ooki DAO</a>"
+  },
+  "summary": {
+    "txid": "83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810",
+    "hash": "0x83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810",
+    "title": "<a href=https://mobile.twitter.com/i/spaces/1nAJErPjnjnxL>CFTC vs. bZeroX and Ooki DAO</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 33967249,
+    "blockHeight": 33967249,
+    "blockTime": 1664984778,
+    "date": "2022-10-05T15:46:18.000Z",
+    "value": "0",
+    "gasUsed": "107463",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x83abf985d5a6ccf01d50eab392d98e18d55833b0370b92a4cdbcf63046b31810"
+  }
+}

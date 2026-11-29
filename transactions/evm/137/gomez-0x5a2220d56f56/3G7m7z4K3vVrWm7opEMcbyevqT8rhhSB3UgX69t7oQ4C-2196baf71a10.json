@@ -1,0 +1,86 @@
+{
+  "txid": "2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5",
+  "hash": "0x2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.993Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "29885384",
+    "blockHash": "0x5dcc6f08c73b82aa928fad8490773f8317f9628a53d1028f31cc6333c00903a5",
+    "timeStamp": "1655941172",
+    "hash": "0x2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5",
+    "nonce": "211",
+    "transactionIndex": "36",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "147793",
+    "gasPrice": "30000000016",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000062616e616e6100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000736369656e6365000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000008600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000086000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000643c6120687265663d68747470733a2f2f7777772e796f75747562652e636f6d2f77617463683f763d6578305552462d68576a343e5468652054657272696679696e672054727574682041626f75742042616e616e6173207c2053636953686f773c2f613e00000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6293174",
+    "txreceipt_status": "1",
+    "gasUsed": "98529",
+    "confirmations": "58578113",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://www.youtube.com/watch?v=ex0URF-hWj4>The Terrifying Truth About Bananas | SciShow</a>",
+    "receivers": [
+      "0x62616E616e610000000000000000000000000000",
+      "0x736369656e636500000000000000000000000000",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086"
+    ],
+    "words": [
+      "banana",
+      "science",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://www.youtube.com/watch?v=ex0URF-hWj4>The Terrifying Truth About Bananas | SciShow</a>"
+  },
+  "summary": {
+    "txid": "2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5",
+    "hash": "0x2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5",
+    "title": "<a href=https://www.youtube.com/watch?v=ex0URF-hWj4>The Terrifying Truth About Bananas | SciShow</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 29885384,
+    "blockHeight": 29885384,
+    "blockTime": 1655941172,
+    "date": "2022-06-22T23:39:32.000Z",
+    "value": "0",
+    "gasUsed": "98529",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x2196baf71a107b9436edff45a84f74a8f81919cb5ef70267f8d8877e79bcb5e5"
+  }
+}

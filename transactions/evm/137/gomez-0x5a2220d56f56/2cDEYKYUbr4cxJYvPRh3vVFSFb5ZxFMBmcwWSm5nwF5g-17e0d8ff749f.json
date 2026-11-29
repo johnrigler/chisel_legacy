@@ -1,0 +1,86 @@
+{
+  "txid": "17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47",
+  "hash": "0x17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.823Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "36179848",
+    "blockHash": "0xe1cada8e86f27c0288203a846b79a251f78b4ace85b9cb6991d8b982e0ab3009",
+    "timeStamp": "1669654520",
+    "hash": "0x17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47",
+    "nonce": "237",
+    "transactionIndex": "106",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "31779",
+    "gasPrice": "119544324568",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dd3c6120687265663d68747470733a2f2f657468657265756d2e737461636b65786368616e67652e636f6d2f7175657374696f6e732f36343431382f686f772d69732d6d6574616d61736b2d61626c652d746f2d73656e642d65726332302d746f6b656e732d776974686f75742d6162693e68747470733a2f2f657468657265756d2e737461636b65786368616e67652e636f6d2f7175657374696f6e732f36343431382f686f772d69732d6d6574616d61736b2d61626c652d746f2d73656e642d65726332302d746f6b656e732d776974686f75742d6162693c2f613e000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "13425439",
+    "txreceipt_status": "1",
+    "gasUsed": "31779",
+    "confirmations": "52283649",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://ethereum.stackexchange.com/questions/64418/how-is-metamask-able-to-send-erc20-tokens-without-abi>https://ethereum.stackexchange.com/questions/64418/how-is-metamask-able-to-send-erc20-tokens-without-abi</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://ethereum.stackexchange.com/questions/64418/how-is-metamask-able-to-send-erc20-tokens-without-abi>https://ethereum.stackexchange.com/questions/64418/how-is-metamask-able-to-send-erc20-tokens-without-abi</a>"
+  },
+  "summary": {
+    "txid": "17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47",
+    "hash": "0x17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47",
+    "title": "<a href=https://ethereum.stackexchange.com/questions/64418/how-is-metamask-able-to-send-erc20-tokens-without-abi>https:/",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 36179848,
+    "blockHeight": 36179848,
+    "blockTime": 1669654520,
+    "date": "2022-11-28T16:55:20.000Z",
+    "value": "0",
+    "gasUsed": "31779",
+    "inputBytes": 548,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x17e0d8ff749f3be9e0c517b75ef4386e0c3bef3445b4f8a89f3090aacab85e47"
+  }
+}

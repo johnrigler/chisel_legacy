@@ -1,0 +1,86 @@
+{
+  "txid": "f8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d",
+  "hash": "0xf8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.468Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "60966054",
+    "blockHash": "0x3028b45da1e4fb4ec5ecd5355efc5bf6748536828fae4fbeff198c5435b8bbff",
+    "timeStamp": "1724469689",
+    "hash": "0xf8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d",
+    "nonce": "97",
+    "transactionIndex": "347",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99744",
+    "gasPrice": "28600000039",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000052696e677761790000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004d616e63686573746572000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000763c6120687265663d68747470733a2f2f796f7574752e62652f726f765632554c77634b773f73693d446a73675175386f32547655317471673e536563726574204e756d6265722053746174696f6e732050686f6e65204e756d6265727320506f73746564206f6e204372616967736c6973743c2f613e00000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "27597158",
+    "txreceipt_status": "1",
+    "gasUsed": "98769",
+    "confirmations": "27497443",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/rovV2ULwcKw?si=DjsgQu8o2TvU1tqg>Secret Number Stations Phone Numbers Posted on Craigslist</a>",
+    "receivers": [
+      "0x52696E6777617900000000000000000000000000",
+      "0x4D616e6368657374657200000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "Ringway",
+      "Manchester",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/rovV2ULwcKw?si=DjsgQu8o2TvU1tqg>Secret Number Stations Phone Numbers Posted on Craigslist</a>"
+  },
+  "summary": {
+    "txid": "f8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d",
+    "hash": "0xf8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d",
+    "title": "<a href=https://youtu.be/rovV2ULwcKw?si=DjsgQu8o2TvU1tqg>Secret Number Stations Phone Numbers Posted on Craigslist</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 60966054,
+    "blockHeight": 60966054,
+    "blockTime": 1724469689,
+    "date": "2024-08-24T03:21:29.000Z",
+    "value": "0",
+    "gasUsed": "98769",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xf8fa451ecb25fa17ced605ab8a8c41e3d9ab26f84073f02df3ae299bfa656a0d"
+  }
+}

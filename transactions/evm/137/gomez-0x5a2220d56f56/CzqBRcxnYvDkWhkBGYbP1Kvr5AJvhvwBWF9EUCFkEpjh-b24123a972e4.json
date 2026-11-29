@@ -1,0 +1,86 @@
+{
+  "txid": "b24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500",
+  "hash": "0xb24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.734Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "38517877",
+    "blockHash": "0x17fc8727ac48bf88cabfdba3c7dcd663694837962730fb7d24f913b23365762b",
+    "timeStamp": "1674669304",
+    "hash": "0xb24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500",
+    "nonce": "59",
+    "transactionIndex": "53",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "251676",
+    "gasPrice": "43204420912",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006b756265726e65746573000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000736f66747761726520646576656c6f7065720000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000070617373696f6e6174650000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006465766f70732062616400000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000933c6120687265663d68747470733a2f2f766f63612e726f2f316f456e516e47744e3368423e546865204b756265726e6574657320657870657269656e63652c20616e64206120736f6e672061626f7574206265696e6720612022736f66747761726520646576656c6f706572207769746820612070617373696f6e20666f7220696e667261737472756374757265223c2f613e00000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "8519703",
+    "txreceipt_status": "1",
+    "gasUsed": "165547",
+    "confirmations": "49945620",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://voca.ro/1oEnQnGtN3hB>The Kubernetes experience, and a song about being a \"software developer with a passion for infrastructure\"</a>",
+    "receivers": [
+      "0x6b756265726E6574657300000000000000000000",
+      "0x736F66747761726520646576656c6F7065720000",
+      "0x70617373696f6E61746500000000000000000000",
+      "0x6465766F70732062616400000000000000000000"
+    ],
+    "words": [
+      "kubernetes",
+      "software developer",
+      "passionate",
+      "devops bad"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://voca.ro/1oEnQnGtN3hB>The Kubernetes experience, and a song about being a \"software developer with a passion for infrastructure\"</a>"
+  },
+  "summary": {
+    "txid": "b24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500",
+    "hash": "0xb24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500",
+    "title": "<a href=https://voca.ro/1oEnQnGtN3hB>The Kubernetes experience, and a song about being a \"software developer with a pass",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 38517877,
+    "blockHeight": 38517877,
+    "blockTime": 1674669304,
+    "date": "2023-01-25T17:55:04.000Z",
+    "value": "0",
+    "gasUsed": "165547",
+    "inputBytes": 484,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xb24123a972e4d54b24fce1b5b97aa90ea7b3b575b66c4f4f6d04ff5e1885e500"
+  }
+}

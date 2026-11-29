@@ -1,0 +1,86 @@
+{
+  "txid": "3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95",
+  "hash": "0x3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.834Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "33967186",
+    "blockHash": "0x0aa595cc4a61699b75464f8eb91a7b92604487e01257c61091384133303689e3",
+    "timeStamp": "1664984648",
+    "hash": "0x3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95",
+    "nonce": "232",
+    "transactionIndex": "82",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "141448",
+    "gasPrice": "31868917581",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000796f75747562650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006e6f726473747265616d0000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007265646163746564000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000073616368730000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000004c3c6120687265663d68747470733a2f2f796f7574752e62652f444a41497a4f385368456b3e4a656666726579205361636873202d204e6f726473747265616d20506970656c696e653c2f613e0000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "19190903",
+    "txreceipt_status": "1",
+    "gasUsed": "139211",
+    "confirmations": "54496311",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/DJAIzO8ShEk>Jeffrey Sachs - Nordstream Pipeline</a>",
+    "receivers": [
+      "0x796f757475626500000000000000000000000000",
+      "0x6E6f726473747265616d00000000000000000000",
+      "0x7265646163746564000000000000000000000000",
+      "0x7361636873000000000000000000000000000000"
+    ],
+    "words": [
+      "youtube",
+      "nordstream",
+      "redacted",
+      "sachs"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/DJAIzO8ShEk>Jeffrey Sachs - Nordstream Pipeline</a>"
+  },
+  "summary": {
+    "txid": "3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95",
+    "hash": "0x3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95",
+    "title": "<a href=https://youtu.be/DJAIzO8ShEk>Jeffrey Sachs - Nordstream Pipeline</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 33967186,
+    "blockHeight": 33967186,
+    "blockTime": 1664984648,
+    "date": "2022-10-05T15:44:08.000Z",
+    "value": "0",
+    "gasUsed": "139211",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x3cea4273b4193d161f670642b84a2ee045980dcd07263a9747d98bb5a90a9b95"
+  }
+}

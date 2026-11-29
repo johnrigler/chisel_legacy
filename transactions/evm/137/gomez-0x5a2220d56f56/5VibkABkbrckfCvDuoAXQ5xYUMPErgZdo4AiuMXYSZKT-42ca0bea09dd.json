@@ -1,0 +1,86 @@
+{
+  "txid": "42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246",
+  "hash": "0x42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:30.318Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "27444752",
+    "blockHash": "0xe22b5919bc00bebcfe3f15de598eae98b8fb1d8282aeec3d6121a1eeae6dbec7",
+    "timeStamp": "1650636498",
+    "hash": "0x42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246",
+    "nonce": "81",
+    "transactionIndex": "139",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "45952",
+    "gasPrice": "30817038823",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000086000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009068747470733a2f2f746578746b6f6f6c2e636f6d2f656e2f61736369692d6172742d67656e657261746f723f686c3d636f6e74726f6c6c6564253230736d757368696e6726766c3d756e6976657273616c253230736d757368696e6726666f6e743d414e5349253230526567756c617226746578743d6874747073253341253246253246746578746b6f6f6c2e636f6d00000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "30441309",
+    "txreceipt_status": "1",
+    "gasUsed": "30635",
+    "confirmations": "61018745",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "https://textkool.com/en/ascii-art-generator?hl=controlled%20smushing&vl=universal%20smushing&font=ANSI%20Regular&text=https%3A%2F%2Ftextkool.com",
+    "receivers": [
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "https://textkool.com/en/ascii-art-generator?hl=controlled%20smushing&vl=universal%20smushing&font=ANSI%20Regular&text=https%3A%2F%2Ftextkool.com"
+  },
+  "summary": {
+    "txid": "42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246",
+    "hash": "0x42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246",
+    "title": "https://textkool.com/en/ascii-art-generator?hl=controlled%20smushing&vl=universal%20smushing&font=ANSI%20Regular&text=ht",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 27444752,
+    "blockHeight": 27444752,
+    "blockTime": 1650636498,
+    "date": "2022-04-22T14:08:18.000Z",
+    "value": "0",
+    "gasUsed": "30635",
+    "inputBytes": 484,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x42ca0bea09dd9b78737428d5c071c776ed704e67e012917338aee19a800ca246"
+  }
+}

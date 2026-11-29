@@ -1,0 +1,86 @@
+{
+  "txid": "51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346",
+  "hash": "0x51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.743Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "38198943",
+    "blockHash": "0x716d2b850bd074df3fbfe0fac770f86fe7b33228387a2f7b7d504ab3c19d12b7",
+    "timeStamp": "1673973999",
+    "hash": "0x51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346",
+    "nonce": "56",
+    "transactionIndex": "39",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "103467",
+    "gasPrice": "50577114904",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000636861746770740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006d756d626c6570756d700000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006c6973700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006d61700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000ed6d756d626c6570756d702067616d652c20696e206c6973703a0a0a286d6f766529206973207573656420746f206368616e67652074686520726f6f6d2077686572652074686520706c617965722069730a0a61207370656369616c20696e76656e746f727920726f6f6d2074686174206973207265616c6c79207768617420796f752061726520686f6c64696e672c20796f752063616e206d6f766520737475666620746f20696e76656e746f727920776974682028676574290a0a286d6f7665202261622220226263222022636422202867657420226c616d7022292022646322202263642220226261222900000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "5798644",
+    "txreceipt_status": "1",
+    "gasUsed": "66741",
+    "confirmations": "50264554",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "mumblepump game, in lisp:\n\n(move) is used to change the room where the player is\n\na special inventory room that is really what you are holding, you can move stuff to inventory with (get)\n\n(move \"ab\" \"bc\" \"cd\" (get \"lamp\") \"dc\" \"cd\" \"ba\")",
+    "receivers": [
+      "0x6368617467707400000000000000000000000000",
+      "0x6d756d626c6570756d7000000000000000000000",
+      "0x6C69737000000000000000000000000000000000",
+      "0x6d61700000000000000000000000000000000000"
+    ],
+    "words": [
+      "chatgpt",
+      "mumblepump",
+      "lisp",
+      "map"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "mumblepump game, in lisp:\n\n(move) is used to change the room where the player is\n\na special inventory room that is really what you are holding, you can move stuff to inventory with (get)\n\n(move \"ab\" \"bc\" \"cd\" (get \"lamp\") \"dc\" \"cd\" \"ba\")"
+  },
+  "summary": {
+    "txid": "51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346",
+    "hash": "0x51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346",
+    "title": "mumblepump game, in lisp: (move) is used to change the room where the player is a special inventory room that is really ",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 38198943,
+    "blockHeight": 38198943,
+    "blockTime": 1673973999,
+    "date": "2023-01-17T16:46:39.000Z",
+    "value": "0",
+    "gasUsed": "66741",
+    "inputBytes": 580,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x51ebe469762648edd96220f13acae9ce573ea267e3c5bf574b13267662c0e346"
+  }
+}

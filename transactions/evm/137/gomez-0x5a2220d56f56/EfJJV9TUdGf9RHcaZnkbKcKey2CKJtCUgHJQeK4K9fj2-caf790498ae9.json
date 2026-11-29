@@ -1,0 +1,86 @@
+{
+  "txid": "caf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d",
+  "hash": "0xcaf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.479Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "59773664",
+    "blockHash": "0x883b8e4d6004343714fab890d4ae25f261ff444faf019366a69db08bb15c0f92",
+    "timeStamp": "1721872561",
+    "hash": "0xcaf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d",
+    "nonce": "66",
+    "transactionIndex": "5",
+    "from": "0x6fa5dd7fdbb934897860b770b76a35a0deb12146",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "102203",
+    "gasPrice": "55000000000",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000234443554c5400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000237768617433776f7264730000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001452f2f2f706f696e74732e70756c7365732e636f627261730a0a47617465776179204368757263682c20536f7574686c616b652054657861730a3c7072653e0a54686520636f6e677265676174696f6e20697320696e2073686f636b2e2054686579206e6576657220676f74207468656972200a63686170656c2e20496620746865792063616e2072656275696c6420616e6420676574207061737420746869732c207468656e200a4920616d20616c6c20666f7220746861742e204275742073696e63652074686973206d65676163687572636820697320657373656e7469616c6c79200a616e20616d7069746865617465722c206d6179626520746865206369747920636f756c64206275792069742e0a0a416c736f2c205768617433776f72647320697320636f6f6c2e20436865636b206974206f75742e0a0a0a0a0a3c2f7072653e000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "441914",
+    "txreceipt_status": "1",
+    "gasUsed": "102203",
+    "confirmations": "28689833",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "///points.pulses.cobras\n\nGateway Church, Southlake Texas\n<pre>\nThe congregation is in shock. They never got their \nchapel. If they can rebuild and get past this, then \nI am all for that. But since this megachurch is essentially \nan ampitheater, maybe the city could buy it.\n\nAlso, What3words is cool. Check it out.\n\n\n\n\n</pre>",
+    "receivers": [
+      "0x234443554c540000000000000000000000000000",
+      "0x237768617433776f726473000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#DCULT",
+      "#what3words",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "///points.pulses.cobras\n\nGateway Church, Southlake Texas\n<pre>\nThe congregation is in shock. They never got their \nchapel. If they can rebuild and get past this, then \nI am all for that. But since this megachurch is essentially \nan ampitheater, maybe the city could buy it.\n\nAlso, What3words is cool. Check it out.\n\n\n\n\n</pre>"
+  },
+  "summary": {
+    "txid": "caf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d",
+    "hash": "0xcaf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d",
+    "title": "///points.pulses.cobras Gateway Church, Southlake Texas <pre> The congregation is in shock. They never got their chapel.",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x6fa5dd7fdbb934897860b770b76a35a0deb12146",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 59773664,
+    "blockHeight": 59773664,
+    "blockTime": 1721872561,
+    "date": "2024-07-25T01:56:01.000Z",
+    "value": "0",
+    "gasUsed": "102203",
+    "inputBytes": 676,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xcaf790498ae9042c4c5b6e4e27e451763f7411a730e82e0baa60291da9daa81d"
+  }
+}

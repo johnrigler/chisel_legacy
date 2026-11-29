@@ -1,0 +1,86 @@
+{
+  "txid": "f4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178",
+  "hash": "0xf4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.991Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "29923556",
+    "blockHash": "0x5851ab4251ec0ad6c09cb5b86885750601dd74f65996c2e9525d958fea161cc0",
+    "timeStamp": "1656026307",
+    "hash": "0xf4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178",
+    "nonce": "213",
+    "transactionIndex": "66",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "175086",
+    "gasPrice": "31573499994",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000062616e616e610000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000066726565207472616465000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000676174740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006575726f7065616e20756e696f6e0000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000005f3c6120687265663d68747470733a2f2f656e2e77696b6970656469612e6f72672f77696b692f42616e616e615f4672616d65776f726b5f41677265656d656e743e42616e616e61204672616d65776f726b2041677265656d656e743c2f613e00",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "8251315",
+    "txreceipt_status": "1",
+    "gasUsed": "114487",
+    "confirmations": "58539941",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://en.wikipedia.org/wiki/Banana_Framework_Agreement>Banana Framework Agreement</a>",
+    "receivers": [
+      "0x62616E616e610000000000000000000000000000",
+      "0x6672656520747261646500000000000000000000",
+      "0x6761747400000000000000000000000000000000",
+      "0x6575726F7065616e20756E696f6E000000000000"
+    ],
+    "words": [
+      "banana",
+      "free trade",
+      "gatt",
+      "european union"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://en.wikipedia.org/wiki/Banana_Framework_Agreement>Banana Framework Agreement</a>"
+  },
+  "summary": {
+    "txid": "f4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178",
+    "hash": "0xf4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178",
+    "title": "<a href=https://en.wikipedia.org/wiki/Banana_Framework_Agreement>Banana Framework Agreement</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 29923556,
+    "blockHeight": 29923556,
+    "blockTime": 1656026307,
+    "date": "2022-06-23T23:18:27.000Z",
+    "value": "0",
+    "gasUsed": "114487",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xf4b85ae96077b3be31ae39488c63ccf37d8d31fedab92efc1c2f2acb54f08178"
+  }
+}

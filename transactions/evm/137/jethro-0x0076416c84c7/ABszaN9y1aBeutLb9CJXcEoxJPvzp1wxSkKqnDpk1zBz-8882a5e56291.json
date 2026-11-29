@@ -1,0 +1,73 @@
+{
+  "txid": "8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511",
+  "hash": "0x8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "jethro",
+    "address": "0x0076416c84c7151caefa74c3e09d6ebf2f296ba0",
+    "queriedAddress": "0x0076416C84c7151CaEfA74C3e09d6eBF2f296BA0"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:29:39.778Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "50339424",
+    "blockHash": "0x243b872547cce8d5d11d04bd8ede74815a0644221a9bc110d3c9412b3d0c4189",
+    "timeStamp": "1700843897",
+    "hash": "0x8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511",
+    "nonce": "117",
+    "transactionIndex": "535",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x0076416c84c7151caefa74c3e09d6ebf2f296ba0",
+    "value": "0",
+    "gas": "31215",
+    "gasPrice": "660000000000",
+    "input": "0x16fb242a000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000004746573740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000047465737400000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x16fb242a",
+    "functionName": "mapArtifact(string artifact,string body)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "17562337",
+    "txreceipt_status": "1",
+    "gasUsed": "29064",
+    "confirmations": "38124298",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "raw.binary",
+    "message": "",
+    "words": [],
+    "mime": "",
+    "byteLength": 196,
+    "binary": {
+      "byteLength": 196,
+      "note": "binary omitted from JSON view"
+    },
+    "text": ""
+  },
+  "summary": {
+    "txid": "8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511",
+    "hash": "0x8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511",
+    "title": "mapArtifact",
+    "methodId": "0x16fb242a",
+    "functionName": "mapArtifact(string artifact,string body)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x0076416c84c7151caefa74c3e09d6ebf2f296ba0",
+    "contractAddress": "0x0076416c84c7151caefa74c3e09d6ebf2f296ba0",
+    "blockNumber": 50339424,
+    "blockHeight": 50339424,
+    "blockTime": 1700843897,
+    "date": "2023-11-24T16:38:17.000Z",
+    "value": "0",
+    "gasUsed": "29064",
+    "inputBytes": 196,
+    "kind": "raw.binary",
+    "explorerUrl": "https://polygonscan.com/tx/0x8882a5e56291ed1273a0f023699e860e108fc5160802a4628563121295c18511"
+  }
+}

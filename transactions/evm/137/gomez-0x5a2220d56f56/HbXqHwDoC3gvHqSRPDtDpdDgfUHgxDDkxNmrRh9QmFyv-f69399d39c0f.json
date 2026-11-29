@@ -1,0 +1,68 @@
+{
+  "txid": "f69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d",
+  "hash": "0xf69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:30.345Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "27374032",
+    "blockHash": "0xa4f36029d7de2ffe59a132a49d0eb9eb599ea5e2a261782f28ab12960d4e3bfe",
+    "timeStamp": "1650484879",
+    "hash": "0xf69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d",
+    "nonce": "70",
+    "transactionIndex": "66",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "1000000000000000000",
+    "gas": "31582",
+    "gasPrice": "30608132422",
+    "input": "0x",
+    "methodId": "0x",
+    "functionName": "",
+    "contractAddress": "",
+    "cumulativeGasUsed": "10919262",
+    "txreceipt_status": "1",
+    "gasUsed": "21055",
+    "confirmations": "61089465",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "empty",
+    "message": "",
+    "words": [],
+    "binary": null,
+    "text": ""
+  },
+  "summary": {
+    "txid": "f69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d",
+    "hash": "0xf69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d",
+    "title": "EVM value transfer",
+    "methodId": "0x",
+    "functionName": "",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 27374032,
+    "blockHeight": 27374032,
+    "blockTime": 1650484879,
+    "date": "2022-04-20T20:01:19.000Z",
+    "value": "1000000000000000000",
+    "gasUsed": "21055",
+    "inputBytes": 0,
+    "kind": "empty",
+    "explorerUrl": "https://polygonscan.com/tx/0xf69399d39c0f709cca80b16c95421ec653bca063f31761af5bb2c523d1cd782d"
+  }
+}

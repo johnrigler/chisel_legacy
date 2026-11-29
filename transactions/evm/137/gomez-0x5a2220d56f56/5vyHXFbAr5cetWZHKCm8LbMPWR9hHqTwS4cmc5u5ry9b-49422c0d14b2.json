@@ -1,0 +1,86 @@
+{
+  "txid": "49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba",
+  "hash": "0x49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.863Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "33140662",
+    "blockHash": "0x3ef47c90c005531c6793c26317927c461dab8d211fdc4cf21a45f7c3b3e34105",
+    "timeStamp": "1663253737",
+    "hash": "0x49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba",
+    "nonce": "9",
+    "transactionIndex": "36",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "199615",
+    "gasPrice": "550529025159",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000007768697465706170657200000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000073746f72616765000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000736f6c696469747900000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000763c6120687265663d68747470733a2f2f61727869762e6f72672f7064662f323130352e31303532302e7064663e4578706c6f72696e6720457468657265756de280997320446174612053746f7265733a204120436f737420616e6420506572666f726d616e636520436f6d70617269736f6e3c2f613e00000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "7463281",
+    "txreceipt_status": "1",
+    "gasUsed": "133077",
+    "confirmations": "55322835",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://arxiv.org/pdf/2105.10520.pdf>Exploring Ethereum’s Data Stores: A Cost and Performance Comparison</a>",
+    "receivers": [
+      "0x7768697465706170657200000000000000000000",
+      "0x73746F7261676500000000000000000000000000",
+      "0x736F6c6964697479000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "whitepaper",
+      "storage",
+      "solidity",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://arxiv.org/pdf/2105.10520.pdf>Exploring Ethereum’s Data Stores: A Cost and Performance Comparison</a>"
+  },
+  "summary": {
+    "txid": "49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba",
+    "hash": "0x49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba",
+    "title": "<a href=https://arxiv.org/pdf/2105.10520.pdf>Exploring Ethereum’s Data Stores: A Cost and Performance Comparison</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 33140662,
+    "blockHeight": 33140662,
+    "blockTime": 1663253737,
+    "date": "2022-09-15T14:55:37.000Z",
+    "value": "0",
+    "gasUsed": "133077",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x49422c0d14b28aca59b8c055e8e150b84c788709fdea8fb687939420e70412ba"
+  }
+}

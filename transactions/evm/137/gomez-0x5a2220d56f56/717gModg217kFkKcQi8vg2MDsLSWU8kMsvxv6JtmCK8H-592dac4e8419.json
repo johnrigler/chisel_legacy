@@ -1,0 +1,86 @@
+{
+  "txid": "592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946",
+  "hash": "0x592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.813Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "36787837",
+    "blockHash": "0x27674c1360e0ed198feea7fd59dc3089ed2c164f1ebc302fbc041eccd1eddb2c",
+    "timeStamp": "1670950638",
+    "hash": "0x592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946",
+    "nonce": "239",
+    "transactionIndex": "36",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "57331",
+    "gasPrice": "130808768220",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006b616e6761726f6f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006c756e63680000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000686f757200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004b3c6120687265663d68747470733a2f2f766f63612e726f2f31366830796f7352776452623e4b616e6761726f6f204c756e636820486f7572202d20457069736f64652054776f203c2f613e000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6085001",
+    "txreceipt_status": "1",
+    "gasUsed": "57331",
+    "confirmations": "51675660",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://voca.ro/16h0yosRwdRb>Kangaroo Lunch Hour - Episode Two </a>",
+    "receivers": [
+      "0x6b616e6761726F6F000000000000000000000000",
+      "0x6c756E6368000000000000000000000000000000",
+      "0x686f757200000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "kangaroo",
+      "lunch",
+      "hour",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://voca.ro/16h0yosRwdRb>Kangaroo Lunch Hour - Episode Two </a>"
+  },
+  "summary": {
+    "txid": "592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946",
+    "hash": "0x592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946",
+    "title": "<a href=https://voca.ro/16h0yosRwdRb>Kangaroo Lunch Hour - Episode Two </a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 36787837,
+    "blockHeight": 36787837,
+    "blockTime": 1670950638,
+    "date": "2022-12-13T16:57:18.000Z",
+    "value": "0",
+    "gasUsed": "57331",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x592dac4e8419ec4397615e50f9169c5dff814f13ab575fe9009616d39570a946"
+  }
+}

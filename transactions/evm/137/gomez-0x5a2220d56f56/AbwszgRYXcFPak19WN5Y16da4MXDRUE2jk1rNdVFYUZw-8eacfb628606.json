@@ -1,0 +1,86 @@
+{
+  "txid": "8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa",
+  "hash": "0x8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.706Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "40284542",
+    "blockHash": "0xa87f2de54fb24906c1dc3ab7aee62fea6b49e861cf29d52695951babec3d9793",
+    "timeStamp": "1678680614",
+    "hash": "0x8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa",
+    "nonce": "73",
+    "transactionIndex": "80",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "143604",
+    "gasPrice": "128984427409",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000007765623300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000070656572327065657200000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000766964656f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000746f7272656e74000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000015c3c6120687265663d6d61676e65743a3f78743d75726e3a627469683a4645443834433341453645463043323942414334334546444234373339413632423839394335414526646e3d576562332532304f766572766965772d32303233303331325f3232333233372d4d656574696e672532305265636f7264696e672e6d70342674723d756470253361253266253266747261636b65722e6f70656e626974746f7272656e742e636f6d2533613830253266616e6e6f756e63652674723d756470253361253266253266747261636b65722e6f70656e747261636b722e6f726725336131333337253266616e6e6f756e63653e3c696d67207372633d68747470733a2f2f676174657761792e70696e6174612e636c6f75642f697066732f516d626e57354a533143595a566863334e355866377261707939505048737159787a77434d43386a7246576359772077696474683d32303070783e3c2f613e00000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "17791507",
+    "txreceipt_status": "1",
+    "gasUsed": "93499",
+    "confirmations": "48178955",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=magnet:?xt=urn:btih:FED84C3AE6EF0C29BAC43EFDB4739A62B899C5AE&dn=Web3%20Overview-20230312_223237-Meeting%20Recording.mp4&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce><img src=https://gateway.pinata.cloud/ipfs/QmbnW5JS1CYZVhc3N5Xf7rapy9PPHsqYxzwCMC8jrFWcYw width=200px></a>",
+    "receivers": [
+      "0x7765623300000000000000000000000000000000",
+      "0x7065657232706565720000000000000000000000",
+      "0x766964656F000000000000000000000000000000",
+      "0x746F7272656e7400000000000000000000000000"
+    ],
+    "words": [
+      "web3",
+      "peer2peer",
+      "video",
+      "torrent"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=magnet:?xt=urn:btih:FED84C3AE6EF0C29BAC43EFDB4739A62B899C5AE&dn=Web3%20Overview-20230312_223237-Meeting%20Recording.mp4&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce><img src=https://gateway.pinata.cloud/ipfs/QmbnW5JS1CYZVhc3N5Xf7rapy9PPHsqYxzwCMC8jrFWcYw width=200px></a>"
+  },
+  "summary": {
+    "txid": "8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa",
+    "hash": "0x8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa",
+    "title": "<a href=magnet:?xt=urn:btih:FED84C3AE6EF0C29BAC43EFDB4739A62B899C5AE&dn=Web3%20Overview-20230312_223237-Meeting%20Record",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 40284542,
+    "blockHeight": 40284542,
+    "blockTime": 1678680614,
+    "date": "2023-03-13T04:10:14.000Z",
+    "value": "0",
+    "gasUsed": "93499",
+    "inputBytes": 676,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x8eacfb6286067b7b85368a11bb53cf50b1cec044032881718d960082057743fa"
+  }
+}

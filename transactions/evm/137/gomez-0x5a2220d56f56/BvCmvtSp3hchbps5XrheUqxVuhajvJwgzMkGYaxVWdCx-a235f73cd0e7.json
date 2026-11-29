@@ -1,0 +1,86 @@
+{
+  "txid": "a235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d",
+  "hash": "0xa235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.603Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "46904519",
+    "blockHash": "0x64ef364ffcc46b1fb6b1778cc2230e9c5b17d77172efffe329284ecbd6b20e76",
+    "timeStamp": "1693330957",
+    "hash": "0xa235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d",
+    "nonce": "68",
+    "transactionIndex": "62",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "44905",
+    "gasPrice": "183039100414",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000653c6120687265663d68747470733a2f2f7269676c65722e6f72672f6368696c642e68746d6c3e546865206c617374206c696e6b207761732061206d697374616b652c20636c69636b206865726520666f72206c61746573742076657273696f6e2e3c2f613e000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "17047445",
+    "txreceipt_status": "1",
+    "gasUsed": "29937",
+    "confirmations": "41558978",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://rigler.org/child.html>The last link was a mistake, click here for latest version.</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://rigler.org/child.html>The last link was a mistake, click here for latest version.</a>"
+  },
+  "summary": {
+    "txid": "a235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d",
+    "hash": "0xa235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d",
+    "title": "<a href=https://rigler.org/child.html>The last link was a mistake, click here for latest version.</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 46904519,
+    "blockHeight": 46904519,
+    "blockTime": 1693330957,
+    "date": "2023-08-29T17:42:37.000Z",
+    "value": "0",
+    "gasUsed": "29937",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xa235f73cd0e7721759b0f02619505c5711bb0d2ed09659cacc561805ca49ce2d"
+  }
+}

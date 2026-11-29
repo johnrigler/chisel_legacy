@@ -1,0 +1,86 @@
+{
+  "txid": "58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd",
+  "hash": "0x58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.707Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "40279981",
+    "blockHash": "0xcfd343f5d33103eee7fa06562e1c7be172fef3566d5d2c9c95d060bdbbd687c4",
+    "timeStamp": "1678670329",
+    "hash": "0x58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd",
+    "nonce": "72",
+    "transactionIndex": "46",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "217611",
+    "gasPrice": "137081288394",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000706164646c65206f6620646f6f6d00000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006f7274686f7665727365000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000706f6e67000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000746f7272656e7400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001263c6120687265663d6d61676e65743a3f78743d75726e3a627469683a3932413130424635324339394137463038353341414143363846413341373435374444364645394326646e3d696672616d652e68746d6c2532302d253230476f6f676c652532304368726f6d65253230323032332d30322d313125323031302d34372d34322e6d70342674723d756470253361253266253266747261636b65722e6f70656e626974746f7272656e742e636f6d2533613830253266616e6e6f756e63652674723d756470253361253266253266747261636b65722e6f70656e747261636b722e6f726725336131333337253266616e6e6f756e63653e546f7272656e74204d61676e657420666f722044656d6f206f66204f7274686f766572736520506f6e673c2f613e0000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "7754374",
+    "txreceipt_status": "1",
+    "gasUsed": "142837",
+    "confirmations": "48183516",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=magnet:?xt=urn:btih:92A10BF52C99A7F0853AAAC68FA3A7457DD6FE9C&dn=iframe.html%20-%20Google%20Chrome%202023-02-11%2010-47-42.mp4&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce>Torrent Magnet for Demo of Orthoverse Pong</a>",
+    "receivers": [
+      "0x706164646C65206f6620646f6f6D000000000000",
+      "0x6f7274686F766572736500000000000000000000",
+      "0x706F6e6700000000000000000000000000000000",
+      "0x746F7272656e7400000000000000000000000000"
+    ],
+    "words": [
+      "paddle of doom",
+      "orthoverse",
+      "pong",
+      "torrent"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=magnet:?xt=urn:btih:92A10BF52C99A7F0853AAAC68FA3A7457DD6FE9C&dn=iframe.html%20-%20Google%20Chrome%202023-02-11%2010-47-42.mp4&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce>Torrent Magnet for Demo of Orthoverse Pong</a>"
+  },
+  "summary": {
+    "txid": "58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd",
+    "hash": "0x58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd",
+    "title": "<a href=magnet:?xt=urn:btih:92A10BF52C99A7F0853AAAC68FA3A7457DD6FE9C&dn=iframe.html%20-%20Google%20Chrome%202023-02-11%2",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 40279981,
+    "blockHeight": 40279981,
+    "blockTime": 1678670329,
+    "date": "2023-03-13T01:18:49.000Z",
+    "value": "0",
+    "gasUsed": "142837",
+    "inputBytes": 644,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x58367cb0f325309766a5281d8dae1ec96f2caa6cec24dbccfb973427e9ee6dbd"
+  }
+}

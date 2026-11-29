@@ -1,0 +1,86 @@
+{
+  "txid": "83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57",
+  "hash": "0x83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:30.012Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "29406784",
+    "blockHash": "0x68b63c927db15adac2745de20aa9222de17eb63d3ad210b110cee3eae1688ed3",
+    "timeStamp": "1654889449",
+    "hash": "0x83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57",
+    "nonce": "183",
+    "transactionIndex": "129",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "249201",
+    "gasPrice": "32980000389",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006f7274686f76657273650000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006f7274686f76657273652e696f000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000646f6f6d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000646567656e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000003b3c6120687265663d68747470733a2f2f6f7274686f76657273652e696f2f3e546865204f7274686f766572736520696e20446f6f6d65643c2f613e0000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "26249386",
+    "txreceipt_status": "1",
+    "gasUsed": "163897",
+    "confirmations": "59056713",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://orthoverse.io/>The Orthoverse in Doomed</a>",
+    "receivers": [
+      "0x6f7274686F766572736500000000000000000000",
+      "0x6F7274686f76657273652e696F00000000000000",
+      "0x646F6F6D00000000000000000000000000000000",
+      "0x646567656e000000000000000000000000000000"
+    ],
+    "words": [
+      "orthoverse",
+      "orthoverse.io",
+      "doom",
+      "degen"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://orthoverse.io/>The Orthoverse in Doomed</a>"
+  },
+  "summary": {
+    "txid": "83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57",
+    "hash": "0x83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57",
+    "title": "<a href=https://orthoverse.io/>The Orthoverse in Doomed</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 29406784,
+    "blockHeight": 29406784,
+    "blockTime": 1654889449,
+    "date": "2022-06-10T19:30:49.000Z",
+    "value": "0",
+    "gasUsed": "163897",
+    "inputBytes": 388,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x83a1e8659b21b4d802d1be0a06f9cca5405c9881ce657f68bbd3bda8ca0e4e57"
+  }
+}

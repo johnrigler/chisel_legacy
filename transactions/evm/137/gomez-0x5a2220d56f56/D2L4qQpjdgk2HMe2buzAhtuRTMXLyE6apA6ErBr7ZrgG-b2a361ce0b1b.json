@@ -1,0 +1,86 @@
+{
+  "txid": "b2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9",
+  "hash": "0xb2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.492Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "58116200",
+    "blockHash": "0x7f62685be8a16fd7fedefbf6c5cf4890a42e4cebdacd0c90ae294916ced6de02",
+    "timeStamp": "1718293860",
+    "hash": "0xb2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9",
+    "nonce": "87",
+    "transactionIndex": "61",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "39293",
+    "gasPrice": "51923874037",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000002344427846414345426f6f4b7a7a7a0000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000623c6120687265663d68747470733a2f2f7777772e66616365626f6f6b2e636f6d2f73686172652f346b6d785861563137757a36547031622f3f6d696265787469643d6f46446b6e6b3e46616365626f6f6b204861736874616720546573743c2f613e000000000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "9219716",
+    "txreceipt_status": "1",
+    "gasUsed": "39293",
+    "confirmations": "30347297",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://www.facebook.com/share/4kmxXaV17uz6Tp1b/?mibextid=oFDknk>Facebook Hashtag Test</a>",
+    "receivers": [
+      "0x2344427846414345426f6f4B7a7a7a0000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#DBxFACEBooKzzz",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://www.facebook.com/share/4kmxXaV17uz6Tp1b/?mibextid=oFDknk>Facebook Hashtag Test</a>"
+  },
+  "summary": {
+    "txid": "b2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9",
+    "hash": "0xb2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9",
+    "title": "<a href=https://www.facebook.com/share/4kmxXaV17uz6Tp1b/?mibextid=oFDknk>Facebook Hashtag Test</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 58116200,
+    "blockHeight": 58116200,
+    "blockTime": 1718293860,
+    "date": "2024-06-13T15:51:00.000Z",
+    "value": "0",
+    "gasUsed": "39293",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xb2a361ce0b1bfb48a0bcbd1d32ecf328c9e739c3b824f6a7f89d11580b245fc9"
+  }
+}

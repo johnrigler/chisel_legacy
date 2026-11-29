@@ -1,0 +1,86 @@
+{
+  "txid": "bd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1",
+  "hash": "0xbd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.827Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "35535655",
+    "blockHash": "0x4c5ab35b9aa83346518d5f3ac70d750e5aaff7ea7f006a292c8246d1ecf8d48f",
+    "timeStamp": "1668302692",
+    "hash": "0xbd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1",
+    "nonce": "31",
+    "transactionIndex": "40",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "177477",
+    "gasPrice": "30002965823",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000064656164626565660000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000626164677579000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006578616d706c650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002ef3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e0a3c686561643e0a3c7363726970740a7372633d2268747470733a2f2f63646e2e6574686572732e696f2f6c69622f6574686572732d352e322e756d642e6d696e2e6a73220a747970653d226170706c69636174696f6e2f6a617661736372697074220a3e3c2f7363726970743e0a0a3c7363726970743e0a286173796e63202829203d3e207b0a0a20636f6e737420626164677579203d20226465616462656566220a20636f6e73742062616467757973203d20626164677579202b20626164677579202b20626164677579202b206261646775790a0a20636f6e73742070726f7669646572203d206e6577206574686572732e70726f7669646572732e4a736f6e52706350726f7669646572282268747470733a2f2f7365637265746265616368736f6c7574696f6e732e636f6d3a323530303022293b0a20636f6e73742077616c6c6574203d206e6577206574686572732e57616c6c65742862616467757973202b2062616467757973293b0a0a206c6574207478203d207b0a2020746f3a2022307846376539383537414644323742613033343933426443353746323538384537314339373637333966222c0a202076616c75653a206574686572732e7574696c732e706172736545746865722822302e303522292c0a20206761734c696d69743a2038303030302c0a202067617350726963653a2022307830222c0a2020636861696e49643a2033393639322c0a20202020206e6f6e63653a20310a207d3b0a0a206c6574207369676e65645478203d2061776169742077616c6c65742e7369676e5472616e73616374696f6e287478293b0a20636f6e736f6c652e6c6f67287369676e65645478293b0a206c65742073656e745478203d2061776169742070726f76696465722e73656e645472616e73616374696f6e287369676e65645478293b0a0a20636f6e736f6c652e6c6f672873656e745478293b0a7d2928293b0a0a3c2f7363726970743e0000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "22507454",
+    "txreceipt_status": "1",
+    "gasUsed": "118318",
+    "confirmations": "52927842",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<script\nsrc=\"https://cdn.ethers.io/lib/ethers-5.2.umd.min.js\"\ntype=\"application/javascript\"\n></script>\n\n<script>\n(async () => {\n\n const badguy = \"deadbeef\"\n const badguys = badguy + badguy + badguy + badguy\n\n const provider = new ethers.providers.JsonRpcProvider(\"https://secretbeachsolutions.com:25000\");\n const wallet = new ethers.Wallet(badguys + badguys);\n\n let tx = {\n  to: \"0xF7e9857AFD27Ba03493BdC57F2588E71C976739f\",\n  value: ethers.utils.parseEther(\"0.05\"),\n  gasLimit: 80000,\n  gasPrice: \"0x0\",\n  chainId: 39692,\n     nonce: 1\n };\n\n let signedTx = await wallet.signTransaction(tx);\n console.log(signedTx);\n let sentTx = await provider.sendTransaction(signedTx);\n\n console.log(sentTx);\n})();\n\n</script>",
+    "receivers": [
+      "0x6465616462656566000000000000000000000000",
+      "0x6261646775790000000000000000000000000000",
+      "0x6578616d706c6500000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "deadbeef",
+      "badguy",
+      "example",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<script\nsrc=\"https://cdn.ethers.io/lib/ethers-5.2.umd.min.js\"\ntype=\"application/javascript\"\n></script>\n\n<script>\n(async () => {\n\n const badguy = \"deadbeef\"\n const badguys = badguy + badguy + badguy + badguy\n\n const provider = new ethers.providers.JsonRpcProvider(\"https://secretbeachsolutions.com:25000\");\n const wallet = new ethers.Wallet(badguys + badguys);\n\n let tx = {\n  to: \"0xF7e9857AFD27Ba03493BdC57F2588E71C976739f\",\n  value: ethers.utils.parseEther(\"0.05\"),\n  gasLimit: 80000,\n  gasPrice: \"0x0\",\n  chainId: 39692,\n     nonce: 1\n };\n\n let signedTx = await wallet.signTransaction(tx);\n console.log(signedTx);\n let sentTx = await provider.sendTransaction(signedTx);\n\n console.log(sentTx);\n})();\n\n</script>"
+  },
+  "summary": {
+    "txid": "bd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1",
+    "hash": "0xbd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1",
+    "title": "<!DOCTYPE html> <html lang=\"en\"> <head> <script src=\"https://cdn.ethers.io/lib/ethers-5.2.umd.min.js\" type=\"application/",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 35535655,
+    "blockHeight": 35535655,
+    "blockTime": 1668302692,
+    "date": "2022-11-13T01:24:52.000Z",
+    "value": "0",
+    "gasUsed": "118318",
+    "inputBytes": 1092,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xbd48efcb37b1068bcbd17faa125bc5054f3a13ac419c9a4ed6fd79098886cea1"
+  }
+}

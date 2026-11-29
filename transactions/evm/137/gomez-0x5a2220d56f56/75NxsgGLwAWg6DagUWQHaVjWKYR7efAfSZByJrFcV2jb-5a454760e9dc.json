@@ -1,0 +1,86 @@
+{
+  "txid": "5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da",
+  "hash": "0x5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.623Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "45933443",
+    "blockHash": "0xa469c5705ab8c2bf843712a4b1139568f6d2bb9388c5d1a47c71c2badef60982",
+    "timeStamp": "1691226699",
+    "hash": "0x5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da",
+    "nonce": "48",
+    "transactionIndex": "54",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "217827",
+    "gasPrice": "84665988028",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000004b6172612053776973686572000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000004672616e2044726573636865720000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000002344427853506f546946597a7a7a000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000053414720537472696b6500000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001243c696672616d65207374796c653d22626f726465722d7261646975733a3132707822207372633d2268747470733a2f2f6f70656e2e73706f746966792e636f6d2f656d6265642f657069736f64652f336b4a67305a306f4c444a6d544e43585771367238643f75746d5f736f757263653d67656e657261746f72222077696474683d223130302522206865696768743d2233353222206672616d65426f726465723d22302220616c6c6f7766756c6c73637265656e3d222220616c6c6f773d226175746f706c61793b20636c6970626f6172642d77726974653b20656e637279707465642d6d656469613b2066756c6c73637265656e3b20706963747572652d696e2d7069637475726522206c6f6164696e673d226c617a79223e3c2f696672616d653e00000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "8703371",
+    "txreceipt_status": "1",
+    "gasUsed": "142981",
+    "confirmations": "42530054",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<iframe style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/episode/3kJg0Z0oLDJmTNCXWq6r8d?utm_source=generator\" width=\"100%\" height=\"352\" frameBorder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "receivers": [
+      "0x4b61726120537769736865720000000000000000",
+      "0x4672616E20447265736368657200000000000000",
+      "0x2344427853506F546946597A7A7A000000000000",
+      "0x53414720537472696B6500000000000000000000"
+    ],
+    "words": [
+      "Kara Swisher",
+      "Fran Drescher",
+      "#DBxSPoTiFYzzz",
+      "SAG Strike"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<iframe style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/episode/3kJg0Z0oLDJmTNCXWq6r8d?utm_source=generator\" width=\"100%\" height=\"352\" frameBorder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>"
+  },
+  "summary": {
+    "txid": "5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da",
+    "hash": "0x5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da",
+    "title": "<iframe style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/episode/3kJg0Z0oLDJmTNCXWq6r8d?utm_source=generat",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 45933443,
+    "blockHeight": 45933443,
+    "blockTime": 1691226699,
+    "date": "2023-08-05T09:11:39.000Z",
+    "value": "0",
+    "gasUsed": "142981",
+    "inputBytes": 644,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x5a454760e9dc71ec6f45bc81827aa003bfb143132ba2dc57a9cb77ae681713da"
+  }
+}

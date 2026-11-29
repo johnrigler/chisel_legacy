@@ -1,0 +1,86 @@
+{
+  "txid": "4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6",
+  "hash": "0x4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.600Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "46986262",
+    "blockHash": "0x24735cf839a2607c31752af7c6e2cece6035bf1aa9c7d5557b5877ca3f73f4a1",
+    "timeStamp": "1693507397",
+    "hash": "0x4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6",
+    "nonce": "254",
+    "transactionIndex": "43",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "72376",
+    "gasPrice": "173725763558",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000002363686961000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000023636c690000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005e3c6120687265663d68747470733a2f2f616c6c746865626c6f636b732e6e65742f746f6f6c732f70757a7a6c65686173682d616464726573732d636f6e7665727465723e43686961204164647265737320636f6e7665727465723c2f613e0000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "15874530",
+    "txreceipt_status": "1",
+    "gasUsed": "48251",
+    "confirmations": "41477235",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://alltheblocks.net/tools/puzzlehash-address-converter>Chia Address converter</a>",
+    "receivers": [
+      "0x2363686961000000000000000000000000000000",
+      "0x23636c6900000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#chia",
+      "#cli",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://alltheblocks.net/tools/puzzlehash-address-converter>Chia Address converter</a>"
+  },
+  "summary": {
+    "txid": "4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6",
+    "hash": "0x4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6",
+    "title": "<a href=https://alltheblocks.net/tools/puzzlehash-address-converter>Chia Address converter</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 46986262,
+    "blockHeight": 46986262,
+    "blockTime": 1693507397,
+    "date": "2023-08-31T18:43:17.000Z",
+    "value": "0",
+    "gasUsed": "48251",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x4d45a98f6300e161368ff15ad4ccf02aa1fd3673622cbc6b0e0e41c7189066b6"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d",
+  "hash": "0x1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.469Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "60713376",
+    "blockHash": "0x0549649606c7647996f3344e8fe6d6e637ec06e05fb65e64beaccf7d248eba99",
+    "timeStamp": "1723927460",
+    "hash": "0x1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d",
+    "nonce": "267",
+    "transactionIndex": "3",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "177555",
+    "gasPrice": "55000000000",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000075626572000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000756265722d6472697665720000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000756265722d656174730000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000067686f7374206b69746368656e73000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000002f63c6469763e0a596f75206d617920626520776f6e646572696e6720776861742074686520757365206361736520666f7220736f6d657468696e67206c696b65207468697320746f6f6c206d696768742062652e2057656c6c2c20746865726520617265206d616e792e204920616d206e6f7420737572652074686174206120706172746963756c6172206f6e65206973206e656564656420617320746869732073797374656d207265717569726573206e6f2075706b656570206f7220696e667261737472756374757265206f74686572207468616e20776861746576657220746f6f6c20796f752068617070656e20746f206265207573696e6720746f20766965772069742e0a0a3c62723e0a4e6f77206d61796265206120646966666572656e742f62657474657220736d61727420636f6e747261637420286f72206e6f20736d61727420636f6e747261637420617420616c6c2920636f756c642062657474657220666974207468697320707572706f73652c20627574206974207365656d73206c696b65206b656570696e6720747261636b206f6620776861742047686f7374204b69746368656e7320617265207768617420697320696d706f7274616e742c20657370656369616c6c7920636f6e7369646572696e6720746861742061206e6577205562657220447269766572206d6179206e6f7420756e6465727374616e64207468617420746865206e616d65206f6e20746865697220647269766572206170702e2077696c6c206e6f74206265207468652044656e6e792773206f722049484f502077686963682074686579206172652073756d6d6f6e656420746f6f2e200a0a3c2f6469763e0a3c68723e0a0a3c6120687265663d2268747470733a2f2f7777772e7265646469742e636f6d2f722f4d6172696e2f636f6d6d656e74732f313236306636352f6265776172655f6f665f67686f73745f6b69746368656e735f6f6e5f756265725f656174732f223e2047686f7374204b69746368656e73206f66205562657220456174733c2f613e00000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "392434",
+    "txreceipt_status": "1",
+    "gasUsed": "175318",
+    "confirmations": "27750121",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<div>\nYou may be wondering what the use case for something like this tool might be. Well, there are many. I am not sure that a particular one is needed as this system requires no upkeep or infrastructure other than whatever tool you happen to be using to view it.\n\n<br>\nNow maybe a different/better smart contract (or no smart contract at all) could better fit this purpose, but it seems like keeping track of what Ghost Kitchens are what is important, especially considering that a new Uber Driver may not understand that the name on their driver app. will not be the Denny's or IHOP which they are summoned too. \n\n</div>\n<hr>\n\n<a href=\"https://www.reddit.com/r/Marin/comments/1260f65/beware_of_ghost_kitchens_on_uber_eats/\"> Ghost Kitchens of Uber Eats</a>",
+    "receivers": [
+      "0x7562657200000000000000000000000000000000",
+      "0x756265722D647269766572000000000000000000",
+      "0x756265722D656174730000000000000000000000",
+      "0x67686F7374206b69746368656E73000000000000"
+    ],
+    "words": [
+      "uber",
+      "uber-driver",
+      "uber-eats",
+      "ghost kitchens"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<div>\nYou may be wondering what the use case for something like this tool might be. Well, there are many. I am not sure that a particular one is needed as this system requires no upkeep or infrastructure other than whatever tool you happen to be using to view it.\n\n<br>\nNow maybe a different/better smart contract (or no smart contract at all) could better fit this purpose, but it seems like keeping track of what Ghost Kitchens are what is important, especially considering that a new Uber Driver may not understand that the name on their driver app. will not be the Denny's or IHOP which they are summoned too. \n\n</div>\n<hr>\n\n<a href=\"https://www.reddit.com/r/Marin/comments/1260f65/beware_of_ghost_kitchens_on_uber_eats/\"> Ghost Kitchens of Uber Eats</a>"
+  },
+  "summary": {
+    "txid": "1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d",
+    "hash": "0x1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d",
+    "title": "<div> You may be wondering what the use case for something like this tool might be. Well, there are many. I am not sure ",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 60713376,
+    "blockHeight": 60713376,
+    "blockTime": 1723927460,
+    "date": "2024-08-17T20:44:20.000Z",
+    "value": "0",
+    "gasUsed": "175318",
+    "inputBytes": 1092,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x1c3c8c7c9ce6e6918c207ee95b6d1617a66719a7696362e6ca599da72e8adc8d"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b",
+  "hash": "0x8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.495Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "57772157",
+    "blockHash": "0x7117c7562e7d5d2aa8109862b774dca836216fb8cedb0d22a28f9bc09cf405b5",
+    "timeStamp": "1717536135",
+    "hash": "0x8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b",
+    "nonce": "264",
+    "transactionIndex": "1",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99239",
+    "gasPrice": "64000000022",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000035373736393237342e3500000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000074686973000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000953c6120687265663d68747470733a2f2f666f72756d732e6c65647a657070656c696e2e636f6d2f746f7069632f32363633312d6272616e64792d636f6b652d6f722d7475662d766964656f2f3e68747470733a2f2f666f72756d732e6c65647a657070656c696e2e636f6d2f746f7069632f32363633312d6272616e64792d636f6b652d6f722d7475662d766964656f2f3c2f613e0000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "120239",
+    "txreceipt_status": "1",
+    "gasUsed": "99239",
+    "confirmations": "30691340",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://forums.ledzeppelin.com/topic/26631-brandy-coke-or-tuf-video/>https://forums.ledzeppelin.com/topic/26631-brandy-coke-or-tuf-video/</a>",
+    "receivers": [
+      "0x35373736393237342E3500000000000000000000",
+      "0x7468697300000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "57769274.5",
+      "this",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://forums.ledzeppelin.com/topic/26631-brandy-coke-or-tuf-video/>https://forums.ledzeppelin.com/topic/26631-brandy-coke-or-tuf-video/</a>"
+  },
+  "summary": {
+    "txid": "8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b",
+    "hash": "0x8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b",
+    "title": "<a href=https://forums.ledzeppelin.com/topic/26631-brandy-coke-or-tuf-video/>https://forums.ledzeppelin.com/topic/26631-",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 57772157,
+    "blockHeight": 57772157,
+    "blockTime": 1717536135,
+    "date": "2024-06-04T21:22:15.000Z",
+    "value": "0",
+    "gasUsed": "99239",
+    "inputBytes": 484,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x8484f84cb5b587b79ba0f1adbd818cbad5379751bb152df8ffe6d4b150303e3b"
+  }
+}

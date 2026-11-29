@@ -1,0 +1,86 @@
+{
+  "txid": "8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19",
+  "hash": "0x8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.460Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "60993224",
+    "blockHash": "0x31e945c5446d8809ab35be5b59b442be71f8292cef1f30e00a1c1a6e655d6d65",
+    "timeStamp": "1724528583",
+    "hash": "0x8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19",
+    "nonce": "272",
+    "transactionIndex": "5",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "184059",
+    "gasPrice": "55000000000",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006d6b63616c2e62617368000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000626173680000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000007368000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000073637269707400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000047f23212f62696e2f626173680a23203c7072653e0a6563686f20223c20707265203e22207c207365642027732f5c202f2f67270a6563686f20222379656172206d6f6e7468207765656b2064617973220a7069643d323231310a6c657420793d310a2320696e70757420796561720a666f72207820696e2031203220332034203520362037203820392031302031312031320a2020646f0a20206c6574207a3d310a202063616c202478202431207c2067726570202d76202431207c2067726570202d762022537522207c207768696c652072656164206c696e650a20232063617420247069642e24782e2431207c207768696c652072656164206c696e650a20202020646f0a202020206563686f2022243120247820247a20246c696e6522207c2067726570202d762022362024220a202020206c6574207a3d7a2b310a20202020646f6e650a2020646f6e65207c207768696c6520726561642079656172206d6f6e206d6f6e7765656b20726573740a20202020646f0a202020206966205b5b20246d6f6e7765656b202d65712031205d5d0a2020202020207468656e0a20202020202020636865636b3d24286563686f202472657374207c207763202d77290a202020202020206966205b5b2024636865636b203c2037205d5d0a2020202020202020207468656e0a2020202020202020206c657420793d792d310a202020202020202066690a2020202066690a20202020232061646420666f72206669727374206c696e650a202020206966205b5b202479202d65712030205d5d0a20202020207468656e0a20202020206c657420793d792b310a202020202066690a202020206563686f2022247920247965617220246d6f6e202472657374220a202020206c657420793d792b310a20202020646f6e65207c207768696c652072656164207765656b2079656172206d6f6e20726573740a2020202020646f0a20202020206361736520247265737420696e0a2020202020202020223122292020202020202020202020202020202020726573743d2278207820782078207820782031223b3b0a2020202020202020223120203222292020202020202020202020202020726573743d2278207820782078207820312032223b3b0a2020202020202020223120203220203322292020202020202020202020726573743d2278207820782078203120322033223b3b0a2020202020202020223120203220203320203422292020202020202020726573743d2278207820782031203220332034223b3b0a2020202020202020223120203220203320203420203522292020202020726573743d2278207820312032203320342035223b3b0a2020202020202020223120203220203320203420203520203622292020726573743d2278203120322033203420352036223b3b0a2020202020657361630a202020202020206563686f2022247965617220246d6f6e20247765656b20247265737422207c207365642027732f5c205c202f5c202f67270a2020202020646f6e650a6563686f20223c202f707265203e22207c207365642027732f5c202f2f67270a0a23203c2f7072653e00",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "1282557",
+    "txreceipt_status": "1",
+    "gasUsed": "181452",
+    "confirmations": "27470273",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "#!/bin/bash\n# <pre>\necho \"< pre >\" | sed 's/\\ //g'\necho \"#year month week days\"\npid=2211\nlet y=1\n# input year\nfor x in 1 2 3 4 5 6 7 8 9 10 11 12\n  do\n  let z=1\n  cal $x $1 | grep -v $1 | grep -v \"Su\" | while read line\n # cat $pid.$x.$1 | while read line\n    do\n    echo \"$1 $x $z $line\" | grep -v \"6 $\"\n    let z=z+1\n    done\n  done | while read year mon monweek rest\n    do\n    if [[ $monweek -eq 1 ]]\n      then\n       check=$(echo $rest | wc -w)\n       if [[ $check < 7 ]]\n         then\n         let y=y-1\n        fi\n    fi\n    # add for first line\n    if [[ $y -eq 0 ]]\n     then\n     let y=y+1\n     fi\n    echo \"$y $year $mon $rest\"\n    let y=y+1\n    done | while read week year mon rest\n     do\n     case $rest in\n        \"1\")                 rest=\"x x x x x x 1\";;\n        \"1  2\")              rest=\"x x x x x 1 2\";;\n        \"1  2  3\")           rest=\"x x x x 1 2 3\";;\n        \"1  2  3  4\")        rest=\"x x x 1 2 3 4\";;\n        \"1  2  3  4  5\")     rest=\"x x 1 2 3 4 5\";;\n        \"1  2  3  4  5  6\")  rest=\"x 1 2 3 4 5 6\";;\n     esac\n       echo \"$year $mon $week $rest\" | sed 's/\\ \\ /\\ /g'\n     done\necho \"< /pre >\" | sed 's/\\ //g'\n\n# </pre>",
+    "receivers": [
+      "0x6D6B63616C2E6261736800000000000000000000",
+      "0x6261736800000000000000000000000000000000",
+      "0x7368000000000000000000000000000000000000",
+      "0x7363726970740000000000000000000000000000"
+    ],
+    "words": [
+      "mkcal.bash",
+      "bash",
+      "sh",
+      "script"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "#!/bin/bash\n# <pre>\necho \"< pre >\" | sed 's/\\ //g'\necho \"#year month week days\"\npid=2211\nlet y=1\n# input year\nfor x in 1 2 3 4 5 6 7 8 9 10 11 12\n  do\n  let z=1\n  cal $x $1 | grep -v $1 | grep -v \"Su\" | while read line\n # cat $pid.$x.$1 | while read line\n    do\n    echo \"$1 $x $z $line\" | grep -v \"6 $\"\n    let z=z+1\n    done\n  done | while read year mon monweek rest\n    do\n    if [[ $monweek -eq 1 ]]\n      then\n       check=$(echo $rest | wc -w)\n       if [[ $check < 7 ]]\n         then\n         let y=y-1\n        fi\n    fi\n    # add for first line\n    if [[ $y -eq 0 ]]\n     then\n     let y=y+1\n     fi\n    echo \"$y $year $mon $rest\"\n    let y=y+1\n    done | while read week year mon rest\n     do\n     case $rest in\n        \"1\")                 rest=\"x x x x x x 1\";;\n        \"1  2\")              rest=\"x x x x x 1 2\";;\n        \"1  2  3\")           rest=\"x x x x 1 2 3\";;\n        \"1  2  3  4\")        rest=\"x x x 1 2 3 4\";;\n        \"1  2  3  4  5\")     rest=\"x x 1 2 3 4 5\";;\n        \"1  2  3  4  5  6\")  rest=\"x 1 2 3 4 5 6\";;\n     esac\n       echo \"$year $mon $week $rest\" | sed 's/\\ \\ /\\ /g'\n     done\necho \"< /pre >\" | sed 's/\\ //g'\n\n# </pre>"
+  },
+  "summary": {
+    "txid": "8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19",
+    "hash": "0x8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19",
+    "title": "#!/bin/bash # <pre> echo \"< pre >\" | sed 's/\\ //g' echo \"#year month week days\" pid=2211 let y=1 # input year for x in 1",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 60993224,
+    "blockHeight": 60993224,
+    "blockTime": 1724528583,
+    "date": "2024-08-24T19:43:03.000Z",
+    "value": "0",
+    "gasUsed": "181452",
+    "inputBytes": 1476,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x8967872037b0c0ffd0bdea2e9cd6baebfae66be26188af59055d6bbf63f3ec19"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "edaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8",
+  "hash": "0xedaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.480Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "59767057",
+    "blockHash": "0x8d04f9e4850e97da352c8b399b6539b17114388cf5691c6aedb40992af554f29",
+    "timeStamp": "1721858367",
+    "hash": "0xedaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8",
+    "nonce": "92",
+    "transactionIndex": "90",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "65859",
+    "gasPrice": "30000000022",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000046696e6e6567616e732057616b65000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c43c7072653e0a2020202020202020202020202020202020202020202054686520416e6e6578616e64726569616e206361707469766520636f6e71756573742c0a4574686e6120507265747479706c756d652c20486f6f67686c7920537061696768742e2048696d20686572206669727374206c61702c20686572206869730a666173742070616c2c666f72206469746368657220666f7220706c6f7765722c2074696c6c2064656c7461732074776f706f72742e0a0a3c2f7072653e0a0a702e2033313800000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "22211655",
+    "txreceipt_status": "1",
+    "gasUsed": "65859",
+    "confirmations": "28696440",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\n                      The Annexandreian captive conquest,\nEthna Prettyplume, Hooghly Spaight. Him her first lap, her his\nfast pal,for ditcher for plower, till deltas twoport.\n\n</pre>\n\np. 318",
+    "receivers": [
+      "0x46696E6E6567616e732057616b65000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "Finnegans Wake",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\n                      The Annexandreian captive conquest,\nEthna Prettyplume, Hooghly Spaight. Him her first lap, her his\nfast pal,for ditcher for plower, till deltas twoport.\n\n</pre>\n\np. 318"
+  },
+  "summary": {
+    "txid": "edaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8",
+    "hash": "0xedaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8",
+    "title": "<pre> The Annexandreian captive conquest, Ethna Prettyplume, Hooghly Spaight. Him her first lap, her his fast pal,for di",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 59767057,
+    "blockHeight": 59767057,
+    "blockTime": 1721858367,
+    "date": "2024-07-24T21:59:27.000Z",
+    "value": "0",
+    "gasUsed": "65859",
+    "inputBytes": 548,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xedaa437c57cd8313555a40075f837790592e1e7f635074c6853edd3ee24cedd8"
+  }
+}

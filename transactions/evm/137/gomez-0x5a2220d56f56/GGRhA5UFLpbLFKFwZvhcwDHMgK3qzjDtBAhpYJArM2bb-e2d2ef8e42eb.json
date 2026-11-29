@@ -1,0 +1,86 @@
+{
+  "txid": "e2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a",
+  "hash": "0xe2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.429Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "68947516",
+    "blockHash": "0x183d034bd048cda8f76ba1c49cb3c74d2aacf7ddfb80d015d76ed21edcaee163",
+    "timeStamp": "1741760687",
+    "hash": "0xe2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a",
+    "nonce": "193",
+    "transactionIndex": "55",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "99684",
+    "gasPrice": "25009999956",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000023426c7565536b79000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000023596f75547562650000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000723c6120687265663d68747470733a2f2f62736b792e6170702f70726f66696c652f7468656162696761696c74686f726e2e62736b792e736f6369616c2f706f73742f336c693579776167736163326a3e4162696761696c2054686f726e3a205068696c6f736f70687920547562653c2f613e0000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "11554338",
+    "txreceipt_status": "1",
+    "gasUsed": "98709",
+    "confirmations": "19515981",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://bsky.app/profile/theabigailthorn.bsky.social/post/3li5ywagsac2j>Abigail Thorn: Philosophy Tube</a>",
+    "receivers": [
+      "0x23426C7565536B79000000000000000000000000",
+      "0x23596f7554756265000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#BlueSky",
+      "#YouTube",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://bsky.app/profile/theabigailthorn.bsky.social/post/3li5ywagsac2j>Abigail Thorn: Philosophy Tube</a>"
+  },
+  "summary": {
+    "txid": "e2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a",
+    "hash": "0xe2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a",
+    "title": "<a href=https://bsky.app/profile/theabigailthorn.bsky.social/post/3li5ywagsac2j>Abigail Thorn: Philosophy Tube</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 68947516,
+    "blockHeight": 68947516,
+    "blockTime": 1741760687,
+    "date": "2025-03-12T06:24:47.000Z",
+    "value": "0",
+    "gasUsed": "98709",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xe2d2ef8e42eb1b55d16f3e56d7bfb903bc8f89edc6cdc39ab270cb2502e6758a"
+  }
+}

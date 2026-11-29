@@ -1,0 +1,86 @@
+{
+  "txid": "d27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa",
+  "hash": "0xd27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.662Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "42073011",
+    "blockHash": "0x23c1e175b1731b64e0f8fa172c462025746af22768a382eb28a469ee1a86c245",
+    "timeStamp": "1682718299",
+    "hash": "0xd27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa",
+    "nonce": "93",
+    "transactionIndex": "37",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "52150",
+    "gasPrice": "353862338391",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000086000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018e66756e6374696f6e2072656164426173655f2829207b0a0a706f6c79676f6e42617365203d206e657720417272617928293b0a202020200a7265616442617365203d2066756e6374696f6e2866726f6d426c6f636b2c746f426c6f636b3d272729207b0a0a6d6f64756c653d276163636f756e74273b0a616374696f6e3d2774786c697374273b0a746f426c6f636b3d66726f6d426c6f636b3b0a202020200a663d6068747470733a2f2f6170692e706f6c79676f6e7363616e2e636f6d2f6170693f6d6f64756c653d247b6d6f64756c657d26616374696f6e3d247b616374696f6e7d603b0a66203d2066202b20602666726f6d426c6f636b3d247b66726f6d426c6f636b7d266020202b20646f63756d656e742e55524c2e73706c697428223f22295b315d3b0a0a66657463682866292e7468656e2878203d3e20706f6c79676f6e42617365203d20782e6a736f6e2829290a202020207d0a2f2f2066697273742066726f6d426c6f636b2032373337333931330a72656164426173652827343137373136333727293b0a7d000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "16840538",
+    "txreceipt_status": "1",
+    "gasUsed": "34767",
+    "confirmations": "46390486",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "function readBase_() {\n\npolygonBase = new Array();\n    \nreadBase = function(fromBlock,toBlock='') {\n\nmodule='account';\naction='txlist';\ntoBlock=fromBlock;\n    \nf=`https://api.polygonscan.com/api?module=${module}&action=${action}`;\nf = f + `&fromBlock=${fromBlock}&`  + document.URL.split(\"?\")[1];\n\nfetch(f).then(x => polygonBase = x.json())\n    }\n// first fromBlock 27373913\nreadBase('41771637');\n}",
+    "receivers": [
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "function readBase_() {\n\npolygonBase = new Array();\n    \nreadBase = function(fromBlock,toBlock='') {\n\nmodule='account';\naction='txlist';\ntoBlock=fromBlock;\n    \nf=`https://api.polygonscan.com/api?module=${module}&action=${action}`;\nf = f + `&fromBlock=${fromBlock}&`  + document.URL.split(\"?\")[1];\n\nfetch(f).then(x => polygonBase = x.json())\n    }\n// first fromBlock 27373913\nreadBase('41771637');\n}"
+  },
+  "summary": {
+    "txid": "d27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa",
+    "hash": "0xd27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa",
+    "title": "function readBase_() { polygonBase = new Array(); readBase = function(fromBlock,toBlock='') { module='account'; action='",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 42073011,
+    "blockHeight": 42073011,
+    "blockTime": 1682718299,
+    "date": "2023-04-28T21:44:59.000Z",
+    "value": "0",
+    "gasUsed": "34767",
+    "inputBytes": 740,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xd27c78e5eaa3be5a27763853f10f3e72dfedbe5535366f4059a3187398fbacaa"
+  }
+}

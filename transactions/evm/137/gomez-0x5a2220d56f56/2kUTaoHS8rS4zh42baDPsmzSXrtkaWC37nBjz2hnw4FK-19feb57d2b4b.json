@@ -1,0 +1,86 @@
+{
+  "txid": "19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa",
+  "hash": "0x19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.541Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "53856935",
+    "blockHash": "0x2170ea1d7bb12212e9f583228ff609fd91c9df9ccf7a5d85a8a67fe5c9d6b59e",
+    "timeStamp": "1708679089",
+    "hash": "0x19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa",
+    "nonce": "233",
+    "transactionIndex": "79",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "119868",
+    "gasPrice": "73448439222",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000004574682044656e766572000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000446576466f6c696f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000036336335633864386362000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000234841434b55525a7a7a7a0000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000011c3c7072653e0a4920686176652061206861636b6572207465616d20617420746865206576656e742e205765206172652063616c6c65640a225465786173204861636b657273202620536c61636b657273222e0a0a496620796f752077616e7420746f206a6f696e2c207370616365206973206c696d697465642c206275742074686520636f64650a69733a20363363356338643863620a0a596f75206861766520746f206861766520612053706f726b20546f6b656e20616e64206765742072656769737465726564206f6e3a0a3c6120687265663d2268747470733a2f2f646576666f6c696f2e636f2f65746864656e766572323032342f64617368626f617264223e20646576666f6c696f3c2f613e0a0a0a0a0a3c2f7072653e00000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6263862",
+    "txreceipt_status": "1",
+    "gasUsed": "117631",
+    "confirmations": "34606562",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\nI have a hacker team at the event. We are called\n\"Texas Hackers & Slackers\".\n\nIf you want to join, space is limited, but the code\nis: 63c5c8d8cb\n\nYou have to have a Spork Token and get registered on:\n<a href=\"https://devfolio.co/ethdenver2024/dashboard\"> devfolio</a>\n\n\n\n\n</pre>",
+    "receivers": [
+      "0x4574682044656e76657200000000000000000000",
+      "0x446576466f6C696f000000000000000000000000",
+      "0x3633633563386438636200000000000000000000",
+      "0x234841434b55525a7a7A7a000000000000000000"
+    ],
+    "words": [
+      "Eth Denver",
+      "DevFolio",
+      "63c5c8d8cb",
+      "#HACKURZzzz"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\nI have a hacker team at the event. We are called\n\"Texas Hackers & Slackers\".\n\nIf you want to join, space is limited, but the code\nis: 63c5c8d8cb\n\nYou have to have a Spork Token and get registered on:\n<a href=\"https://devfolio.co/ethdenver2024/dashboard\"> devfolio</a>\n\n\n\n\n</pre>"
+  },
+  "summary": {
+    "txid": "19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa",
+    "hash": "0x19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa",
+    "title": "<pre> I have a hacker team at the event. We are called \"Texas Hackers & Slackers\". If you want to join, space is limited",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 53856935,
+    "blockHeight": 53856935,
+    "blockTime": 1708679089,
+    "date": "2024-02-23T09:04:49.000Z",
+    "value": "0",
+    "gasUsed": "117631",
+    "inputBytes": 612,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x19feb57d2b4bd6ab123f5b08786c3b7a052c35d714d903a199844350d8568aaa"
+  }
+}

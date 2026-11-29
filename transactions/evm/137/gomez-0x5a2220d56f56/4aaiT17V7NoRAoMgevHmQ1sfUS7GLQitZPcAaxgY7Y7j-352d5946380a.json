@@ -1,0 +1,86 @@
+{
+  "txid": "352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762",
+  "hash": "0x352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.871Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "32657494",
+    "blockHash": "0xf3892361a83aa99406a4ef3973f70015181cca07841a6ce8b8a81b590800b00c",
+    "timeStamp": "1662247999",
+    "hash": "0x352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762",
+    "nonce": "229",
+    "transactionIndex": "215",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "91532",
+    "gasPrice": "30070000021",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006c6567616c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000066756e64696e6700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000070616e656c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000603c6120687265663d68747470733a2f2f796f7574752e62652f7251505a6c5267486366453e486f77204c697469676174696f6e2046756e64696e67206c73205368616b696e6720557020546865204c6567616c20496e6475737472793c2f613e",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "14921440",
+    "txreceipt_status": "1",
+    "gasUsed": "89295",
+    "confirmations": "55806003",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/rQPZlRgHcfE>How Litigation Funding ls Shaking Up The Legal Industry</a>",
+    "receivers": [
+      "0x6c6567616C000000000000000000000000000000",
+      "0x66756e64696E6700000000000000000000000000",
+      "0x70616E656C000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "legal",
+      "funding",
+      "panel",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/rQPZlRgHcfE>How Litigation Funding ls Shaking Up The Legal Industry</a>"
+  },
+  "summary": {
+    "txid": "352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762",
+    "hash": "0x352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762",
+    "title": "<a href=https://youtu.be/rQPZlRgHcfE>How Litigation Funding ls Shaking Up The Legal Industry</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 32657494,
+    "blockHeight": 32657494,
+    "blockTime": 1662247999,
+    "date": "2022-09-03T23:33:19.000Z",
+    "value": "0",
+    "gasUsed": "89295",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x352d5946380acc7cc1a2e8a2deb6ee11ff0c91b860107434145c674dc3084762"
+  }
+}

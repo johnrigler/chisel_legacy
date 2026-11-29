@@ -1,0 +1,86 @@
+{
+  "txid": "1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315",
+  "hash": "0x1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.745Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "38163787",
+    "blockHash": "0x8bb9102c7725cd2d2049077c9b0163dcd5b8c083cd01306df012ac60cfce37fa",
+    "timeStamp": "1673899227",
+    "hash": "0x1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315",
+    "nonce": "54",
+    "transactionIndex": "35",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "180798",
+    "gasPrice": "39167695188",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000636861746770740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006d756d626c6570756d70000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000747261696e696e67000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000067616d650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000147696e207468652067616d6520226d756d626c6570756d70222c20796f752075736520636f6d6d616e647320746f206d6f76652066726f6d20726f6f6d20746f20726f6f6d2c20796f7520757365202261622220746f206d6f76652066726f6d20726f6f6d2022612220746f20726f6f6d202262222e20686f7720646f20796f75206d6f76652066726f6d20726f6f6d2022622220746f20726f6f6d202261223f0a0a2d2d2d20726f6f6d20610a20202d20616220726f6f6d20620a0a2d2d2d20726f6f6d20620a20202d20626120726f6f6d20610a20202d20626320726f6f6d20630a0a2d2d2d20726f6f6d20630a20202d20636220726f6f6d20620a0a486f7720646f20796f75206d6f76652066726f6d20726f6f6d206120746f20726f6f6d2063206966207468657920617265206e6f74206469726563746c7920636f6e6e65637465643f00000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "7281357",
+    "txreceipt_status": "1",
+    "gasUsed": "118295",
+    "confirmations": "50299710",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "in the game \"mumblepump\", you use commands to move from room to room, you use \"ab\" to move from room \"a\" to room \"b\". how do you move from room \"b\" to room \"a\"?\n\n--- room a\n  - ab room b\n\n--- room b\n  - ba room a\n  - bc room c\n\n--- room c\n  - cb room b\n\nHow do you move from room a to room c if they are not directly connected?",
+    "receivers": [
+      "0x6368617467707400000000000000000000000000",
+      "0x6d756d626c6570756d7000000000000000000000",
+      "0x747261696E696E67000000000000000000000000",
+      "0x67616d6500000000000000000000000000000000"
+    ],
+    "words": [
+      "chatgpt",
+      "mumblepump",
+      "training",
+      "game"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "in the game \"mumblepump\", you use commands to move from room to room, you use \"ab\" to move from room \"a\" to room \"b\". how do you move from room \"b\" to room \"a\"?\n\n--- room a\n  - ab room b\n\n--- room b\n  - ba room a\n  - bc room c\n\n--- room c\n  - cb room b\n\nHow do you move from room a to room c if they are not directly connected?"
+  },
+  "summary": {
+    "txid": "1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315",
+    "hash": "0x1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315",
+    "title": "in the game \"mumblepump\", you use commands to move from room to room, you use \"ab\" to move from room \"a\" to room \"b\". ho",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xf7e9857afd27ba03493bdc57f2588e71c976739f",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 38163787,
+    "blockHeight": 38163787,
+    "blockTime": 1673899227,
+    "date": "2023-01-16T20:00:27.000Z",
+    "value": "0",
+    "gasUsed": "118295",
+    "inputBytes": 676,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x1168360647a88a2f0dbc7fde1f2dd3173a4572943672d2e67ca6c61b3acdd315"
+  }
+}

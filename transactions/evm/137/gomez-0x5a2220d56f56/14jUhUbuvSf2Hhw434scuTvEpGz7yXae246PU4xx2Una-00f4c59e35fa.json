@@ -1,0 +1,86 @@
+{
+  "txid": "00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557",
+  "hash": "0x00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.671Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "41661690",
+    "blockHash": "0x5382060446ee012b952a0ad93f60d435886b8ef031e502cdb0e2393c3ccb9b01",
+    "timeStamp": "1681798089",
+    "hash": "0x00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557",
+    "nonce": "245",
+    "transactionIndex": "24",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "162184",
+    "gasPrice": "295747097008",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000006b616e6761726f6f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000006c756e63680000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000686f7572000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000706f646361737400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000004593c7072653e0a0a54686973206973206120224b616e6761726f6f204c756e636820486f75722220706f64636173742e204920726577726f746520616c6c206f66207468652072756c65732061626f7574200a706f6463617374696e6720746f20646f20746869732e20466f72206f6e652c2049206a75737420676f20746f207468652077656273697465203c6120687265663d68747470733a2f2f766f6361726f6f2e636f6d3e766f6361726f6f2e636f6d3c2f613e200a746f207265636f72642069742e205468656e2049206a757374206d616b652061206c696e6b206c696b6520746869732074686174206275726e7320697420696e746f20506f6c79676f6e2f4d617469632e0a0a49206163636964656e746c792073746f707065642069742061742061626f75742035206d696e757465732c20627574206e6f20776f72726965732e204920676f206f76657220746865206e616d650a6f662074686520706f646361737420616e642074686973207265616c6c79206b6974636869652020736f7274206f6620696e737069726174696f6e616c2070687261736520746861742049206d6164652075702e0a54686520726561736f6e206973206e6f74206265636175736520492067657420736f6d6520677265617420696e6e657220737472656e6774682066726f6d207374756666206c696b6520746869732c206275740a62656361757365206974206973206561737920746f2072656d656d6265722e20546865207068726173652069733a0a0a225765206c69766520696e206120646f672d6561742d646f6720776f726c642e20536f20796f75206861766520746f204b616e6761726f6f2050756e636820796f7572206665617220617761792e2e2e796f750a63616e20737461727420696e20746865206b69746368656e220a0a49206b6e6f772c2074686520656e64696e6720697320756e65787065637465642e204275742068657265206172652074686520776f726473207468617420492074616c6b2061626f75743a0a0a6b6e6565206c69766520646f6720736561742066726f6720776f726c64206b616e6761726f6f206c756e636820686f757220666561722061776179206b69746368656e0a0a3c6120687265663d68747470733a2f2f766f63612e726f2f31363972345573385a396a503e2068747470733a2f2f766f63612e726f2f31363972345573385a396a503c2f613e0a0a5072657474792073757265204920676f742074686f73652072696768742c206275742069662049206469646e27742e204e6f206269676769652e20546869732070687261736520697320626c6f776e20616e79776179200a73696e636520492072657065617465646c792073686172652069742e20496620616e79207265616c206d6f6e657920676574732073656e7420746f20746869732c207468656e0a61206e6f742d736f2d7361767679206861636b657220636f756c6420677261622069742e0a0a3c2f7072653e0a0a0a0a0a0a0a0a0a0a0a0a3c2f7072653e00000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "4003482",
+    "txreceipt_status": "1",
+    "gasUsed": "105886",
+    "confirmations": "46801807",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<pre>\n\nThis is a \"Kangaroo Lunch Hour\" podcast. I rewrote all of the rules about \npodcasting to do this. For one, I just go to the website <a href=https://vocaroo.com>vocaroo.com</a> \nto record it. Then I just make a link like this that burns it into Polygon/Matic.\n\nI accidently stopped it at about 5 minutes, but no worries. I go over the name\nof the podcast and this really kitchie  sort of inspirational phrase that I made up.\nThe reason is not because I get some great inner strength from stuff like this, but\nbecause it is easy to remember. The phrase is:\n\n\"We live in a dog-eat-dog world. So you have to Kangaroo Punch your fear away...you\ncan start in the kitchen\"\n\nI know, the ending is unexpected. But here are the words that I talk about:\n\nknee live dog seat frog world kangaroo lunch hour fear away kitchen\n\n<a href=https://voca.ro/169r4Us8Z9jP> https://voca.ro/169r4Us8Z9jP</a>\n\nPretty sure I got those right, but if I didn't. No biggie. This phrase is blown anyway \nsince I repeatedly share it. If any real money gets sent to this, then\na not-so-savvy hacker could grab it.\n\n</pre>\n\n\n\n\n\n\n\n\n\n\n\n</pre>",
+    "receivers": [
+      "0x6b616e6761726F6F000000000000000000000000",
+      "0x6c756E6368000000000000000000000000000000",
+      "0x686f757200000000000000000000000000000000",
+      "0x706f646361737400000000000000000000000000"
+    ],
+    "words": [
+      "kangaroo",
+      "lunch",
+      "hour",
+      "podcast"
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<pre>\n\nThis is a \"Kangaroo Lunch Hour\" podcast. I rewrote all of the rules about \npodcasting to do this. For one, I just go to the website <a href=https://vocaroo.com>vocaroo.com</a> \nto record it. Then I just make a link like this that burns it into Polygon/Matic.\n\nI accidently stopped it at about 5 minutes, but no worries. I go over the name\nof the podcast and this really kitchie  sort of inspirational phrase that I made up.\nThe reason is not because I get some great inner strength from stuff like this, but\nbecause it is easy to remember. The phrase is:\n\n\"We live in a dog-eat-dog world. So you have to Kangaroo Punch your fear away...you\ncan start in the kitchen\"\n\nI know, the ending is unexpected. But here are the words that I talk about:\n\nknee live dog seat frog world kangaroo lunch hour fear away kitchen\n\n<a href=https://voca.ro/169r4Us8Z9jP> https://voca.ro/169r4Us8Z9jP</a>\n\nPretty sure I got those right, but if I didn't. No biggie. This phrase is blown anyway \nsince I repeatedly share it. If any real money gets sent to this, then\na not-so-savvy hacker could grab it.\n\n</pre>\n\n\n\n\n\n\n\n\n\n\n\n</pre>"
+  },
+  "summary": {
+    "txid": "00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557",
+    "hash": "0x00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557",
+    "title": "<pre> This is a \"Kangaroo Lunch Hour\" podcast. I rewrote all of the rules about podcasting to do this. For one, I just g",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0xe46e46bc205df560874c18f2430c18a604253120",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 41661690,
+    "blockHeight": 41661690,
+    "blockTime": 1681798089,
+    "date": "2023-04-18T06:08:09.000Z",
+    "value": "0",
+    "gasUsed": "105886",
+    "inputBytes": 1444,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x00f4c59e35faf3424ebc9790f8c08457d3ef45d11dbef183ca38319cdec74557"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "txid": "98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622",
+  "hash": "0x98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.995Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "29741838",
+    "blockHash": "0x65063db1668b1674b931cf60b1c68cae6a067236496a402a3d6c5ebfbe8e5d61",
+    "timeStamp": "1655616198",
+    "hash": "0x98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622",
+    "nonce": "54",
+    "transactionIndex": "46",
+    "from": "0x6fa5dd7fdbb934897860b770b76a35a0deb12146",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "43369",
+    "gasPrice": "30000000581",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000086000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000860000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002268747470733a2f2f7777772e73636f72656361726472657365617263682e636f6d2f000000000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "6258146",
+    "txreceipt_status": "1",
+    "gasUsed": "28913",
+    "confirmations": "58721659",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "https://www.scorecardresearch.com/",
+    "receivers": [
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086",
+      "0x0000000000000000000000000000000000000086"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "https://www.scorecardresearch.com/"
+  },
+  "summary": {
+    "txid": "98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622",
+    "hash": "0x98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622",
+    "title": "https://www.scorecardresearch.com/",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x6fa5dd7fdbb934897860b770b76a35a0deb12146",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 29741838,
+    "blockHeight": 29741838,
+    "blockTime": 1655616198,
+    "date": "2022-06-19T05:23:18.000Z",
+    "value": "0",
+    "gasUsed": "28913",
+    "inputBytes": 388,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0x98e519de19a86530c34b9d178d798521c3cf5f87eb0c29c4cb2ec8ea67457622"
+  }
+}

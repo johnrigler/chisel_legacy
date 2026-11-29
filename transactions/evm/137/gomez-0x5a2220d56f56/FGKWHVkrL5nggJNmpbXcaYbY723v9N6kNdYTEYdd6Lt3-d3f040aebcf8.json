@@ -1,0 +1,86 @@
+{
+  "txid": "d3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04",
+  "hash": "0xd3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.493Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "58115387",
+    "blockHash": "0x1610c21347486f9f319dc56170896a65616dbfa384d0dde77db40e4df1de6c41",
+    "timeStamp": "1718292118",
+    "hash": "0xd3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04",
+    "nonce": "86",
+    "transactionIndex": "181",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "39329",
+    "gasPrice": "34850054244",
+    "input": "0x3740071f00000000000000000000000000000000000000000000000000000000000001200000000000000000000000002344427846414345426f6f4b7a7a7a0000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000653c6120687265663d68747470733a2f2f7777772e66616365626f6f6b2e636f6d2f73686172652f702f7837574139356935784d3956327a48542f3f6d696265787469643d6f46446b6e6b3e46616365626f6f6b2063726f73732d706f7374696e673c2f613e000000000000000000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "13134315",
+    "txreceipt_status": "1",
+    "gasUsed": "39329",
+    "confirmations": "30348110",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://www.facebook.com/share/p/x7WA95i5xM9V2zHT/?mibextid=oFDknk>Facebook cross-posting</a>",
+    "receivers": [
+      "0x2344427846414345426f6f4B7a7a7a0000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#DBxFACEBooKzzz",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://www.facebook.com/share/p/x7WA95i5xM9V2zHT/?mibextid=oFDknk>Facebook cross-posting</a>"
+  },
+  "summary": {
+    "txid": "d3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04",
+    "hash": "0xd3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04",
+    "title": "<a href=https://www.facebook.com/share/p/x7WA95i5xM9V2zHT/?mibextid=oFDknk>Facebook cross-posting</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 58115387,
+    "blockHeight": 58115387,
+    "blockTime": 1718292118,
+    "date": "2024-06-13T15:21:58.000Z",
+    "value": "0",
+    "gasUsed": "39329",
+    "inputBytes": 452,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xd3f040aebcf898074b7b04fc3d295a721818640a6add590c7a121e94db4f9b04"
+  }
+}

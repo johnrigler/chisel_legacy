@@ -1,0 +1,86 @@
+{
+  "txid": "e95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb",
+  "hash": "0xe95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.453Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "61035390",
+    "blockHash": "0x6b90ffc11e4defa6dacde854bb14ca4ca89a8937b34f597f0de52470bbb922f8",
+    "timeStamp": "1724619786",
+    "hash": "0xe95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb",
+    "nonce": "98",
+    "transactionIndex": "52",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "30033",
+    "gasPrice": "25000000021",
+    "input": "0x3740071f000000000000000000000000000000000000000000000000000000000000012000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005b3c6120687265663d68747470733a2f2f796f7574752e62652f566b6c78644966545233733f73693d6c714e786832484c30516a415f7241463e536f6c617220576966692050696e656170706c65204272696566636173653c2f613e0000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "7427939",
+    "txreceipt_status": "1",
+    "gasUsed": "29683",
+    "confirmations": "27428107",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=https://youtu.be/VklxdIfTR3s?si=lqNxh2HL0QjA_rAF>Solar Wifi Pineapple Briefcase</a>",
+    "receivers": [
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=https://youtu.be/VklxdIfTR3s?si=lqNxh2HL0QjA_rAF>Solar Wifi Pineapple Briefcase</a>"
+  },
+  "summary": {
+    "txid": "e95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb",
+    "hash": "0xe95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb",
+    "title": "<a href=https://youtu.be/VklxdIfTR3s?si=lqNxh2HL0QjA_rAF>Solar Wifi Pineapple Briefcase</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 61035390,
+    "blockHeight": 61035390,
+    "blockTime": 1724619786,
+    "date": "2024-08-25T21:03:06.000Z",
+    "value": "0",
+    "gasUsed": "29683",
+    "inputBytes": 420,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xe95a647a35a4d2b7bd97ed280579febd74616895dd98de2812b6800ffb8f69fb"
+  }
+}

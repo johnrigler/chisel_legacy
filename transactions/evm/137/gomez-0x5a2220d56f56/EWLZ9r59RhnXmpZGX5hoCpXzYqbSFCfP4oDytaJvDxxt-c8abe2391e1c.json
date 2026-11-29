@@ -1,0 +1,86 @@
+{
+  "txid": "c8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5",
+  "hash": "0xc8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.652Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "45713180",
+    "blockHash": "0xce1fef8f127328ee7f690444980c51a5be7c82c14b0cc4975b281b1d2de27ec7",
+    "timeStamp": "1690748557",
+    "hash": "0xc8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5",
+    "nonce": "16",
+    "transactionIndex": "32",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "182971",
+    "gasPrice": "77164904944",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000756e7370656e6461626c65000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000064696769627974650000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000646f6765636f696e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003cc42792072756e6e696e6720612047656e65726174696f6e204f6e65202873686974636f696e292066756c6c206e6f64652c20492063616e0a75736520766172696f7573206861636b7320746f2063726561746520612073696d706c657220796574206368656170657220616e64200a6d6f726520726f627573742076657273696f6e206f6620746869732e20496e20746865206f746865722076657273696f6e2c207468650a616464726573732d776f72642073797374656d206973206d6f7265206f6276696f75736c79207265616461626c652e20496e2074686573650a6578616d706c65732c20492073686f77206d616e79207265616461626c65207265636f7264732077686963682068617665206c696e6b7320746f0a596f757475626520766964656f7320636f646564206469726563746c7920696e746f20746865207472616e73616374696f6e2e2049742074616b65730a6120736d616c6c20626974206f66206566666f727420746f2073656c65637420616e6420766973697420746865206c696e6b73206174207468697320706f696e742c0a6275742074686174206d6179206368616e67652e204d616e79206d616e7920646966666572656e742063757272656e6369657320616e6420626c6f636b0a6578706c6f726572732063616e206265207573657320746f20616363657373207468657365207265636f7264733a0a3c68723e0a3c62723e3c6120687265663d68747470733a2f2f6469676962797465626c6f636b6578706c6f7265722e636f6d2f616464726573732f444278596f555455424576436f4d7a7a7a7a7a7a7a7a7a7a7a7a7a7a5a3331784d553e596f755475626520416e63686f72206f6e2044696769627974653c2f613e0a3c62723e3c6120687265663d68747470733a2f2f636861696e2e736f2f616464726573732f444f47452f444278596f555455424576436f4d7a7a7a7a7a7a7a7a7a7a7a7a7a7a5a3331784d553e596f755475626520416e63686f72206f6e20446f6765636f696e3c2f613e0a3c68723e0a0a3c62723e3c6120687265663d68747470733a2f2f7269676c65722e6f72672f756e7370656e6461626c652e7068703f66697273743d44427826726573743d796f75747562652e636f6d3e4f6e6c696e6520746f6f6c207768696368206372656174657320616e63686f72733c2f613e0a3c62723e3c6120687265663d68747470733a2f2f6769746875622e636f6d2f6a6f686e7269676c65722f756e7370656e6461626c653e507974686f6e2076657273696f6e206f6620746f6f6c207768696368206372656174657320616e63686f72733c2f613e0000000000000000000000000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "4823283",
+    "txreceipt_status": "1",
+    "gasUsed": "121981",
+    "confirmations": "42750317",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "By running a Generation One (shitcoin) full node, I can\nuse various hacks to create a simpler yet cheaper and \nmore robust version of this. In the other version, the\naddress-word system is more obviously readable. In these\nexamples, I show many readable records which have links to\nYoutube videos coded directly into the transaction. It takes\na small bit of effort to select and visit the links at this point,\nbut that may change. Many many different currencies and block\nexplorers can be uses to access these records:\n<hr>\n<br><a href=https://digibyteblockexplorer.com/address/DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU>YouTube Anchor on Digibyte</a>\n<br><a href=https://chain.so/address/DOGE/DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU>YouTube Anchor on Dogecoin</a>\n<hr>\n\n<br><a href=https://rigler.org/unspendable.php?first=DBx&rest=youtube.com>Online tool which creates anchors</a>\n<br><a href=https://github.com/johnrigler/unspendable>Python version of tool which creates anchors</a>",
+    "receivers": [
+      "0x756e7370656E6461626C65000000000000000000",
+      "0x6469676962797465000000000000000000000000",
+      "0x646f6765636F696E000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "unspendable",
+      "digibyte",
+      "dogecoin",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "By running a Generation One (shitcoin) full node, I can\nuse various hacks to create a simpler yet cheaper and \nmore robust version of this. In the other version, the\naddress-word system is more obviously readable. In these\nexamples, I show many readable records which have links to\nYoutube videos coded directly into the transaction. It takes\na small bit of effort to select and visit the links at this point,\nbut that may change. Many many different currencies and block\nexplorers can be uses to access these records:\n<hr>\n<br><a href=https://digibyteblockexplorer.com/address/DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU>YouTube Anchor on Digibyte</a>\n<br><a href=https://chain.so/address/DOGE/DBxYoUTUBEvCoMzzzzzzzzzzzzzzZ31xMU>YouTube Anchor on Dogecoin</a>\n<hr>\n\n<br><a href=https://rigler.org/unspendable.php?first=DBx&rest=youtube.com>Online tool which creates anchors</a>\n<br><a href=https://github.com/johnrigler/unspendable>Python version of tool which creates anchors</a>"
+  },
+  "summary": {
+    "txid": "c8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5",
+    "hash": "0xc8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5",
+    "title": "By running a Generation One (shitcoin) full node, I can use various hacks to create a simpler yet cheaper and more robus",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 45713180,
+    "blockHeight": 45713180,
+    "blockTime": 1690748557,
+    "date": "2023-07-30T20:22:37.000Z",
+    "value": "0",
+    "gasUsed": "121981",
+    "inputBytes": 1316,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xc8abe2391e1c27498f4ea520db6b75c9d10e475b4d4007390438c99b108da2f5"
+  }
+}

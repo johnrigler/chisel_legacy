@@ -1,0 +1,86 @@
+{
+  "txid": "cc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e",
+  "hash": "0xcc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e",
+  "coin": "evm",
+  "chainId": "137",
+  "chainName": "Polygon Mainnet / chainid 137",
+  "contract": {
+    "name": "gomez",
+    "address": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "queriedAddress": "0x5a2220d56f56db9C9F5B0cb83ff35b42746503a2"
+  },
+  "source": {
+    "kind": "etherscan-v2-account-txlist",
+    "generatedBy": "evm2.html",
+    "savedAt": "2026-06-14T01:26:29.610Z",
+    "sort": "desc",
+    "startBlock": "0",
+    "endBlock": "99999999"
+  },
+  "tx": {
+    "blockNumber": "46542352",
+    "blockHash": "0xe086c08f8cb5e30f00e2fc792e3672c2b74c2d65304a6f8610fa1c9ba6157ee0",
+    "timeStamp": "1692546011",
+    "hash": "0xcc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e",
+    "nonce": "60",
+    "transactionIndex": "80",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "value": "0",
+    "gas": "63545",
+    "gasPrice": "78120631380",
+    "input": "0x3740071f0000000000000000000000000000000000000000000000000000000000000120000000000000000000000000234441784e694e544878554e6954415269414e00000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000363c6120687265663d7777772e7575612e6f72672f736b696e6e65723e5468652043616d62726964676520506c6174666f726d3c2f613e00000000000000000000",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "contractAddress": "",
+    "cumulativeGasUsed": "9921453",
+    "txreceipt_status": "1",
+    "gasUsed": "63545",
+    "confirmations": "41921145",
+    "isError": "0"
+  },
+  "decoded": {
+    "kind": "gomez.tell",
+    "message": "<a href=www.uua.org/skinner>The Cambridge Platform</a>",
+    "receivers": [
+      "0x234441784E694e544878554E6954415269414E00",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000",
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "words": [
+      "#DAxNiNTHxUNiTARiAN",
+      "",
+      "",
+      ""
+    ],
+    "amounts": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "mime": "",
+    "binary": null,
+    "text": "<a href=www.uua.org/skinner>The Cambridge Platform</a>"
+  },
+  "summary": {
+    "txid": "cc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e",
+    "hash": "0xcc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e",
+    "title": "<a href=www.uua.org/skinner>The Cambridge Platform</a>",
+    "methodId": "0x3740071f",
+    "functionName": "tell(string message, address receiver1, uint256 amount1, address receiver2, uint256 amount2, address receiver3, uint256 amount3, address receiver4, uint256 amount4)",
+    "from": "0x36efec6c52efb2807b2ba6a10a2a03939cb29a4c",
+    "to": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "contractAddress": "0x5a2220d56f56db9c9f5b0cb83ff35b42746503a2",
+    "blockNumber": 46542352,
+    "blockHeight": 46542352,
+    "blockTime": 1692546011,
+    "date": "2023-08-20T15:40:11.000Z",
+    "value": "0",
+    "gasUsed": "63545",
+    "inputBytes": 388,
+    "kind": "gomez.tell",
+    "explorerUrl": "https://polygonscan.com/tx/0xcc0c4e96303494a57b894d3bc26839fc664dfdc14e50dddbce57dd8a0eb4552e"
+  }
+}
