@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+  "status": {
+    "confirmed": true,
+    "block_height": 3364800,
+    "block_time": 1602204583
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00039692",
+      "scriptpubkey_address": "DCxiTxiSxHAPPENiNGxAGAiNzzzzXc6mTx",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxiTxiSxHAPPENiNGxAGAiNzzzzXc6mTx",
+        "addresses": [
+          "DCxiTxiSxHAPPENiNGxAGAiNzzzzXc6mTx"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+        "n": 1,
+        "block_height": 3364800,
+        "address": "DCxiTxiSxHAPPENiNGxAGAiNzzzzXc6mTx",
+        "amount_units": "100039692",
+        "amount_coin": "1.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "3969",
+        "created_at": 1781927638
+      }
+    }
+  ],
+  "lines": [
+    "DCxiTxiSxHAPPENiNGxAGAiNzzzzXc6mTx"
+  ],
+  "summary": {
+    "txid": "216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "It Is Happening Again",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3364800,
+    "blockTime": 1602204583,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/216502aa1a7651a9b681c024df0ad1f37c6bcdc65575a54580231f6c8052d238",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "It Is Happening Again"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 3364800,
+  "block_time": 1602204583
+}

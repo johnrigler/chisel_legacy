@@ -1,0 +1,342 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+  "status": {
+    "confirmed": true,
+    "block_height": 3020510,
+    "block_time": 1580212509
+  },
+  "vout": [
+    {
+      "n": 11,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tREDzzzzzzzzzzzzzzzzzzzzzzzaprs4V",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tREDzzzzzzzzzzzzzzzzzzzzzzzaprs4V",
+        "addresses": [
+          "9tREDzzzzzzzzzzzzzzzzzzzzzzzaprs4V"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 11,
+        "block_height": 3020510,
+        "address": "9tREDzzzzzzzzzzzzzzzzzzzzzzzaprs4V",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 12,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tBLUEzzzzzzzzzzzzzzzzzzzzzzWtqHZF",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tBLUEzzzzzzzzzzzzzzzzzzzzzzWtqHZF",
+        "addresses": [
+          "9tBLUEzzzzzzzzzzzzzzzzzzzzzzWtqHZF"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 12,
+        "block_height": 3020510,
+        "address": "9tBLUEzzzzzzzzzzzzzzzzzzzzzzWtqHZF",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 13,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tGREENzzzzzzzzzzzzzzzzzzzzzVhxjyk",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tGREENzzzzzzzzzzzzzzzzzzzzzVhxjyk",
+        "addresses": [
+          "9tGREENzzzzzzzzzzzzzzzzzzzzzVhxjyk"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 13,
+        "block_height": 3020510,
+        "address": "9tGREENzzzzzzzzzzzzzzzzzzzzzVhxjyk",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 14,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tYELLoWzzzzzzzzzzzzzzzzzzzzZyCJ15",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tYELLoWzzzzzzzzzzzzzzzzzzzzZyCJ15",
+        "addresses": [
+          "9tYELLoWzzzzzzzzzzzzzzzzzzzzZyCJ15"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 14,
+        "block_height": 3020510,
+        "address": "9tYELLoWzzzzzzzzzzzzzzzzzzzzZyCJ15",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 15,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9toRANGEzzzzzzzzzzzzzzzzzzzzZ2ySag",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9toRANGEzzzzzzzzzzzzzzzzzzzzZ2ySag",
+        "addresses": [
+          "9toRANGEzzzzzzzzzzzzzzzzzzzzZ2ySag"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 15,
+        "block_height": 3020510,
+        "address": "9toRANGEzzzzzzzzzzzzzzzzzzzzZ2ySag",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 16,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tBRoWNzzzzzzzzzzzzzzzzzzzzzT6Cmwc",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tBRoWNzzzzzzzzzzzzzzzzzzzzzT6Cmwc",
+        "addresses": [
+          "9tBRoWNzzzzzzzzzzzzzzzzzzzzzT6Cmwc"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 16,
+        "block_height": 3020510,
+        "address": "9tBRoWNzzzzzzzzzzzzzzzzzzzzzT6Cmwc",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 17,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tPURPLEzzzzzzzzzzzzzzzzzzzzUEs82J",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tPURPLEzzzzzzzzzzzzzzzzzzzzUEs82J",
+        "addresses": [
+          "9tPURPLEzzzzzzzzzzzzzzzzzzzzUEs82J"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 17,
+        "block_height": 3020510,
+        "address": "9tPURPLEzzzzzzzzzzzzzzzzzzzzUEs82J",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 19,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tBLACKzzzzzzzzzzzzzzzzzzzzzTbZ3JH",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tBLACKzzzzzzzzzzzzzzzzzzzzzTbZ3JH",
+        "addresses": [
+          "9tBLACKzzzzzzzzzzzzzzzzzzzzzTbZ3JH"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 19,
+        "block_height": 3020510,
+        "address": "9tBLACKzzzzzzzzzzzzzzzzzzzzzTbZ3JH",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    },
+    {
+      "n": 20,
+      "value": "1.00055334",
+      "scriptpubkey_address": "9tWHiTEzzzzzzzzzzzzzzzzzzzzzXQrGTb",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9tWHiTEzzzzzzzzzzzzzzzzzzzzzXQrGTb",
+        "addresses": [
+          "9tWHiTEzzzzzzzzzzzzzzzzzzzzzXQrGTb"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+        "n": 20,
+        "block_height": 3020510,
+        "address": "9tWHiTEzzzzzzzzzzzzzzzzzzzzzXQrGTb",
+        "amount_units": "100055334",
+        "amount_coin": "1.00055334",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9t|addr_prefix_9t|addr_prefix_9T|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "5533",
+        "created_at": 1781935011
+      }
+    }
+  ],
+  "lines": [
+    "9tREDzzzzzzzzzzzzzzzzzzzzzzzaprs4V",
+    "9tBLUEzzzzzzzzzzzzzzzzzzzzzzWtqHZF",
+    "9tGREENzzzzzzzzzzzzzzzzzzzzzVhxjyk",
+    "9tYELLoWzzzzzzzzzzzzzzzzzzzzZyCJ15",
+    "9toRANGEzzzzzzzzzzzzzzzzzzzzZ2ySag",
+    "9tBRoWNzzzzzzzzzzzzzzzzzzzzzT6Cmwc",
+    "9tPURPLEzzzzzzzzzzzzzzzzzzzzUEs82J",
+    "9tBLACKzzzzzzzzzzzzzzzzzzzzzTbZ3JH",
+    "9tWHiTEzzzzzzzzzzzzzzzzzzzzzXQrGTb"
+  ],
+  "summary": {
+    "txid": "076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Ed",
+    "lines": 9,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3020510,
+    "blockTime": 1580212509,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/076b2a6cb4459e2b8275b5723afa7d331833d31300af8ec8383771c30ea63c8a",
+    "source": "bun-jist-jsonl",
+    "voutCount": 9,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9t",
+      "addr_pre_checksum_z",
+      "addr_prefix_9T",
+      "addr_prefix_9t",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Ed",
+      "Lue",
+      "Reen",
+      "Ellow",
+      "Range",
+      "Rown",
+      "Urple",
+      "Lack",
+      "Hite"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 9
+  },
+  "block_height": 3020510,
+  "block_time": 1580212509
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+  "status": {
+    "confirmed": true,
+    "block_height": 2959757,
+    "block_time": 1576146446
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "1.00063726",
+      "scriptpubkey_address": "DCxCoMPoUNDxMESSAGExCANzzzzzYxsdV2",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxCoMPoUNDxMESSAGExCANzzzzzYxsdV2",
+        "addresses": [
+          "DCxCoMPoUNDxMESSAGExCANzzzzzYxsdV2"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+        "n": 0,
+        "block_height": 2959757,
+        "address": "DCxCoMPoUNDxMESSAGExCANzzzzzYxsdV2",
+        "amount_units": "100063726",
+        "amount_coin": "1.00063726",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "6372",
+        "created_at": 1781931374
+      }
+    }
+  ],
+  "lines": [
+    "DCxCoMPoUNDxMESSAGExCANzzzzzYxsdV2"
+  ],
+  "summary": {
+    "txid": "1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Compound Message Can",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2959757,
+    "blockTime": 1576146446,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/1bf1065b2a3963d0ba832d2fa7786049e450b10fa40264fa8c9fe87baf92da3e",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Compound Message Can"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2959757,
+  "block_time": 1576146446
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+  "status": {
+    "confirmed": true,
+    "block_height": 3192286,
+    "block_time": 1591184975
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "0.00025528",
+      "scriptpubkey_address": "DCxSECREThBEACHhSoLhLLCxdbzzXeMuuj",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxSECREThBEACHhSoLhLLCxdbzzXeMuuj",
+        "addresses": [
+          "DCxSECREThBEACHhSoLhLLCxdbzzXeMuuj"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+        "n": 0,
+        "block_height": 3192286,
+        "address": "DCxSECREThBEACHhSoLhLLCxdbzzXeMuuj",
+        "amount_units": "25528",
+        "amount_coin": "0.00025528",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "2552",
+        "created_at": 1781931374
+      }
+    }
+  ],
+  "lines": [
+    "DCxSECREThBEACHhSoLhLLCxdbzzXeMuuj"
+  ],
+  "summary": {
+    "txid": "6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "SECREThBEACHhSOLhLLC db",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3192286,
+    "blockTime": 1591184975,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/6e4ce9a0a1c524d46d527319442f9fb2bede658aa1fcc733ac3015060aed2e23",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "SECREThBEACHhSOLhLLC db"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 3192286,
+  "block_time": 1591184975
+}

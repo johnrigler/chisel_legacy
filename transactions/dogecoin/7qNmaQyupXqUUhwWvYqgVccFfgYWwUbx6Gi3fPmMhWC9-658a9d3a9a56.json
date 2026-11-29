@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+  "status": {
+    "confirmed": true,
+    "block_height": 2959758,
+    "block_time": 1576146515
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "1.00063726",
+      "scriptpubkey_address": "DCxBETTERxCoMMUNiCATEzzzzzzzTfmtRy",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxBETTERxCoMMUNiCATEzzzzzzzTfmtRy",
+        "addresses": [
+          "DCxBETTERxCoMMUNiCATEzzzzzzzTfmtRy"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+        "n": 0,
+        "block_height": 2959758,
+        "address": "DCxBETTERxCoMMUNiCATEzzzzzzzTfmtRy",
+        "amount_units": "100063726",
+        "amount_coin": "1.00063726",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "6372",
+        "created_at": 1781931374
+      }
+    }
+  ],
+  "lines": [
+    "DCxBETTERxCoMMUNiCATEzzzzzzzTfmtRy"
+  ],
+  "summary": {
+    "txid": "658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Better Communicate",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2959758,
+    "blockTime": 1576146515,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/658a9d3a9a569f6060cde27a3e13227475d546fd6496e53d1da7f6bc48d58b1a",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Better Communicate"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2959758,
+  "block_time": 1576146515
+}

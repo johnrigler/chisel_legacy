@@ -1,0 +1,86 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+  "status": {
+    "confirmed": true,
+    "block_height": 3194069,
+    "block_time": 1591298867
+  },
+  "vout": [
+    {
+      "n": 4,
+      "value": "0.00039692",
+      "scriptpubkey_address": "9sTHiSxiSxoNLYxAxTESTzzzzzzzXMo8MT",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9sTHiSxiSxoNLYxAxTESTzzzzzzzXMo8MT",
+        "addresses": [
+          "9sTHiSxiSxoNLYxAxTESTzzzzzzzXMo8MT"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+        "n": 4,
+        "block_height": 3194069,
+        "address": "9sTHiSxiSxoNLYxAxTESTzzzzzzzXMo8MT",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9s|addr_prefix_9s|addr_prefix_9S|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "3969",
+        "created_at": 1781931374
+      }
+    }
+  ],
+  "lines": [
+    "9sTHiSxiSxoNLYxAxTESTzzzzzzzXMo8MT"
+  ],
+  "summary": {
+    "txid": "771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "His Is Only a Test",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3194069,
+    "blockTime": 1591298867,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/771e81788d163cc52ad92c573a4e1e7a9a51be45b712dc4085dec21d1870d2d9",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9s",
+      "addr_pre_checksum_z",
+      "addr_prefix_9S",
+      "addr_prefix_9s",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "His Is Only a Test"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 3194069,
+  "block_time": 1591298867
+}

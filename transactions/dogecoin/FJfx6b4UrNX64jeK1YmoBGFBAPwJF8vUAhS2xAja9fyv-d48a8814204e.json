@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+  "status": {
+    "confirmed": true,
+    "block_height": 2764388,
+    "block_time": 1562767030
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00064468",
+      "scriptpubkey_address": "DCxBRANiFUNBoYzzzzzzzDxxxxxxsTz5Cg",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxBRANiFUNBoYzzzzzzzDxxxxxxsTz5Cg",
+        "addresses": [
+          "DCxBRANiFUNBoYzzzzzzzDxxxxxxsTz5Cg"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+        "n": 1,
+        "block_height": 2764388,
+        "address": "DCxBRANiFUNBoYzzzzzzzDxxxxxxsTz5Cg",
+        "amount_units": "100064468",
+        "amount_coin": "1.00064468",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "6446",
+        "created_at": 1781927931
+      }
+    }
+  ],
+  "lines": [
+    "DCxBRANiFUNBoYzzzzzzzDxxxxxxsTz5Cg"
+  ],
+  "summary": {
+    "txid": "d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Branifunboy D",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2764388,
+    "blockTime": 1562767030,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/d48a8814204ef4b43713023d3d2e9712f9ecb3977bf805818a3ab56af230098d",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Branifunboy D"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2764388,
+  "block_time": 1562767030
+}

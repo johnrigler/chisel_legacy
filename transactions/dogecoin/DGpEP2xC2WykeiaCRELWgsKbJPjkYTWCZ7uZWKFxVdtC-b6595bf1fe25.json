@@ -1,0 +1,86 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+  "status": {
+    "confirmed": true,
+    "block_height": 2941061,
+    "block_time": 1574866092
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00077584",
+      "scriptpubkey_address": "9sPETERTHiELiSHARiSELDoNzzzzSSfKpP",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9sPETERTHiELiSHARiSELDoNzzzzSSfKpP",
+        "addresses": [
+          "9sPETERTHiELiSHARiSELDoNzzzzSSfKpP"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+        "n": 1,
+        "block_height": 2941061,
+        "address": "9sPETERTHiELiSHARiSELDoNzzzzSSfKpP",
+        "amount_units": "100077584",
+        "amount_coin": "1.00077584",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9s|addr_prefix_9s|addr_prefix_9S|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "7758",
+        "created_at": 1781929651
+      }
+    }
+  ],
+  "lines": [
+    "9sPETERTHiELiSHARiSELDoNzzzzSSfKpP"
+  ],
+  "summary": {
+    "txid": "b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Eterthielishariseldon",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2941061,
+    "blockTime": 1574866092,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/b6595bf1fe25867f17d191d5f794511b45b33028d9e5fbc16385ef72c45cef39",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9s",
+      "addr_pre_checksum_z",
+      "addr_prefix_9S",
+      "addr_prefix_9s",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Eterthielishariseldon"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2941061,
+  "block_time": 1574866092
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+  "status": {
+    "confirmed": true,
+    "block_height": 2764925,
+    "block_time": 1562803805
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "1.00037497",
+      "scriptpubkey_address": "DCxxxxFiNNEGANSxWAKEzzzzzzzzyYeZHb",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxxxxFiNNEGANSxWAKEzzzzzzzzyYeZHb",
+        "addresses": [
+          "DCxxxxFiNNEGANSxWAKEzzzzzzzzyYeZHb"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+        "n": 0,
+        "block_height": 2764925,
+        "address": "DCxxxxFiNNEGANSxWAKEzzzzzzzzyYeZHb",
+        "amount_units": "100037497",
+        "amount_coin": "1.00037497",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "3749",
+        "created_at": 1781932890
+      }
+    }
+  ],
+  "lines": [
+    "DCxxxxFiNNEGANSxWAKEzzzzzzzzyYeZHb"
+  ],
+  "summary": {
+    "txid": "94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Finnegans Wake",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2764925,
+    "blockTime": 1562803805,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/94d0ed27787dc531e86683680d3975d93f3db79c6f76442d4b99a93885328832",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Finnegans Wake"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2764925,
+  "block_time": 1562803805
+}

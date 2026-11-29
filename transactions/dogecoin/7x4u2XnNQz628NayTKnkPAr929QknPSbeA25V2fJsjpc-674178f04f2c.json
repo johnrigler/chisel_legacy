@@ -1,0 +1,83 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+  "status": {
+    "confirmed": true,
+    "block_height": 2782809,
+    "block_time": 1564028552
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00039692",
+      "scriptpubkey_address": "DCxGNUxJoHNxDEARHEARTxxxxDxxxQvTAy",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxGNUxJoHNxDEARHEARTxxxxDxxxQvTAy",
+        "addresses": [
+          "DCxGNUxJoHNxDEARHEARTxxxxDxxxQvTAy"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+        "n": 1,
+        "block_height": 2782809,
+        "address": "DCxGNUxJoHNxDEARHEARTxxxxDxxxQvTAy",
+        "amount_units": "100039692",
+        "amount_coin": "1.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 480,
+        "satoshi_code": "3969",
+        "created_at": 1781932479
+      }
+    }
+  ],
+  "lines": [
+    "DCxGNUxJoHNxDEARHEARTxxxxDxxxQvTAy"
+  ],
+  "summary": {
+    "txid": "674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Gnu John Dearheart D",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2782809,
+    "blockTime": 1564028552,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/674178f04f2c8f8c85852dae9559ef1875352514e07c99b5db87dec9b0d99891",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 480,
+    "flags": [
+      "addr_macdougall_DCx",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Gnu John Dearheart D"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2782809,
+  "block_time": 1564028552
+}

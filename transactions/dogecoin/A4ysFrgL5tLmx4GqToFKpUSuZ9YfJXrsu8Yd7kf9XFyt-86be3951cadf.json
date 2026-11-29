@@ -1,0 +1,119 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+  "status": {
+    "confirmed": true,
+    "block_height": 3162963,
+    "block_time": 1589311922
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "0.00039837",
+      "scriptpubkey_address": "DCxDEARhSTEVENhKiNGzzzzzzzzzX1cYqE",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxDEARhSTEVENhKiNGzzzzzzzzzX1cYqE",
+        "addresses": [
+          "DCxDEARhSTEVENhKiNGzzzzzzzzzX1cYqE"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+        "n": 0,
+        "block_height": 3162963,
+        "address": "DCxDEARhSTEVENhKiNGzzzzzzzzzX1cYqE",
+        "amount_units": "39837",
+        "amount_coin": "0.00039837",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "3983",
+        "created_at": 1781936507
+      }
+    },
+    {
+      "n": 13,
+      "value": "0.00039692",
+      "scriptpubkey_address": "9sTHExENDzzzzzzzzzzzzzzzzzzzU988K1",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9sTHExENDzzzzzzzzzzzzzzzzzzzU988K1",
+        "addresses": [
+          "9sTHExENDzzzzzzzzzzzzzzzzzzzU988K1"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+        "n": 13,
+        "block_height": 3162963,
+        "address": "9sTHExENDzzzzzzzzzzzzzzzzzzzU988K1",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9s|addr_prefix_9s|addr_prefix_9S|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "3969",
+        "created_at": 1781936507
+      }
+    }
+  ],
+  "lines": [
+    "DCxDEARhSTEVENhKiNGzzzzzzzzzX1cYqE",
+    "9sTHExENDzzzzzzzzzzzzzzzzzzzU988K1"
+  ],
+  "summary": {
+    "txid": "86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "DEARhSTEVENhKING",
+    "lines": 2,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3162963,
+    "blockTime": 1589311922,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/86be3951cadf12d4a5d04359d72a6bf243499e55bc75b3226e83f74663cfa58b",
+    "source": "bun-jist-jsonl",
+    "voutCount": 2,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9s",
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "addr_prefix_9S",
+      "addr_prefix_9s",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "DEARhSTEVENhKING",
+      "He End"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 2
+  },
+  "block_height": 3162963,
+  "block_time": 1589311922
+}

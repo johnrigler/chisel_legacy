@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+  "status": {
+    "confirmed": true,
+    "block_height": 2772606,
+    "block_time": 1563329822
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00054683",
+      "scriptpubkey_address": "DCxxxWAFFLExWAYxxxxzDxxxxxxxuSHB9A",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxxxWAFFLExWAYxxxxzDxxxxxxxuSHB9A",
+        "addresses": [
+          "DCxxxWAFFLExWAYxxxxzDxxxxxxxuSHB9A"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+        "n": 1,
+        "block_height": 2772606,
+        "address": "DCxxxWAFFLExWAYxxxxzDxxxxxxxuSHB9A",
+        "amount_units": "100054683",
+        "amount_coin": "1.00054683",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "5468",
+        "created_at": 1781932663
+      }
+    }
+  ],
+  "lines": [
+    "DCxxxWAFFLExWAYxxxxzDxxxxxxxuSHB9A"
+  ],
+  "summary": {
+    "txid": "2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Waffle Way D",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2772606,
+    "blockTime": 1563329822,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/2177ac0d068913369bfa326ea82f6b568bd89bdab77cfc6caf17ed9354128adc",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Waffle Way D"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2772606,
+  "block_time": 1563329822
+}

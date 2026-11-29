@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+  "status": {
+    "confirmed": true,
+    "block_height": 3763785,
+    "block_time": 1627690388
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "0.00039692",
+      "scriptpubkey_address": "DBxDiGiBYTExTUNNELzzzzzzzzzzdQazZG",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DBxDiGiBYTExTUNNELzzzzzzzzzzdQazZG",
+        "addresses": [
+          "DBxDiGiBYTExTUNNELzzzzzzzzzzdQazZG"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+        "n": 0,
+        "block_height": 3763785,
+        "address": "DBxDiGiBYTExTUNNELzzzzzzzzzzdQazZG",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DBx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "3969",
+        "created_at": 1781932291
+      }
+    }
+  ],
+  "lines": [
+    "DBxDiGiBYTExTUNNELzzzzzzzzzzdQazZG"
+  ],
+  "summary": {
+    "txid": "4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Digibyte Tunnel",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3763785,
+    "blockTime": 1627690388,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/4c807036e796542a359c7e70b177db3103840ec941273464d3d019de704d2fc6",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DBx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Digibyte Tunnel"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 3763785,
+  "block_time": 1627690388
+}

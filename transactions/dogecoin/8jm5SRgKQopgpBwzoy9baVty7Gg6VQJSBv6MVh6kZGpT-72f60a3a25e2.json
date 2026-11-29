@@ -1,0 +1,83 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+  "status": {
+    "confirmed": true,
+    "block_height": 2863688,
+    "block_time": 1569567372
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "1.00039692",
+      "scriptpubkey_address": "DCyWHiLExBREAKERZxWAKEzzzDxxueXLFR",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCyWHiLExBREAKERZxWAKEzzzDxxueXLFR",
+        "addresses": [
+          "DCyWHiLExBREAKERZxWAKEzzzDxxueXLFR"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+        "n": 0,
+        "block_height": 2863688,
+        "address": "DCyWHiLExBREAKERZxWAKEzzzDxxueXLFR",
+        "amount_units": "100039692",
+        "amount_coin": "1.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 390,
+        "satoshi_code": "3969",
+        "created_at": 1781934775
+      }
+    }
+  ],
+  "lines": [
+    "DCyWHiLExBREAKERZxWAKEzzzDxxueXLFR"
+  ],
+  "summary": {
+    "txid": "72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "While Breakerz Wake D",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2863688,
+    "blockTime": 1569567372,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/72f60a3a25e200bc084e02d655425e5bcadc8bcbbf52d158ff1468ab0e2e3cac",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 390,
+    "flags": [
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "While Breakerz Wake D"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2863688,
+  "block_time": 1569567372
+}

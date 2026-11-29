@@ -1,0 +1,86 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+  "status": {
+    "confirmed": true,
+    "block_height": 2890338,
+    "block_time": 1571392439
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "0.00039692",
+      "scriptpubkey_address": "9sGoTTAxLiGHTxGoTTAxLiGHTzzz7g5ZcF",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9sGoTTAxLiGHTxGoTTAxLiGHTzzz7g5ZcF",
+        "addresses": [
+          "9sGoTTAxLiGHTxGoTTAxLiGHTzzz7g5ZcF"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+        "n": 0,
+        "block_height": 2890338,
+        "address": "9sGoTTAxLiGHTxGoTTAxLiGHTzzz7g5ZcF",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9s|addr_prefix_9s|addr_prefix_9S|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "3969",
+        "created_at": 1781931700
+      }
+    }
+  ],
+  "lines": [
+    "9sGoTTAxLiGHTxGoTTAxLiGHTzzz7g5ZcF"
+  ],
+  "summary": {
+    "txid": "1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Otta Light Gotta Light",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2890338,
+    "blockTime": 1571392439,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/1c0459d063bd617bbdd69d51b9cddb65c94ba232cf305af0c419d66c6893c336",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9s",
+      "addr_pre_checksum_z",
+      "addr_prefix_9S",
+      "addr_prefix_9s",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Otta Light Gotta Light"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2890338,
+  "block_time": 1571392439
+}

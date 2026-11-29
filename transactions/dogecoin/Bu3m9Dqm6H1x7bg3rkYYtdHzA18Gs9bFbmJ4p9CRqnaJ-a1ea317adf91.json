@@ -1,0 +1,84 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+  "status": {
+    "confirmed": true,
+    "block_height": 3284470,
+    "block_time": 1597073376
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "1.00039692",
+      "scriptpubkey_address": "DCxDiMECASHDiNERzzzzzzzzzzzzbZhjXG",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCxDiMECASHDiNERzzzzzzzzzzzzbZhjXG",
+        "addresses": [
+          "DCxDiMECASHDiNERzzzzzzzzzzzzbZhjXG"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+        "n": 1,
+        "block_height": 3284470,
+        "address": "DCxDiMECASHDiNERzzzzzzzzzzzzbZhjXG",
+        "amount_units": "100039692",
+        "amount_coin": "1.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_DCx|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 510,
+        "satoshi_code": "3969",
+        "created_at": 1781931374
+      }
+    }
+  ],
+  "lines": [
+    "DCxDiMECASHDiNERzzzzzzzzzzzzbZhjXG"
+  ],
+  "summary": {
+    "txid": "a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "Dimecashdiner",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 3284470,
+    "blockTime": 1597073376,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/a1ea317adf910736ecda0e5793738c7e939301da4588d7090bb004299132e23f",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 510,
+    "flags": [
+      "addr_macdougall_DCx",
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "Dimecashdiner"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 3284470,
+  "block_time": 1597073376
+}

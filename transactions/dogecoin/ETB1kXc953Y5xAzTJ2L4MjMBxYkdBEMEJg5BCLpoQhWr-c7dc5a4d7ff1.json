@@ -1,0 +1,83 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+  "status": {
+    "confirmed": true,
+    "block_height": 2800146,
+    "block_time": 1565215838
+  },
+  "vout": [
+    {
+      "n": 1,
+      "value": "20.00047663",
+      "scriptpubkey_address": "DKVPV1ryZ3pR5NMzfZ9L39AePbPajQXkUA",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DKVPV1ryZ3pR5NMzfZ9L39AePbPajQXkUA",
+        "addresses": [
+          "DKVPV1ryZ3pR5NMzfZ9L39AePbPajQXkUA"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+        "n": 1,
+        "block_height": 2800146,
+        "address": "DKVPV1ryZ3pR5NMzfZ9L39AePbPajQXkUA",
+        "amount_units": "2000047663",
+        "amount_coin": "20.00047663",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 390,
+        "satoshi_code": "4766",
+        "created_at": 1781932291
+      }
+    }
+  ],
+  "lines": [
+    "DKVPV1ryZ3pR5NMzfZ9L39AePbPajQXkUA"
+  ],
+  "summary": {
+    "txid": "c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "PV1r-Z3pR5NM fZ9L39AePbPa",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2800146,
+    "blockTime": 1565215838,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/c7dc5a4d7ff19d954c520109ffb4e9e847773f15964e3dfaf3625b89f3210f7b",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 390,
+    "flags": [
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "PV1r-Z3pR5NM fZ9L39AePbPa"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2800146,
+  "block_time": 1565215838
+}

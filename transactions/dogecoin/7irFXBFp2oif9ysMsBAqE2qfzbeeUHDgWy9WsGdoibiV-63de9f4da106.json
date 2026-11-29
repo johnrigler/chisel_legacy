@@ -1,0 +1,86 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+  "status": {
+    "confirmed": true,
+    "block_height": 2904169,
+    "block_time": 1572339624
+  },
+  "vout": [
+    {
+      "n": 18,
+      "value": "0.00039692",
+      "scriptpubkey_address": "9sCoNTACTxJoHNrRiGLER1oRGzzzYuLbqt",
+      "scriptpubkey_type": "scripthash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "scripthash",
+        "address": "9sCoNTACTxJoHNrRiGLER1oRGzzzYuLbqt",
+        "addresses": [
+          "9sCoNTACTxJoHNrRiGLER1oRGzzzYuLbqt"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+        "n": 18,
+        "block_height": 2904169,
+        "address": "9sCoNTACTxJoHNrRiGLER1oRGzzzYuLbqt",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "scripthash",
+        "op_return_ascii": null,
+        "flags": "addr_macdougall_9s|addr_prefix_9s|addr_prefix_9S|addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 540,
+        "satoshi_code": "3969",
+        "created_at": 1781931440
+      }
+    }
+  ],
+  "lines": [
+    "9sCoNTACTxJoHNrRiGLER1oRGzzzYuLbqt"
+  ],
+  "summary": {
+    "txid": "63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "ONTACT JOHNrRIGLER1ORG",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2904169,
+    "blockTime": 1572339624,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/63de9f4da10693813c977e895dafff0ae725ff9011c76d90f483c6243890ebb6",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 540,
+    "flags": [
+      "addr_macdougall_9s",
+      "addr_pre_checksum_z",
+      "addr_prefix_9S",
+      "addr_prefix_9s",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "ONTACT JOHNrRIGLER1ORG"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2904169,
+  "block_time": 1572339624
+}

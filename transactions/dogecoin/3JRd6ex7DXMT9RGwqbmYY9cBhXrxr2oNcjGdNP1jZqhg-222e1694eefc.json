@@ -1,0 +1,83 @@
+{
+  "kind": "chisel-jist-transaction",
+  "chain": "dogecoin",
+  "coin": "dogecoin",
+  "ticker": "DOGE",
+  "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+  "status": {
+    "confirmed": true,
+    "block_height": 2794716,
+    "block_time": 1564843976
+  },
+  "vout": [
+    {
+      "n": 0,
+      "value": "0.00039692",
+      "scriptpubkey_address": "DCBTCPNa1B8p3LvrsVH6Xxp5wzzE1FWLA8",
+      "scriptpubkey_type": "pubkeyhash",
+      "scriptPubKey": {
+        "asm": "",
+        "hex": "",
+        "type": "pubkeyhash",
+        "address": "DCBTCPNa1B8p3LvrsVH6Xxp5wzzE1FWLA8",
+        "addresses": [
+          "DCBTCPNa1B8p3LvrsVH6Xxp5wzzE1FWLA8"
+        ]
+      },
+      "chisel_jist": {
+        "chain": "dogecoin",
+        "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+        "n": 0,
+        "block_height": 2794716,
+        "address": "DCBTCPNa1B8p3LvrsVH6Xxp5wzzE1FWLA8",
+        "amount_units": "39692",
+        "amount_coin": "0.00039692",
+        "script_type": "pubkeyhash",
+        "op_return_ascii": null,
+        "flags": "addr_pre_checksum_z|amount_000nnnn|amount_000nnnnn|amount_shoctal_000nnnn|amount_shoctal_000nnnnn|strong_candidate",
+        "score": 390,
+        "satoshi_code": "3969",
+        "created_at": 1781932291
+      }
+    }
+  ],
+  "lines": [
+    "DCBTCPNa1B8p3LvrsVH6Xxp5wzzE1FWLA8"
+  ],
+  "summary": {
+    "txid": "222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+    "coin": "dogecoin",
+    "ticker": "DOGE",
+    "title": "TCPNa1B8p3L.rsVH6X p5: E",
+    "lines": 1,
+    "imageLines": 0,
+    "imageChordLines": [],
+    "ipfsCount": 0,
+    "opReturnText": "",
+    "opReturnUrls": [],
+    "blockHeight": 2794716,
+    "blockTime": 1564843976,
+    "blockTimeEstimated": true,
+    "explorerUrl": "https://blockchair.com/dogecoin/transaction/222e1694eefc60610caaa474e8225b1f44fa931a19e15ce31f3130d416256997",
+    "source": "bun-jist-jsonl",
+    "voutCount": 1,
+    "scoreMax": 390,
+    "flags": [
+      "addr_pre_checksum_z",
+      "amount_000nnnn",
+      "amount_000nnnnn",
+      "amount_shoctal_000nnnn",
+      "amount_shoctal_000nnnnn",
+      "strong_candidate"
+    ],
+    "words": [
+      "TCPNa1B8p3L.rsVH6X p5: E"
+    ]
+  },
+  "source": {
+    "kind": "bun-jist-jsonl",
+    "rowCount": 1
+  },
+  "block_height": 2794716,
+  "block_time": 1564843976
+}
