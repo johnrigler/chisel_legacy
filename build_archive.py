@@ -60,7 +60,14 @@ for file in ("archive.json", "chisel.portal.config.json"):
 page = out / "index.html"
 html = page.read_text()
 html, count = re.subn(r"<script>\s*\(function\(\)\{\s*if\(document\.body\.dataset\.mode!==\"portal\"\)return;\s*const list=document\.getElementById\(\"portalTransactionList\"\);.*?</script>", "", html, flags=re.S)
-if count != 1:
+if count == 0:
+    bundle = out / "chisel.bundle.js"
+    b = bundle.read_text()
+    needle = 'if(document.body.dataset.mode!=="portal")return;'
+    if b.count(needle) != 1:
+        raise SystemExit("Upstream bundle boot preview changed.")
+    bundle.write_text(b.replace(needle, "return; // Archive disables global boot preview.", 1))
+elif count != 1:
     raise SystemExit("Upstream boot preview changed; review archive build.")
 page.write_text(html)
 # Namespace the recent-feed cache so archive previews do not inherit the main feed.
@@ -130,3 +137,12 @@ if count != 1:
     raise SystemExit("Upstream cache declaration changed.")
 page.write_text(html)
 worker.write_text(sw)
+
+# Revise patched assets consistently with the pinned release.
+revision = cfg["core"]["ref"][:12] + "-archive"
+for filename in ("index.html", "service-worker.js"):
+    target = out / filename
+    source = target.read_text()
+    source = re.sub(r"((?:chisel\.portal(?:\.store)?|chisel\.bundle)\.js\?rev=)[A-Za-z0-9_-]+",
+                    lambda match: match.group(1) + revision, source)
+    target.write_text(source)
